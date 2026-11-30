@@ -543,20 +543,89 @@
         "email": "hwpark@gabia.com"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "ab184f7a60c67b172c637ecece6774f573e79c45",
+        "why": "default"
+      },
+      "branch": "series_536835",
       "discovered": "2026-11-30T09:29:24Z",
+      "started": "2026-11-30T09:33:47Z",
       "patches": [
         {
           "id": 2354690,
           "number": 1,
           "name": "[ovs-dev,v2] pinctrl: Add jitter to periodic GARPs.",
           "msgid": "<20261130092514.48472-1-hwpark@gabia.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v2] pinctrl: Add jitter to periodic GARPs.",
+          "sender": {
+            "name": "Howon Park",
+            "email": "hwpark@gabia.com"
+          },
+          "status": "pushed",
+          "sha": "438e7840471af54ee4940421686a2fb9d7266efa",
+          "pushed": "2026-11-30T09:33:50Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T09:33:50Z",
+              "completed": "2026-11-30T09:33:50Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536835.2354690.apply-robot.final.1796031227.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "536835-2354690-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-11-30T09:33:53Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-11-30T09:29:30Z",
               "action": "discovered",
               "detail": "Found in series 536835.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
+            },
+            {
+              "time": "2026-11-30T09:33:50Z",
+              "action": "applied",
+              "detail": "Commit 438e7840471af54ee4940421686a2fb9d7266efa on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
+            },
+            {
+              "time": "2026-11-30T09:33:51Z",
+              "action": "pushed",
+              "detail": "Updated branch series_536835 to 438e7840471af54ee4940421686a2fb9d7266efa.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
+            },
+            {
+              "time": "2026-11-30T09:33:53Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 438e7840471af54ee4940421686a2fb9d7266efa (request 536835-2354690-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
+            },
+            {
+              "time": "2026-11-30T09:33:54Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536835.2354690.apply-robot.final.1796031227.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
             }
           ]
@@ -573,6 +642,12 @@
           "time": "2026-11-30T09:29:30Z",
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
+        },
+        {
+          "time": "2026-11-30T09:33:48Z",
+          "action": "base-selected",
+          "detail": "main at ab184f7a60c67b172c637ecece6774f573e79c45: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
         }
       ]
