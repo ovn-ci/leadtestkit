@@ -17026,6 +17026,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46409077268/attempts/1"
+            },
+            {
+              "time": "2026-11-30T12:09:03Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-November/061177.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46413606409/attempts/1"
             }
           ]
         }
