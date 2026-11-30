@@ -2508,21 +2508,90 @@
         "email": "mmichels@redhat.com"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "dfbacda6fe3a73dbd1f2a658232694fec560c4c1",
+        "why": "default"
+      },
+      "branch": "series_537007",
       "discovered": "2026-11-30T20:18:26Z",
+      "started": "2026-11-30T20:46:01Z",
       "patches": [
         {
           "id": 2355270,
           "number": 1,
           "name": "[ovs-dev,v3] nbctl: Fix lr-policy-add with priority 0.",
           "msgid": "<20261130201320.2509093-1-mmichels@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v3] nbctl: Fix lr-policy-add with priority 0.",
+          "sender": {
+            "name": "Mark Michelson",
+            "email": "mmichels@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "3158d8ed7c23146be1f18b8a61c3a28c08ca1ec9",
+          "pushed": "2026-11-30T20:46:07Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (dfbacda6fe3a).",
+              "updated": "2026-11-30T20:46:07Z",
+              "completed": "2026-11-30T20:46:07Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537007.2355270.apply-robot.final.1796071561.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537007-2355270-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-11-30T20:46:10Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-11-30T20:18:37Z",
               "action": "discovered",
               "detail": "Found in series 537007.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46503081841/attempts/1"
+            },
+            {
+              "time": "2026-11-30T20:46:07Z",
+              "action": "applied",
+              "detail": "Commit 3158d8ed7c23146be1f18b8a61c3a28c08ca1ec9 on base main (dfbacda6fe3a73dbd1f2a658232694fec560c4c1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46505811325/attempts/1"
+            },
+            {
+              "time": "2026-11-30T20:46:08Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537007 to 3158d8ed7c23146be1f18b8a61c3a28c08ca1ec9.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46505811325/attempts/1"
+            },
+            {
+              "time": "2026-11-30T20:46:10Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 3158d8ed7c23146be1f18b8a61c3a28c08ca1ec9 (request 537007-2355270-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46505811325/attempts/1"
+            },
+            {
+              "time": "2026-11-30T20:46:11Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537007.2355270.apply-robot.final.1796071561.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46505811325/attempts/1"
             }
           ]
         }
@@ -2539,6 +2608,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46503081841/attempts/1"
+        },
+        {
+          "time": "2026-11-30T20:46:03Z",
+          "action": "base-selected",
+          "detail": "main at dfbacda6fe3a73dbd1f2a658232694fec560c4c1: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46505811325/attempts/1"
         }
       ]
     }
