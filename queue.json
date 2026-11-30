@@ -671,8 +671,8 @@
               "id": 46391713816,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46391713816",
-              "status": "queued",
-              "updated": "2026-11-30T09:49:52Z",
+              "status": "in_progress",
+              "updated": "2026-11-30T10:54:08Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -819,6 +819,13 @@
               "action": "check-posted",
               "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-November/061155.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46397358653/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:54:08Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 46391713816, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46391713816/attempts/1"
             }
           ]
         }
@@ -841,6 +848,588 @@
           "action": "base-selected",
           "detail": "main at ab184f7a60c67b172c637ecece6774f573e79c45: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 536856,
+      "name": "Flaky tests.",
+      "version": 1,
+      "date": "2026-11-30T10:48:15+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=536856",
+      "submitter": {
+        "name": "Xavier Simonart",
+        "email": "xsimonar@redhat.com"
+      },
+      "total": 9,
+      "cover_id": 2354758,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "ab184f7a60c67b172c637ecece6774f573e79c45",
+        "why": "default"
+      },
+      "branch": "series_536856",
+      "discovered": "2026-11-30T10:53:25Z",
+      "started": "2026-11-30T10:54:17Z",
+      "patches": [
+        {
+          "id": 2354760,
+          "number": 1,
+          "name": "[ovs-dev,1/9] tests: Fix flaky \"ovn-ic -- Service Monitor synchronization: ...\".",
+          "msgid": "<20261130104824.2676521-2-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 1/9] tests: Fix flaky \"ovn-ic -- Service Monitor synchronization: ...\".",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "58cc130f462bfcbe359f31c6a949bb6ea29a00de",
+          "pushed": "2026-11-30T10:55:13Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T10:55:13Z",
+              "completed": "2026-11-30T10:55:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354760.apply-robot.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "536856-2354760-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-11-30T10:55:16Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:38Z",
+              "action": "discovered",
+              "detail": "Found in series 536856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:13Z",
+              "action": "applied",
+              "detail": "Commit 58cc130f462bfcbe359f31c6a949bb6ea29a00de on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:14Z",
+              "action": "pushed",
+              "detail": "Updated branch series_536856 to 58cc130f462bfcbe359f31c6a949bb6ea29a00de.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:16Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 58cc130f462bfcbe359f31c6a949bb6ea29a00de (request 536856-2354760-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:16Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536856.2354760.apply-robot.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2354767,
+          "number": 2,
+          "name": "[ovs-dev,2/9] tests: Fix one more ovn-ic tests not waiting for ts.",
+          "msgid": "<20261130104824.2676521-3-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 2/9] tests: Fix one more ovn-ic tests not waiting for ts.",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "applied",
+          "sha": "0c5ece51c4015b0729c1c2cfd483ac5672686450",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T10:55:13Z",
+              "completed": "2026-11-30T10:55:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354767.apply-robot.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:38Z",
+              "action": "discovered",
+              "detail": "Found in series 536856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:13Z",
+              "action": "applied",
+              "detail": "Commit 0c5ece51c4015b0729c1c2cfd483ac5672686450 on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:18Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536856.2354767.apply-robot.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2354761,
+          "number": 3,
+          "name": "[ovs-dev,3/9] tests: Fix flaky incremental processing tests.",
+          "msgid": "<20261130104824.2676521-4-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 3/9] tests: Fix flaky incremental processing tests.",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "applied",
+          "sha": "982785369802b6d295d7ca1464bca0a4fb701f15",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T10:55:13Z",
+              "completed": "2026-11-30T10:55:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354761.apply-robot.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:38Z",
+              "action": "discovered",
+              "detail": "Found in series 536856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:13Z",
+              "action": "applied",
+              "detail": "Commit 982785369802b6d295d7ca1464bca0a4fb701f15 on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:19Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536856.2354761.apply-robot.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2354759,
+          "number": 4,
+          "name": "[ovs-dev,4/9] tests: Clean up test \"ovn-controller incremental processing\".",
+          "msgid": "<20261130104824.2676521-5-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 4/9] tests: Clean up test \"ovn-controller incremental processing\".",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "applied",
+          "sha": "861e65415b62ad707e5cf698acbc2246e210aec3",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T10:55:13Z",
+              "completed": "2026-11-30T10:55:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354759.apply-robot.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:38Z",
+              "action": "discovered",
+              "detail": "Found in series 536856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:13Z",
+              "action": "applied",
+              "detail": "Commit 861e65415b62ad707e5cf698acbc2246e210aec3 on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:20Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536856.2354759.apply-robot.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2354762,
+          "number": 5,
+          "name": "[ovs-dev,5/9] tests: Avoid spurious \"No such process\" errors during cleanup.",
+          "msgid": "<20261130104824.2676521-6-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 5/9] tests: Avoid spurious \"No such process\" errors during cleanup.",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "applied",
+          "sha": "6a558e691afad1956fd0f68b5b9d26144f7fd007",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T10:55:13Z",
+              "completed": "2026-11-30T10:55:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354762.apply-robot.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:38Z",
+              "action": "discovered",
+              "detail": "Found in series 536856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:13Z",
+              "action": "applied",
+              "detail": "Commit 6a558e691afad1956fd0f68b5b9d26144f7fd007 on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:20Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536856.2354762.apply-robot.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2354763,
+          "number": 6,
+          "name": "[ovs-dev,6/9] tests: Fix flaky \"Network Function - inline mode\".",
+          "msgid": "<20261130104824.2676521-7-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 6/9] tests: Fix flaky \"Network Function - inline mode\".",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "applied",
+          "sha": "944ff0c58d76d386dc5549c65c702ad02b1fccce",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T10:55:13Z",
+              "completed": "2026-11-30T10:55:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354763.apply-robot.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:38Z",
+              "action": "discovered",
+              "detail": "Found in series 536856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:13Z",
+              "action": "applied",
+              "detail": "Commit 944ff0c58d76d386dc5549c65c702ad02b1fccce on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:22Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536856.2354763.apply-robot.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2354764,
+          "number": 7,
+          "name": "[ovs-dev,7/9] tests: Fix flaky \"same port name in two AZs\".",
+          "msgid": "<20261130104824.2676521-8-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 7/9] tests: Fix flaky \"same port name in two AZs\".",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "applied",
+          "sha": "ac0b90b4175052a0e7a128d09c256eaa90fb97e5",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T10:55:13Z",
+              "completed": "2026-11-30T10:55:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354764.apply-robot.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:38Z",
+              "action": "discovered",
+              "detail": "Found in series 536856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:13Z",
+              "action": "applied",
+              "detail": "Commit ac0b90b4175052a0e7a128d09c256eaa90fb97e5 on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:23Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536856.2354764.apply-robot.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2354765,
+          "number": 8,
+          "name": "[ovs-dev,8/9] tests: Fix flaky \"ovn-controller incremental processing\".",
+          "msgid": "<20261130104824.2676521-9-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 8/9] tests: Fix flaky \"ovn-controller incremental processing\".",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "applied",
+          "sha": "a64bc789ed813f20c3b5b3460c55cdcd964bf0fb",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T10:55:13Z",
+              "completed": "2026-11-30T10:55:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354765.apply-robot.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:38Z",
+              "action": "discovered",
+              "detail": "Found in series 536856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:13Z",
+              "action": "applied",
+              "detail": "Commit a64bc789ed813f20c3b5b3460c55cdcd964bf0fb on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:24Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536856.2354765.apply-robot.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2354766,
+          "number": 9,
+          "name": "[ovs-dev,9/9] tests: Fix flaky \"MAC binding aging - probing unicast to ...\".",
+          "msgid": "<20261130104824.2676521-10-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 9/9] tests: Fix flaky \"MAC binding aging - probing unicast to ...\".",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "applied",
+          "sha": "4c13ff3bcf8307ce8dabfe97f73d82019ef26fbc",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (ab184f7a60c6).",
+              "updated": "2026-11-30T10:55:13Z",
+              "completed": "2026-11-30T10:55:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354766.apply-robot.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:38Z",
+              "action": "discovered",
+              "detail": "Found in series 536856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:13Z",
+              "action": "applied",
+              "detail": "Commit 4c13ff3bcf8307ce8dabfe97f73d82019ef26fbc on base main (ab184f7a60c67b172c637ecece6774f573e79c45).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            },
+            {
+              "time": "2026-11-30T10:55:26Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536856.2354766.apply-robot.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-11-30T10:53:25Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+        },
+        {
+          "time": "2026-11-30T10:53:38Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 9 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+        },
+        {
+          "time": "2026-11-30T10:55:10Z",
+          "action": "base-selected",
+          "detail": "main at ab184f7a60c67b172c637ecece6774f573e79c45: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 536859,
+      "name": "[ovs-dev] mac-cache: Consider MAC Binding (idle_age = threshold) as non-active.",
+      "version": 1,
+      "date": "2026-11-30T10:50:43+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=536859",
+      "submitter": {
+        "name": "Xavier Simonart",
+        "email": "xsimonar@redhat.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-11-30T10:53:25Z",
+      "patches": [
+        {
+          "id": 2354776,
+          "number": 1,
+          "name": "[ovs-dev] mac-cache: Consider MAC Binding (idle_age = threshold) as non-active.",
+          "msgid": "<20261130105043.2676722-1-xsimonar@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-11-30T10:53:44Z",
+              "action": "discovered",
+              "detail": "Found in series 536859.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-11-30T10:53:25Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+        },
+        {
+          "time": "2026-11-30T10:53:44Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
         }
       ]
     }
