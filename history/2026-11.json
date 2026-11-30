@@ -6602,7 +6602,7 @@
           "status": "done",
           "sha": "9739691c7a4c2bc008cb39d7961f5c3fb0399e76",
           "pushed": "2026-11-24T01:11:09Z",
-          "comments_seen": 3795416,
+          "comments_seen": 3798784,
           "runs": [
             {
               "kind": "apply",
@@ -6912,7 +6912,7 @@
           "status": "done",
           "sha": "b66003b30eda50ce4163adae9e9e59655c0506a1",
           "pushed": "2026-11-24T02:17:18Z",
-          "comments_seen": 3795425,
+          "comments_seen": 3798786,
           "runs": [
             {
               "kind": "apply",
@@ -7221,7 +7221,7 @@
           "status": "done",
           "sha": "7c832e507655ab5249e0aa8577cd6420c3b0b786",
           "pushed": "2026-11-24T04:17:18Z",
-          "comments_seen": 3795454,
+          "comments_seen": 3798792,
           "runs": [
             {
               "kind": "apply",
