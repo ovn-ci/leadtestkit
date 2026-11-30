@@ -843,59 +843,6 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
         }
       ]
-    },
-    {
-      "id": 536852,
-      "name": "[ovs-dev,RFC] controller: Add option to restrict localnet patch ports to their VLAN.",
-      "version": 1,
-      "date": "2026-11-30T10:32:06+11:00",
-      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=536852",
-      "submitter": {
-        "name": "Howon Park",
-        "email": "hwpark@gabia.com"
-      },
-      "total": 1,
-      "status": "skipped",
-      "reason": "RFC",
-      "discovered": "2026-11-30T10:32:23Z",
-      "finished": "2026-11-30T10:32:23Z",
-      "patches": [
-        {
-          "id": 2354747,
-          "number": 1,
-          "name": "[ovs-dev,RFC] controller: Add option to restrict localnet patch ports to their VLAN.",
-          "msgid": "<20261130103206.9426-1-hwpark@gabia.com>",
-          "status": "skipped",
-          "decisions": [
-            {
-              "time": "2026-11-30T10:32:29Z",
-              "action": "discovered",
-              "detail": "Found in series 536852.",
-              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46397358653/attempts/1"
-            },
-            {
-              "time": "2026-11-30T10:32:29Z",
-              "action": "skipped",
-              "detail": "Series skipped: RFC",
-              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46397358653/attempts/1"
-            }
-          ]
-        }
-      ],
-      "decisions": [
-        {
-          "time": "2026-11-30T10:32:23Z",
-          "action": "discovered",
-          "detail": "Found in Patchwork.",
-          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46397358653/attempts/1"
-        },
-        {
-          "time": "2026-11-30T10:32:29Z",
-          "action": "skipped",
-          "detail": "RFC",
-          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46397358653/attempts/1"
-        }
-      ]
     }
   ]
 }
