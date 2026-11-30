@@ -404,15 +404,23 @@
               "id": 46404445946,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404445946",
-              "status": "in_progress",
-              "updated": "2026-11-30T12:08:07Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-11-30T12:27:43Z",
+              "completed": "2026-11-30T12:27:43Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.536856.2354760.github-robot-build-and-test.pending.1796036057.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354760.github-robot-build-and-test.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -574,6 +582,20 @@
               "action": "workflow-updated",
               "detail": "Build and Test run 46404445946, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46413606409/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404445946/attempts/1"
+            },
+            {
+              "time": "2026-11-30T12:27:43Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 46404445946, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46415931299/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404445946/attempts/1"
+            },
+            {
+              "time": "2026-11-30T12:28:13Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.536856.2354760.github-robot-build-and-test.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46415931299/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404445946/attempts/1"
             }
           ]
@@ -1460,21 +1482,90 @@
       },
       "total": 2,
       "cover_id": 2354854,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "dfbacda6fe3a73dbd1f2a658232694fec560c4c1",
+        "why": "default"
+      },
+      "branch": "series_536876",
       "discovered": "2026-11-30T11:42:27Z",
+      "started": "2026-11-30T12:27:52Z",
       "patches": [
         {
           "id": 2354855,
           "number": 1,
           "name": "[ovs-dev,v2,1/2] northd: Clear pass ACL observation data on tier advance.",
           "msgid": "<20261130113930.58126-2-ycy1766@gmail.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v2 1/2] northd: Clear pass ACL observation data on tier advance.",
+          "sender": {
+            "name": "Chanyeol Yoon",
+            "email": "ycy1766@gmail.com"
+          },
+          "status": "pushed",
+          "sha": "58904e59e21213a65cbfd86a0e6b0dd46a9d9e38",
+          "pushed": "2026-11-30T12:28:07Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (dfbacda6fe3a).",
+              "updated": "2026-11-30T12:28:07Z",
+              "completed": "2026-11-30T12:28:07Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536876.2354855.apply-robot.final.1796041672.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "536876-2354855-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-11-30T12:28:11Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-11-30T11:42:40Z",
               "action": "discovered",
               "detail": "Found in series 536876.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46409077268/attempts/1"
+            },
+            {
+              "time": "2026-11-30T12:28:07Z",
+              "action": "applied",
+              "detail": "Commit 58904e59e21213a65cbfd86a0e6b0dd46a9d9e38 on base main (dfbacda6fe3a73dbd1f2a658232694fec560c4c1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46415931299/attempts/1"
+            },
+            {
+              "time": "2026-11-30T12:28:09Z",
+              "action": "pushed",
+              "detail": "Updated branch series_536876 to 58904e59e21213a65cbfd86a0e6b0dd46a9d9e38.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46415931299/attempts/1"
+            },
+            {
+              "time": "2026-11-30T12:28:11Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 58904e59e21213a65cbfd86a0e6b0dd46a9d9e38 (request 536876-2354855-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46415931299/attempts/1"
+            },
+            {
+              "time": "2026-11-30T12:28:14Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536876.2354855.apply-robot.final.1796041672.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46415931299/attempts/1"
             }
           ]
         },
@@ -1483,13 +1574,50 @@
           "number": 2,
           "name": "[ovs-dev,v2,2/2] northd: Sample all traffic denied by stateful ACLs.",
           "msgid": "<20261130113930.58126-3-ycy1766@gmail.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v2 2/2] northd: Sample all traffic denied by stateful ACLs.",
+          "sender": {
+            "name": "Chanyeol Yoon",
+            "email": "ycy1766@gmail.com"
+          },
+          "status": "applied",
+          "sha": "c2dfc3afb2c21096a8732f9866a786aa7c701dfc",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (dfbacda6fe3a).",
+              "updated": "2026-11-30T12:28:07Z",
+              "completed": "2026-11-30T12:28:07Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536876.2354856.apply-robot.final.1796041672.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-11-30T11:42:40Z",
               "action": "discovered",
               "detail": "Found in series 536876.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46409077268/attempts/1"
+            },
+            {
+              "time": "2026-11-30T12:28:07Z",
+              "action": "applied",
+              "detail": "Commit c2dfc3afb2c21096a8732f9866a786aa7c701dfc on base main (dfbacda6fe3a73dbd1f2a658232694fec560c4c1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46415931299/attempts/1"
+            },
+            {
+              "time": "2026-11-30T12:28:15Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536876.2354856.apply-robot.final.1796041672.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46415931299/attempts/1"
             }
           ]
         }
@@ -1506,6 +1634,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 2 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46409077268/attempts/1"
+        },
+        {
+          "time": "2026-11-30T12:28:04Z",
+          "action": "base-selected",
+          "detail": "main at dfbacda6fe3a73dbd1f2a658232694fec560c4c1: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46415931299/attempts/1"
         }
       ]
     }
