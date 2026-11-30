@@ -531,6 +531,51 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46387935118/attempts/1"
         }
       ]
+    },
+    {
+      "id": 536835,
+      "name": "[ovs-dev,v2] pinctrl: Add jitter to periodic GARPs.",
+      "version": 2,
+      "date": "2026-11-30T09:25:14+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=536835",
+      "submitter": {
+        "name": "Howon Park",
+        "email": "hwpark@gabia.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-11-30T09:29:24Z",
+      "patches": [
+        {
+          "id": 2354690,
+          "number": 1,
+          "name": "[ovs-dev,v2] pinctrl: Add jitter to periodic GARPs.",
+          "msgid": "<20261130092514.48472-1-hwpark@gabia.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-11-30T09:29:30Z",
+              "action": "discovered",
+              "detail": "Found in series 536835.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-11-30T09:29:24Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
+        },
+        {
+          "time": "2026-11-30T09:29:30Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46390252490/attempts/1"
+        }
+      ]
     }
   ]
 }
