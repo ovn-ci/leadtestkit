@@ -1467,6 +1467,387 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
         }
       ]
+    },
+    {
+      "id": 536994,
+      "name": "northd: Extend incremental processing to LS datapaths and more port types.",
+      "version": 10,
+      "date": "2026-11-30T18:47:00+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=536994",
+      "submitter": {
+        "name": "Lucas Vargas Dias",
+        "email": "lucas.vdias@magalu.cloud"
+      },
+      "total": 6,
+      "cover_id": 2355237,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "dfbacda6fe3a73dbd1f2a658232694fec560c4c1",
+        "why": "default"
+      },
+      "branch": "series_536994",
+      "discovered": "2026-11-30T18:48:21Z",
+      "started": "2026-11-30T18:48:42Z",
+      "patches": [
+        {
+          "id": 2355238,
+          "number": 1,
+          "name": "[ovs-dev,v10,1/6] northd: Enable incremental processing for localport ports.",
+          "msgid": "<20261130184706.2562656-1-lucas.vdias@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v10 1/6] northd: Enable incremental processing for localport ports.",
+          "sender": {
+            "name": "Lucas Vargas Dias",
+            "email": "lucas.vdias@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "2bbf62c180b1c142cc558e354dd041a13c978cda",
+          "pushed": "2026-11-30T18:49:24Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (dfbacda6fe3a).",
+              "updated": "2026-11-30T18:49:24Z",
+              "completed": "2026-11-30T18:49:24Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536994.2355238.apply-robot.final.1796064522.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "536994-2355238-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-11-30T18:49:27Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T18:48:33Z",
+              "action": "discovered",
+              "detail": "Found in series 536994.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:24Z",
+              "action": "applied",
+              "detail": "Commit 2bbf62c180b1c142cc558e354dd041a13c978cda on base main (dfbacda6fe3a73dbd1f2a658232694fec560c4c1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:26Z",
+              "action": "pushed",
+              "detail": "Updated branch series_536994 to 2bbf62c180b1c142cc558e354dd041a13c978cda.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:27Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 2bbf62c180b1c142cc558e354dd041a13c978cda (request 536994-2355238-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:28Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536994.2355238.apply-robot.final.1796064522.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2355239,
+          "number": 2,
+          "name": "[ovs-dev,v10,2/6] northd: Incrementally process virtual port creation and deletion.",
+          "msgid": "<20261130184712.2562692-1-lucas.vdias@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v10 2/6] northd: Incrementally process virtual port creation and deletion.",
+          "sender": {
+            "name": "Lucas Vargas Dias",
+            "email": "lucas.vdias@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "de0a4def9a6dc203f7b6e7fd4998bace0f530664",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (dfbacda6fe3a).",
+              "updated": "2026-11-30T18:49:24Z",
+              "completed": "2026-11-30T18:49:24Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536994.2355239.apply-robot.final.1796064522.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T18:48:33Z",
+              "action": "discovered",
+              "detail": "Found in series 536994.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:24Z",
+              "action": "applied",
+              "detail": "Commit de0a4def9a6dc203f7b6e7fd4998bace0f530664 on base main (dfbacda6fe3a73dbd1f2a658232694fec560c4c1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:28Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536994.2355239.apply-robot.final.1796064522.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2355240,
+          "number": 3,
+          "name": "[ovs-dev,v10,3/6] northd: Incrementally process logical switch ports of type \"router\".",
+          "msgid": "<20261130184718.2562724-1-lucas.vdias@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v10 3/6] northd: Incrementally process logical switch ports of type \"router\".",
+          "sender": {
+            "name": "Lucas Vargas Dias",
+            "email": "lucas.vdias@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "a9e5cf4c10b18f731d91f23a194c588651886577",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (dfbacda6fe3a).",
+              "updated": "2026-11-30T18:49:24Z",
+              "completed": "2026-11-30T18:49:24Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536994.2355240.apply-robot.final.1796064522.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T18:48:33Z",
+              "action": "discovered",
+              "detail": "Found in series 536994.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:24Z",
+              "action": "applied",
+              "detail": "Commit a9e5cf4c10b18f731d91f23a194c588651886577 on base main (dfbacda6fe3a73dbd1f2a658232694fec560c4c1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:30Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536994.2355240.apply-robot.final.1796064522.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2355242,
+          "number": 4,
+          "name": "[ovs-dev,v10,4/6] northd: Incrementally process logical router ports.",
+          "msgid": "<20261130184723.2562748-1-lucas.vdias@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v10 4/6] northd: Incrementally process logical router ports.",
+          "sender": {
+            "name": "Lucas Vargas Dias",
+            "email": "lucas.vdias@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "160422a3f361ef5635dc73420930bd3206d9c2cf",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (dfbacda6fe3a).",
+              "updated": "2026-11-30T18:49:24Z",
+              "completed": "2026-11-30T18:49:24Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536994.2355242.apply-robot.final.1796064522.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T18:48:33Z",
+              "action": "discovered",
+              "detail": "Found in series 536994.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:24Z",
+              "action": "applied",
+              "detail": "Commit 160422a3f361ef5635dc73420930bd3206d9c2cf on base main (dfbacda6fe3a73dbd1f2a658232694fec560c4c1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:31Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536994.2355242.apply-robot.final.1796064522.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2355241,
+          "number": 5,
+          "name": "[ovs-dev,v10,5/6] northd: Handle dp-group bitmap length change in lflow ref nodes.",
+          "msgid": "<20261130184728.2562780-1-lucas.vdias@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v10 5/6] northd: Handle dp-group bitmap length change in lflow ref nodes.",
+          "sender": {
+            "name": "Lucas Vargas Dias",
+            "email": "lucas.vdias@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "a55fcf3fcfcc27da00e5c996d8a23ca52a367b6d",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (dfbacda6fe3a).",
+              "updated": "2026-11-30T18:49:24Z",
+              "completed": "2026-11-30T18:49:24Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536994.2355241.apply-robot.final.1796064522.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T18:48:33Z",
+              "action": "discovered",
+              "detail": "Found in series 536994.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:24Z",
+              "action": "applied",
+              "detail": "Commit a55fcf3fcfcc27da00e5c996d8a23ca52a367b6d on base main (dfbacda6fe3a73dbd1f2a658232694fec560c4c1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:31Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536994.2355241.apply-robot.final.1796064522.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2355243,
+          "number": 6,
+          "name": "[ovs-dev,v10,6/6] northd: Incrementally process logical switch datapaths.",
+          "msgid": "<20261130184733.2562811-1-lucas.vdias@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v10 6/6] northd: Incrementally process logical switch datapaths.",
+          "sender": {
+            "name": "Lucas Vargas Dias",
+            "email": "lucas.vdias@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "479a355758c8325a5632ee01e4c0ce46cfcadb74",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (dfbacda6fe3a).",
+              "updated": "2026-11-30T18:49:24Z",
+              "completed": "2026-11-30T18:49:24Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536994.2355243.apply-robot.final.1796064522.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-11-30T18:48:33Z",
+              "action": "discovered",
+              "detail": "Found in series 536994.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:24Z",
+              "action": "applied",
+              "detail": "Commit 479a355758c8325a5632ee01e4c0ce46cfcadb74 on base main (dfbacda6fe3a73dbd1f2a658232694fec560c4c1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-11-30T18:49:33Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536994.2355243.apply-robot.final.1796064522.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-11-30T18:48:21Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+        },
+        {
+          "time": "2026-11-30T18:48:33Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 6 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+        },
+        {
+          "time": "2026-11-30T18:49:22Z",
+          "action": "base-selected",
+          "detail": "main at dfbacda6fe3a73dbd1f2a658232694fec560c4c1: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+        }
+      ]
     }
   ]
 }
