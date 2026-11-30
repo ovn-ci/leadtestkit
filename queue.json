@@ -36,8 +36,7 @@
           "status": "pushed",
           "sha": "1e4213bb5d01b265ffc9903cedbf1885df3ac15b",
           "pushed": "2026-11-30T09:14:34Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-11-30T09:25:35Z",
+          "comments_seen": 3798735,
           "runs": [
             {
               "kind": "apply",
@@ -326,8 +325,7 @@
           "status": "pushed",
           "sha": "438e7840471af54ee4940421686a2fb9d7266efa",
           "pushed": "2026-11-30T09:33:50Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-11-30T09:49:29Z",
+          "comments_seen": 3798736,
           "runs": [
             {
               "kind": "apply",
@@ -378,8 +376,8 @@
               "id": 46391713781,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46391713781",
-              "status": "queued",
-              "updated": "2026-11-30T10:25:28Z",
+              "status": "in_progress",
+              "updated": "2026-11-30T11:18:01Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -549,6 +547,13 @@
               "detail": "ovn-kubernetes run 46391713816, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46391713816/attempts/1"
+            },
+            {
+              "time": "2026-11-30T11:18:01Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 46391713781, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46404365746/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46391713781/attempts/1"
             }
           ]
         }
@@ -636,15 +641,23 @@
               "id": 46404445986,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404445986",
-              "status": "in_progress",
-              "updated": "2026-11-30T11:04:29Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-11-30T11:18:01Z",
+              "completed": "2026-11-30T11:18:01Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.536856.2354760.github-robot-checkpatch.pending.1796036057.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536856.2354760.github-robot-checkpatch.final.1796036057.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -668,8 +681,8 @@
               "id": 46404446051,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404446051",
-              "status": "in_progress",
-              "updated": "2026-11-30T11:00:28Z",
+              "status": "queued",
+              "updated": "2026-11-30T11:18:01Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -781,6 +794,27 @@
               "action": "workflow-updated",
               "detail": "Checkpatch run 46404445986, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404445986/attempts/1"
+            },
+            {
+              "time": "2026-11-30T11:18:01Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 46404446051, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46404365746/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404446051/attempts/1"
+            },
+            {
+              "time": "2026-11-30T11:18:01Z",
+              "action": "workflow-updated",
+              "detail": "Checkpatch run 46404445986, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46404365746/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404445986/attempts/1"
+            },
+            {
+              "time": "2026-11-30T11:18:11Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Checkpatch (success). Message-ID: <leadtest.536856.2354760.github-robot-checkpatch.final.1796036057.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46404365746/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46404445986/attempts/1"
             }
           ]
@@ -1301,6 +1335,78 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46402092168/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 536864,
+      "name": "Synchronize EVPN neighbors after complete dumps",
+      "version": 1,
+      "date": "2026-11-30T11:03:13+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=536864",
+      "submitter": {
+        "name": "Guillaume Boutry",
+        "email": "guillaume.boutry@canonical.com"
+      },
+      "total": 2,
+      "cover_id": 2354803,
+      "status": "queued",
+      "discovered": "2026-11-30T11:17:02Z",
+      "patches": [
+        {
+          "id": 2354805,
+          "number": 1,
+          "name": "[ovs-dev,branch-26.09,1/2] neighbor-exchange: Rate-limit error retries.",
+          "msgid": "<20261130110316.1131823-2-guillaume.boutry@canonical.com>",
+          "subject": "[ovs-dev] [PATCH ovn branch-26.09 1/2] neighbor-exchange: Rate-limit error retries.",
+          "sender": {
+            "name": "Guillaume Boutry",
+            "email": "guillaume.boutry@canonical.com"
+          },
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-11-30T11:17:13Z",
+              "action": "discovered",
+              "detail": "Found in series 536864.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46404365746/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2354811,
+          "number": 2,
+          "name": "[ovs-dev,branch-26.09,2/2] neighbor-exchange: Keep state after failed dumps.",
+          "msgid": "<20261130110316.1131823-3-guillaume.boutry@canonical.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-11-30T11:17:13Z",
+              "action": "discovered",
+              "detail": "Found in series 536864.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46404365746/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-11-30T11:17:02Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46404365746/attempts/1"
+        },
+        {
+          "time": "2026-11-30T11:17:19Z",
+          "action": "submitter",
+          "detail": "Patchwork recorded Guillaume Boutry via dev <ovs-dev@openvswitch.org>, rewritten by the list; the sender of the patch email is \"Guillaume Boutry\" <guillaume.boutry@canonical.com>.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46404365746/attempts/1"
+        },
+        {
+          "time": "2026-11-30T11:17:19Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46404365746/attempts/1"
         }
       ]
     }
