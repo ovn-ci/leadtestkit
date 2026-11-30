@@ -11509,7 +11509,7 @@
           "status": "done",
           "sha": "274a871116cbc537e8e9c080af82d2de4f87eb04",
           "pushed": "2026-11-25T14:50:42Z",
-          "comments_seen": 3798848,
+          "comments_seen": 3799017,
           "runs": [
             {
               "kind": "apply",
@@ -11868,7 +11868,7 @@
           "status": "done",
           "sha": "b4b7d62b2fb315c44667088b40f7f2638b0bc694",
           "pushed": "2026-11-25T21:05:02Z",
-          "comments_seen": 3798985,
+          "comments_seen": 3799005,
           "runs": [
             {
               "kind": "apply",
