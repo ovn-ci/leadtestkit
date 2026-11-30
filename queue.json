@@ -1945,15 +1945,23 @@
               "id": 46498594209,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46498594209",
-              "status": "queued",
-              "updated": "2026-11-30T19:47:59Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-11-30T19:59:08Z",
+              "completed": "2026-11-30T19:59:08Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.536994.2355239.github-robot-checkpatch.pending.1796064522.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536994.2355239.github-robot-checkpatch.final.1796064522.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -2084,6 +2092,20 @@
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.536994.2355239.github-robot-ovn-kubernetes.pending.1796064522.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46494910074/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46498594883/attempts/1"
+            },
+            {
+              "time": "2026-11-30T19:59:08Z",
+              "action": "workflow-updated",
+              "detail": "Checkpatch run 46498594209, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46500373056/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46498594209/attempts/1"
+            },
+            {
+              "time": "2026-11-30T19:59:19Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Checkpatch (success). Message-ID: <leadtest.536994.2355239.github-robot-checkpatch.final.1796064522.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46500373056/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46498594209/attempts/1"
             }
           ]
         },
@@ -2338,6 +2360,50 @@
           "action": "base-selected",
           "detail": "main at dfbacda6fe3a73dbd1f2a658232694fec560c4c1: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 537001,
+      "name": "[ovs-dev,v0] controller: Handle local datapath removal incrementally.",
+      "date": "2026-11-30T19:47:49+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537001",
+      "submitter": {
+        "name": "Lucas Vargas Dias",
+        "email": "lucas.vdias@magalu.cloud"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-11-30T19:58:52Z",
+      "patches": [
+        {
+          "id": 2355253,
+          "number": 1,
+          "name": "[ovs-dev,v0] controller: Handle local datapath removal incrementally.",
+          "msgid": "<20261130194749.2634580-1-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-11-30T19:59:03Z",
+              "action": "discovered",
+              "detail": "Found in series 537001.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46500373056/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-11-30T19:58:52Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46500373056/attempts/1"
+        },
+        {
+          "time": "2026-11-30T19:59:03Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46500373056/attempts/1"
         }
       ]
     }
