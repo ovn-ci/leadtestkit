@@ -1331,8 +1331,9 @@
             "name": "Guillaume Boutry",
             "email": "guillaume.boutry@canonical.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "05c4a65250f572893fd83af0b5e73186dce61a8e",
+          "pushed": "2026-11-30T14:23:22Z",
           "runs": [
             {
               "kind": "apply",
@@ -1350,6 +1351,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "536864-2354811-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-11-30T14:23:26Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -1376,6 +1388,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-November/061173.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46413606409/attempts/1"
+            },
+            {
+              "time": "2026-11-30T14:23:24Z",
+              "action": "pushed",
+              "detail": "Updated branch series_536864 to 05c4a65250f572893fd83af0b5e73186dce61a8e.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46433224520/attempts/1"
+            },
+            {
+              "time": "2026-11-30T14:23:26Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 05c4a65250f572893fd83af0b5e73186dce61a8e (request 536864-2354811-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46433224520/attempts/1"
             }
           ]
         }
@@ -1493,15 +1517,24 @@
               "id": 46418930066,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46418930066",
-              "status": "in_progress",
-              "updated": "2026-11-30T14:16:17Z",
+              "status": "completed",
+              "conclusion": "failure",
+              "result": "fail",
+              "updated": "2026-11-30T14:23:16Z",
+              "completed": "2026-11-30T14:23:16Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.536876.2354855.github-robot-build-and-test.pending.1796041672.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536876.2354855.github-robot-build-and-test.final.1796041672.1@ovn.org>"
+              },
+              "reply": {
+                "email": "sent",
+                "message_id": "<leadtest.536876.2354855.github-robot-build-and-test.reply.1796041672.1@ovn.org>"
+              }
             },
             {
               "kind": "push",
@@ -1655,6 +1688,27 @@
               "time": "2026-11-30T14:16:17Z",
               "action": "workflow-updated",
               "detail": "Build and Test run 46418930066, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46433224520/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46418930066/attempts/1"
+            },
+            {
+              "time": "2026-11-30T14:23:16Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 46418930066, attempt 1: completed: failure.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46433224520/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46418930066/attempts/1"
+            },
+            {
+              "time": "2026-11-30T14:23:29Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Build and Test (fail). Message-ID: <leadtest.536876.2354855.github-robot-build-and-test.final.1796041672.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46433224520/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46418930066/attempts/1"
+            },
+            {
+              "time": "2026-11-30T14:23:30Z",
+              "action": "reply-sent",
+              "detail": "Replied about github-robot: Build and Test (fail) to \"Chanyeol Yoon\" <ycy1766@gmail.com>. Message-ID: <leadtest.536876.2354855.github-robot-build-and-test.reply.1796041672.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46433224520/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46418930066/attempts/1"
             }
