@@ -882,7 +882,7 @@
             "name": "Xavier Simonart",
             "email": "xsimonar@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "861e65415b62ad707e5cf698acbc2246e210aec3",
           "pushed": "2026-11-30T17:03:44Z",
           "runs": [
@@ -1170,6 +1170,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.536856.2354759.github-robot-ovn-kubernetes.final.1796036057.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46500373056/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46469013690/attempts/1"
+            },
+            {
+              "time": "2026-11-30T20:18:44Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46503081841/attempts/1"
             }
           ]
         },
@@ -1251,8 +1257,8 @@
               "id": 46491809259,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46491809259",
-              "status": "queued",
-              "updated": "2026-11-30T19:21:11Z",
+              "status": "in_progress",
+              "updated": "2026-11-30T20:18:48Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1372,6 +1378,13 @@
               "action": "check-posted",
               "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-November/061226.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46494910074/attempts/1"
+            },
+            {
+              "time": "2026-11-30T20:18:48Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 46491809259, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46503081841/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46491809259/attempts/1"
             }
           ]
         },
@@ -2432,6 +2445,51 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46500373056/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 537007,
+      "name": "[ovs-dev,v3] nbctl: Fix lr-policy-add with priority 0.",
+      "version": 3,
+      "date": "2026-11-30T20:13:13+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537007",
+      "submitter": {
+        "name": "Mark Michelson",
+        "email": "mmichels@redhat.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-11-30T20:18:26Z",
+      "patches": [
+        {
+          "id": 2355270,
+          "number": 1,
+          "name": "[ovs-dev,v3] nbctl: Fix lr-policy-add with priority 0.",
+          "msgid": "<20261130201320.2509093-1-mmichels@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-11-30T20:18:37Z",
+              "action": "discovered",
+              "detail": "Found in series 537007.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46503081841/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-11-30T20:18:26Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46503081841/attempts/1"
+        },
+        {
+          "time": "2026-11-30T20:18:37Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46503081841/attempts/1"
         }
       ]
     }
