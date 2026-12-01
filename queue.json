@@ -2726,8 +2726,8 @@
               "id": 46575656474,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46575656474",
-              "status": "queued",
-              "updated": "2026-12-01T04:29:15Z",
+              "status": "in_progress",
+              "updated": "2026-12-01T04:32:45Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -2831,6 +2831,13 @@
               "time": "2026-12-01T04:29:41Z",
               "action": "report-sent",
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.536859.2354776.github-robot-ovn-kubernetes.pending.1796099135.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46573726887/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46575656474/attempts/1"
+            },
+            {
+              "time": "2026-12-01T04:32:45Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 46575656474, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46573726887/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46575656474/attempts/1"
             }
