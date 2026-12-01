@@ -2950,8 +2950,9 @@
             "name": "Lucas Vargas Dias",
             "email": "lucas.vdias@magalu.cloud"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "160422a3f361ef5635dc73420930bd3206d9c2cf",
+          "pushed": "2026-12-01T00:19:07Z",
           "runs": [
             {
               "kind": "apply",
@@ -2969,6 +2970,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "536994-2355242-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-01T00:19:11Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -2995,6 +3007,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-November/061219.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46486738070/attempts/1"
+            },
+            {
+              "time": "2026-12-01T00:19:09Z",
+              "action": "pushed",
+              "detail": "Updated branch series_536994 to 160422a3f361ef5635dc73420930bd3206d9c2cf.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46542864391/attempts/1"
+            },
+            {
+              "time": "2026-12-01T00:19:11Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 160422a3f361ef5635dc73420930bd3206d9c2cf (request 536994-2355242-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46542864391/attempts/1"
             }
           ]
         },
