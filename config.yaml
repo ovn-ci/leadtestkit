@@ -17,6 +17,7 @@ upstream:
 
 test_repo:
   repo: ovn-ci/ovn-test
+  sync_interval: 1d
 
 report:
   style: ovs
