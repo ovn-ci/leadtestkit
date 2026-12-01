@@ -2728,6 +2728,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.536859.2354776.apply-robot.final.1796099135.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46573726887/attempts/1"
+            },
+            {
+              "time": "2026-12-01T04:26:00Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061287.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46573726887/attempts/1"
             }
           ]
         }
@@ -4255,6 +4261,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Lucas Vargas Dias\" <lucas.vdias@magalu.cloud>. Message-ID: <leadtest.536994.2355241.github-robot-build-and-test.reply.1796064522.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46573726887/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46564699796/attempts/1"
+            },
+            {
+              "time": "2026-12-01T04:26:11Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061288.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46573726887/attempts/1"
             }
           ]
         },
