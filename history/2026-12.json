@@ -2718,6 +2718,7 @@
           "status": "done",
           "sha": "b38e1f05912f2b5f787bbbf4764dc123c9f4b0b9",
           "pushed": "2026-12-01T04:25:39Z",
+          "comments_seen": 3799666,
           "runs": [
             {
               "kind": "apply",
