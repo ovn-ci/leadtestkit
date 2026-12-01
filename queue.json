@@ -2348,7 +2348,7 @@
             "name": "Xavier Simonart",
             "email": "xsimonar@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "4c13ff3bcf8307ce8dabfe97f73d82019ef26fbc",
           "pushed": "2026-12-01T01:51:31Z",
           "runs": [
@@ -2643,6 +2643,12 @@
               "time": "2026-12-01T04:42:25Z",
               "action": "check-posted",
               "detail": "fail check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061292.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46575536394/attempts/1"
+            },
+            {
+              "time": "2026-12-01T04:45:52Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46575536394/attempts/1"
             }
           ]
@@ -4526,8 +4532,8 @@
               "id": 46570064864,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46570064864",
-              "status": "queued",
-              "updated": "2026-12-01T04:10:48Z",
+              "status": "in_progress",
+              "updated": "2026-12-01T04:45:55Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -4666,6 +4672,13 @@
               "action": "workflow-updated",
               "detail": "ovn-kubernetes run 46570064864, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46571934497/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46570064864/attempts/1"
+            },
+            {
+              "time": "2026-12-01T04:45:55Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 46570064864, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46575536394/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46570064864/attempts/1"
             }
           ]
