@@ -3309,15 +3309,23 @@
               "id": 46544206261,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46544206261",
-              "status": "in_progress",
-              "updated": "2026-12-01T01:31:47Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-01T01:48:04Z",
+              "completed": "2026-12-01T01:48:04Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.536994.2355242.github-robot-build-and-test.pending.1796064522.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.536994.2355242.github-robot-build-and-test.final.1796064522.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -3493,6 +3501,20 @@
               "action": "workflow-updated",
               "detail": "Build and Test run 46544206261, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46551091201/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46544206261/attempts/1"
+            },
+            {
+              "time": "2026-12-01T01:48:04Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 46544206261, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46555103831/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46544206261/attempts/1"
+            },
+            {
+              "time": "2026-12-01T01:48:12Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.536994.2355242.github-robot-build-and-test.final.1796064522.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46555103831/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46544206261/attempts/1"
             }
           ]
@@ -3676,6 +3698,59 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46500373056/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 537052,
+      "name": "[ovs-dev,RFC,v2] controller: Add option to restrict localnet patch ports to their VLAN.",
+      "version": 2,
+      "date": "2026-12-01T01:39:52+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537052",
+      "submitter": {
+        "name": "Howon Park",
+        "email": "hwpark@gabia.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "RFC",
+      "discovered": "2026-12-01T01:47:45Z",
+      "finished": "2026-12-01T01:47:51Z",
+      "patches": [
+        {
+          "id": 2355434,
+          "number": 1,
+          "name": "[ovs-dev,RFC,v2] controller: Add option to restrict localnet patch ports to their VLAN.",
+          "msgid": "<20261201013952.99889-1-hwpark@gabia.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-01T01:47:57Z",
+              "action": "discovered",
+              "detail": "Found in series 537052.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46555103831/attempts/1"
+            },
+            {
+              "time": "2026-12-01T01:47:57Z",
+              "action": "skipped",
+              "detail": "Series skipped: RFC",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46555103831/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-01T01:47:45Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46555103831/attempts/1"
+        },
+        {
+          "time": "2026-12-01T01:47:57Z",
+          "action": "skipped",
+          "detail": "RFC",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46555103831/attempts/1"
         }
       ]
     }
