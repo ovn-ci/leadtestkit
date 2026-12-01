@@ -354,6 +354,51 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46500373056/attempts/1"
         }
       ]
+    },
+    {
+      "id": 537090,
+      "name": "[ovs-dev,v3] features: Detect OVS 32-register support.",
+      "version": 3,
+      "date": "2026-12-01T06:32:58+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537090",
+      "submitter": {
+        "name": "Han Zhou",
+        "email": "hzhou@ovn.org"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-01T06:34:44Z",
+      "patches": [
+        {
+          "id": 2355524,
+          "number": 1,
+          "name": "[ovs-dev,v3] features: Detect OVS 32-register support.",
+          "msgid": "<20261201063258.477361-1-hzhou@ovn.org>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-01T06:34:50Z",
+              "action": "discovered",
+              "detail": "Found in series 537090.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46590219041/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-01T06:34:44Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46590219041/attempts/1"
+        },
+        {
+          "time": "2026-12-01T06:34:50Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46590219041/attempts/1"
+        }
+      ]
     }
   ]
 }
