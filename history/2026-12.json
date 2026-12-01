@@ -1,0 +1,58 @@
+{
+  "schema": 16,
+  "series": [
+    {
+      "id": 537044,
+      "name": "[ovs-dev,RFC] tests: Add HA chassis group partition tests.",
+      "version": 1,
+      "date": "2026-12-01T00:08:56+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537044",
+      "submitter": {
+        "name": "Srikar Tati",
+        "email": "srikar.tati@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "RFC",
+      "discovered": "2026-12-01T00:12:47Z",
+      "finished": "2026-12-01T00:12:47Z",
+      "patches": [
+        {
+          "id": 2355414,
+          "number": 1,
+          "name": "[ovs-dev,RFC] tests: Add HA chassis group partition tests.",
+          "msgid": "<20261201000856.88360-1-srikar.tati@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-01T00:12:52Z",
+              "action": "discovered",
+              "detail": "Found in series 537044.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46540728056/attempts/1"
+            },
+            {
+              "time": "2026-12-01T00:12:52Z",
+              "action": "skipped",
+              "detail": "Series skipped: RFC",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46540728056/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-01T00:12:47Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46540728056/attempts/1"
+        },
+        {
+          "time": "2026-12-01T00:12:52Z",
+          "action": "skipped",
+          "detail": "RFC",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46540728056/attempts/1"
+        }
+      ]
+    }
+  ]
+}
