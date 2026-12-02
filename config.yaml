@@ -32,6 +32,10 @@ report:
       workflows: [apply-robot, Checkpatch]
     # Make submitters answer on ovs-dev.
     reply_to: ovs-dev@openvswitch.org
+  # List the failed tests of these workflows in reports.
+  workflow_logs_format:
+    Build and Test: autotest
+    ovn-kubernetes: ginkgo
 
 archive:
   reports_url: https://mail.openvswitch.org/pipermail/ovs-build/
