@@ -487,6 +487,12 @@
               "detail": "ovn-kubernetes run 46862269912, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46863417141/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46862269912/attempts/1"
+            },
+            {
+              "time": "2026-12-02T10:54:03Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061355.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46863417141/attempts/1"
             }
           ]
         }
