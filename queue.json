@@ -37,6 +37,8 @@
           "sha": "434bfa0c192b5616fdb4aecedb1a42c84492354f",
           "pushed": "2026-12-02T09:51:02Z",
           "comments_seen": 3800478,
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-02T11:40:12Z",
           "runs": [
             {
               "kind": "apply",
