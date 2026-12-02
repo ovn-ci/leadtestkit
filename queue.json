@@ -267,6 +267,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46945182639/attempts/1"
+            },
+            {
+              "time": "2026-12-02T19:45:59Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061385.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46954477735/attempts/1"
             }
           ]
         },
@@ -473,6 +479,12 @@
               "action": "check-posted",
               "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061382.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46942753566/attempts/1"
+            },
+            {
+              "time": "2026-12-02T19:45:47Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061384.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46954477735/attempts/1"
             }
           ]
         },
@@ -677,6 +689,12 @@
               "time": "2026-12-02T19:45:31Z",
               "action": "check-posted",
               "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/ovn-ci/ovn-test/actions/runs/46950360138.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46954477735/attempts/1"
+            },
+            {
+              "time": "2026-12-02T19:46:10Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061387.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46954477735/attempts/1"
             }
           ]
