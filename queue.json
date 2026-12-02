@@ -91,6 +91,21 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "push",
+              "workflow": "ovn-kubernetes",
+              "id": 46927160941,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/46927160941",
+              "status": "in_progress",
+              "updated": "2026-12-02T17:58:26Z",
+              "pending": {
+                "email": "sent",
+                "message_id": "<leadtest.537626.2357062.github-robot-ovn-kubernetes.pending.1796229337.1@ovn.org>"
+              },
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -163,6 +178,20 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.537626.2357062.github-robot-build-and-test.final.1796229337.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46934135392/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46927160815/attempts/1"
+            },
+            {
+              "time": "2026-12-02T17:58:26Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 46927160941, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46934135392/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46927160941/attempts/1"
+            },
+            {
+              "time": "2026-12-02T17:58:30Z",
+              "action": "report-sent",
+              "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.537626.2357062.github-robot-ovn-kubernetes.pending.1796229337.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46934135392/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46927160941/attempts/1"
             }
           ]
         },
