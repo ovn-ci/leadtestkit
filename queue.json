@@ -1,4 +1,125 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 537507,
+      "name": "[ovs-dev] automake: Disable LTO for ovstest binaries.",
+      "version": 1,
+      "date": "2026-12-02T09:47:55+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537507",
+      "submitter": {
+        "name": "Ales Musil",
+        "email": "amusil@redhat.com"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "29848aca31bebbf18ec712f15add9876a6b01536",
+        "why": "default"
+      },
+      "branch": "series_537507",
+      "discovered": "2026-12-02T09:50:48Z",
+      "started": "2026-12-02T09:50:55Z",
+      "patches": [
+        {
+          "id": 2356715,
+          "number": 1,
+          "name": "[ovs-dev] automake: Disable LTO for ovstest binaries.",
+          "msgid": "<20261202094755.924908-1-amusil@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn] automake: Disable LTO for ovstest binaries.",
+          "sender": {
+            "name": "Ales Musil",
+            "email": "amusil@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "434bfa0c192b5616fdb4aecedb1a42c84492354f",
+          "pushed": "2026-12-02T09:51:02Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (29848aca31be).",
+              "updated": "2026-12-02T09:51:02Z",
+              "completed": "2026-12-02T09:51:02Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537507.2356715.apply-robot.final.1796205055.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537507-2356715-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-02T09:51:06Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-02T09:50:54Z",
+              "action": "discovered",
+              "detail": "Found in series 537507.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46853234605/attempts/1"
+            },
+            {
+              "time": "2026-12-02T09:51:02Z",
+              "action": "applied",
+              "detail": "Commit 434bfa0c192b5616fdb4aecedb1a42c84492354f on base main (29848aca31bebbf18ec712f15add9876a6b01536).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46853234605/attempts/1"
+            },
+            {
+              "time": "2026-12-02T09:51:04Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537507 to 434bfa0c192b5616fdb4aecedb1a42c84492354f.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46853234605/attempts/1"
+            },
+            {
+              "time": "2026-12-02T09:51:06Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 434bfa0c192b5616fdb4aecedb1a42c84492354f (request 537507-2356715-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46853234605/attempts/1"
+            },
+            {
+              "time": "2026-12-02T09:51:07Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537507.2356715.apply-robot.final.1796205055.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46853234605/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-02T09:50:48Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46853234605/attempts/1"
+        },
+        {
+          "time": "2026-12-02T09:50:54Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46853234605/attempts/1"
+        },
+        {
+          "time": "2026-12-02T09:51:00Z",
+          "action": "base-selected",
+          "detail": "main at 29848aca31bebbf18ec712f15add9876a6b01536: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46853234605/attempts/1"
+        }
+      ]
+    }
+  ]
 }
