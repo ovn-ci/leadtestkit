@@ -266,6 +266,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Howon Park\" <hwpark@gabia.com>. Message-ID: <leadtest.537413.2356402.github-robot-build-and-test.reply.1796174724.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46790964564/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46787098893/attempts/1"
+            },
+            {
+              "time": "2026-12-02T02:09:01Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061324.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46792082265/attempts/1"
             }
           ]
         }
