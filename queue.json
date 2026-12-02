@@ -37,6 +37,8 @@
           "status": "pushed",
           "sha": "c8084a242017b3569d8e650be25738f3f7acbc1d",
           "pushed": "2026-12-02T16:36:46Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-02T16:45:26Z",
           "runs": [
             {
               "kind": "apply",
@@ -112,6 +114,8 @@
           },
           "status": "applied",
           "sha": "0d971e5b9c3cf1b1b15182847e54737512d9ad32",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-02T16:45:26Z",
           "runs": [
             {
               "kind": "apply",
@@ -164,6 +168,8 @@
           },
           "status": "applied",
           "sha": "78b8ddd1f46108e20d328f38dd1ab8dae38d9ae7",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-02T16:45:26Z",
           "runs": [
             {
               "kind": "apply",
@@ -216,6 +222,8 @@
           },
           "status": "applied",
           "sha": "c59b0360a28ca84899990014dac56b77b77c332d",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-02T16:45:26Z",
           "runs": [
             {
               "kind": "apply",
@@ -268,6 +276,8 @@
           },
           "status": "applied",
           "sha": "aa30a7825ff794149dd0f574db5b64811a8f6000",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-02T16:45:26Z",
           "runs": [
             {
               "kind": "apply",
