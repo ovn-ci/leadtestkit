@@ -521,6 +521,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46957357737/attempts/1"
+            },
+            {
+              "time": "2026-12-02T20:22:47Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061390.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46960185060/attempts/1"
             }
           ]
         },
@@ -754,6 +760,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.537626.2357067.github-robot-build-and-test.final.1796229337.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46957357737/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46950360138/attempts/1"
+            },
+            {
+              "time": "2026-12-02T20:22:58Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061391.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46960185060/attempts/1"
             }
           ]
         },
@@ -945,6 +957,12 @@
               "detail": "ovn-kubernetes run 46959077907, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46960185060/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46959077907/attempts/1"
+            },
+            {
+              "time": "2026-12-02T20:23:12Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061392.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46960185060/attempts/1"
             }
           ]
         },
