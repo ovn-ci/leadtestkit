@@ -813,7 +813,7 @@
             "name": "Han Zhou",
             "email": "hzhou@ovn.org"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "c59b0360a28ca84899990014dac56b77b77c332d",
           "pushed": "2026-12-02T20:03:47Z",
           "comments_pending": true,
@@ -1061,6 +1061,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.537626.2357064.github-robot-ovn-kubernetes.final.1796229337.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46987200361/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46959077907/attempts/1"
+            },
+            {
+              "time": "2026-12-02T22:54:21Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46987200361/attempts/1"
             }
           ]
         },
