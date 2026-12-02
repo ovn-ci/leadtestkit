@@ -37,6 +37,8 @@
           "sha": "434bfa0c192b5616fdb4aecedb1a42c84492354f",
           "pushed": "2026-12-02T09:51:02Z",
           "comments_seen": 3800443,
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-02T10:32:35Z",
           "runs": [
             {
               "kind": "apply",
@@ -281,21 +283,90 @@
         "email": "dceara@redhat.com"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "29848aca31bebbf18ec712f15add9876a6b01536",
+        "why": "default"
+      },
+      "branch": "series_537516",
       "discovered": "2026-12-02T10:31:14Z",
+      "started": "2026-12-02T10:32:44Z",
       "patches": [
         {
           "id": 2356787,
           "number": 1,
           "name": "[ovs-dev] binding: Exit I-P early if handling port_binding changes fails.",
           "msgid": "<20261202103043.1314504-1-dceara@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn] binding: Exit I-P early if handling port_binding changes fails.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "91d84044dc0ad931765c996f397ffd7bbd650b80",
+          "pushed": "2026-12-02T10:32:48Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (29848aca31be).",
+              "updated": "2026-12-02T10:32:48Z",
+              "completed": "2026-12-02T10:32:48Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537516.2356787.apply-robot.final.1796207564.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537516-2356787-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-02T10:32:52Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-02T10:31:20Z",
               "action": "discovered",
               "detail": "Found in series 537516.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46858320056/attempts/1"
+            },
+            {
+              "time": "2026-12-02T10:32:48Z",
+              "action": "applied",
+              "detail": "Commit 91d84044dc0ad931765c996f397ffd7bbd650b80 on base main (29848aca31bebbf18ec712f15add9876a6b01536).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46860881438/attempts/1"
+            },
+            {
+              "time": "2026-12-02T10:32:50Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537516 to 91d84044dc0ad931765c996f397ffd7bbd650b80.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46860881438/attempts/1"
+            },
+            {
+              "time": "2026-12-02T10:32:52Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 91d84044dc0ad931765c996f397ffd7bbd650b80 (request 537516-2356787-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46860881438/attempts/1"
+            },
+            {
+              "time": "2026-12-02T10:32:53Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537516.2356787.apply-robot.final.1796207564.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46860881438/attempts/1"
             }
           ]
         }
@@ -312,6 +383,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46858320056/attempts/1"
+        },
+        {
+          "time": "2026-12-02T10:32:46Z",
+          "action": "base-selected",
+          "detail": "main at 29848aca31bebbf18ec712f15add9876a6b01536: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46860881438/attempts/1"
         }
       ]
     }
