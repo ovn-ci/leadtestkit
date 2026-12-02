@@ -1,4 +1,392 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 537626,
+      "name": "Install learned routes of gateway routers locally.",
+      "version": 1,
+      "date": "2026-12-02T16:32:45+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537626",
+      "submitter": {
+        "name": "Han Zhou",
+        "email": "hzhou@ovn.org"
+      },
+      "total": 6,
+      "cover_id": 2357063,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "fbd07918571e30396721cfea61f8b60059f594a3",
+        "why": "default"
+      },
+      "branch": "series_537626",
+      "discovered": "2026-12-02T16:35:13Z",
+      "started": "2026-12-02T16:35:37Z",
+      "patches": [
+        {
+          "id": 2357062,
+          "number": 1,
+          "name": "[ovs-dev,1/6] controller: Drain the netlink socket after a receive buffer overflow.",
+          "msgid": "<20261202163250.211157-2-hzhou@ovn.org>",
+          "subject": "[ovs-dev] [PATCH ovn 1/6] controller: Drain the netlink socket after a receive buffer overflow.",
+          "sender": {
+            "name": "Han Zhou",
+            "email": "hzhou@ovn.org"
+          },
+          "status": "pushed",
+          "sha": "c8084a242017b3569d8e650be25738f3f7acbc1d",
+          "pushed": "2026-12-02T16:36:46Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (fbd07918571e).",
+              "updated": "2026-12-02T16:36:46Z",
+              "completed": "2026-12-02T16:36:46Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537626.2357062.apply-robot.final.1796229337.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537626-2357062-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-02T16:36:50Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-02T16:35:26Z",
+              "action": "discovered",
+              "detail": "Found in series 537626.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:46Z",
+              "action": "applied",
+              "detail": "Commit c8084a242017b3569d8e650be25738f3f7acbc1d on base main (fbd07918571e30396721cfea61f8b60059f594a3).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:48Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537626 to c8084a242017b3569d8e650be25738f3f7acbc1d.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:50Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit c8084a242017b3569d8e650be25738f3f7acbc1d (request 537626-2357062-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:50Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537626.2357062.apply-robot.final.1796229337.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2357065,
+          "number": 2,
+          "name": "[ovs-dev,2/6] lib: Share logical router route priority calculation.",
+          "msgid": "<20261202163250.211157-3-hzhou@ovn.org>",
+          "subject": "[ovs-dev] [PATCH ovn 2/6] lib: Share logical router route priority calculation.",
+          "sender": {
+            "name": "Han Zhou",
+            "email": "hzhou@ovn.org"
+          },
+          "status": "applied",
+          "sha": "0d971e5b9c3cf1b1b15182847e54737512d9ad32",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (fbd07918571e).",
+              "updated": "2026-12-02T16:36:46Z",
+              "completed": "2026-12-02T16:36:46Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537626.2357065.apply-robot.final.1796229337.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-02T16:35:26Z",
+              "action": "discovered",
+              "detail": "Found in series 537626.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:46Z",
+              "action": "applied",
+              "detail": "Commit 0d971e5b9c3cf1b1b15182847e54737512d9ad32 on base main (fbd07918571e30396721cfea61f8b60059f594a3).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:51Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537626.2357065.apply-robot.final.1796229337.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2357067,
+          "number": 3,
+          "name": "[ovs-dev,3/6] controller: Add a chassis-local learned route table.",
+          "msgid": "<20261202163250.211157-4-hzhou@ovn.org>",
+          "subject": "[ovs-dev] [PATCH ovn 3/6] controller: Add a chassis-local learned route table.",
+          "sender": {
+            "name": "Han Zhou",
+            "email": "hzhou@ovn.org"
+          },
+          "status": "applied",
+          "sha": "78b8ddd1f46108e20d328f38dd1ab8dae38d9ae7",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (fbd07918571e).",
+              "updated": "2026-12-02T16:36:46Z",
+              "completed": "2026-12-02T16:36:46Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537626.2357067.apply-robot.final.1796229337.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-02T16:35:26Z",
+              "action": "discovered",
+              "detail": "Found in series 537626.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:46Z",
+              "action": "applied",
+              "detail": "Commit 78b8ddd1f46108e20d328f38dd1ab8dae38d9ae7 on base main (fbd07918571e30396721cfea61f8b60059f594a3).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:51Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537626.2357067.apply-robot.final.1796229337.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2357064,
+          "number": 4,
+          "name": "[ovs-dev,4/6] northd: Skip learned routes that ovn-controller installs itself.",
+          "msgid": "<20261202163250.211157-5-hzhou@ovn.org>",
+          "subject": "[ovs-dev] [PATCH ovn 4/6] northd: Skip learned routes that ovn-controller installs itself.",
+          "sender": {
+            "name": "Han Zhou",
+            "email": "hzhou@ovn.org"
+          },
+          "status": "applied",
+          "sha": "c59b0360a28ca84899990014dac56b77b77c332d",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (fbd07918571e).",
+              "updated": "2026-12-02T16:36:46Z",
+              "completed": "2026-12-02T16:36:46Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537626.2357064.apply-robot.final.1796229337.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-02T16:35:26Z",
+              "action": "discovered",
+              "detail": "Found in series 537626.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:46Z",
+              "action": "applied",
+              "detail": "Commit c59b0360a28ca84899990014dac56b77b77c332d on base main (fbd07918571e30396721cfea61f8b60059f594a3).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:53Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537626.2357064.apply-robot.final.1796229337.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2357066,
+          "number": 5,
+          "name": "[ovs-dev,5/6] tests: Add dynamic routing learned route performance tests.",
+          "msgid": "<20261202163250.211157-6-hzhou@ovn.org>",
+          "subject": "[ovs-dev] [PATCH ovn 5/6] tests: Add dynamic routing learned route performance tests.",
+          "sender": {
+            "name": "Han Zhou",
+            "email": "hzhou@ovn.org"
+          },
+          "status": "applied",
+          "sha": "aa30a7825ff794149dd0f574db5b64811a8f6000",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (fbd07918571e).",
+              "updated": "2026-12-02T16:36:46Z",
+              "completed": "2026-12-02T16:36:46Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537626.2357066.apply-robot.final.1796229337.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-02T16:35:26Z",
+              "action": "discovered",
+              "detail": "Found in series 537626.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:46Z",
+              "action": "applied",
+              "detail": "Commit aa30a7825ff794149dd0f574db5b64811a8f6000 on base main (fbd07918571e30396721cfea61f8b60059f594a3).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:53Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537626.2357066.apply-robot.final.1796229337.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2357068,
+          "number": 6,
+          "name": "[ovs-dev,6/6] controller: Install learned routes of gateway routers locally.",
+          "msgid": "<20261202163250.211157-7-hzhou@ovn.org>",
+          "subject": "[ovs-dev] [PATCH ovn 6/6] controller: Install learned routes of gateway routers locally.",
+          "sender": {
+            "name": "Han Zhou",
+            "email": "hzhou@ovn.org"
+          },
+          "status": "apply-failed",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "fail",
+              "details": "Failed to apply on top of main (fbd07918571e):\n\nApplying: controller: Install learned routes of gateway routers locally.\nPatch failed at 0001 controller: Install learned routes of gateway routers locally.\n\nerror: sha1 information is lacking or useless (tests/system-ovn.at).\nerror: could not build fake ancestor",
+              "updated": "2026-12-02T16:36:46Z",
+              "completed": "2026-12-02T16:36:46Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537626.2357068.apply-robot.final.1796229337.1@ovn.org>"
+              },
+              "reply": {
+                "email": "sent",
+                "message_id": "<leadtest.537626.2357068.apply-robot.reply.1796229337.1@ovn.org>"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-02T16:35:26Z",
+              "action": "discovered",
+              "detail": "Found in series 537626.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:46Z",
+              "action": "apply-failed",
+              "detail": "Failed to apply on top of main (fbd07918571e):\n\nApplying: controller: Install learned routes of gateway routers locally.\nPatch failed at 0001 controller: Install learned routes of gateway routers locally.\n\nerror: sha1 information is lacking or useless (tests/system-ovn.at).\nerror: could not build fake ancestor",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:54Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (fail). Message-ID: <leadtest.537626.2357068.apply-robot.final.1796229337.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            },
+            {
+              "time": "2026-12-02T16:36:55Z",
+              "action": "reply-sent",
+              "detail": "Replied about apply-robot (fail) to \"Han Zhou\" <hzhou@ovn.org>, ovs-dev@openvswitch.org. Message-ID: <leadtest.537626.2357068.apply-robot.reply.1796229337.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-02T16:35:13Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+        },
+        {
+          "time": "2026-12-02T16:35:26Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 6 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+        },
+        {
+          "time": "2026-12-02T16:36:44Z",
+          "action": "base-selected",
+          "detail": "main at fbd07918571e30396721cfea61f8b60059f594a3: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/46925261327/attempts/1"
+        }
+      ]
+    }
+  ]
 }
