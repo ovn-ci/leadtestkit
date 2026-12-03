@@ -453,8 +453,7 @@
           "status": "pushed",
           "sha": "b0119bbeedca4d86b3475a3743e5c56f658a5ac2",
           "pushed": "2026-12-03T12:47:08Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-03T13:06:21Z",
+          "comments_seen": 3801415,
           "runs": [
             {
               "kind": "apply",
@@ -509,6 +508,7 @@
               "status": "in_progress",
               "updated": "2026-12-03T13:11:09Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.537878.2357821.github-robot-build-and-test.pending.1796302025.1@ovn.org>"
               },
@@ -524,6 +524,7 @@
               "status": "queued",
               "updated": "2026-12-03T13:06:23Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.537878.2357821.github-robot-ovn-kubernetes.pending.1796302025.1@ovn.org>"
               },
@@ -631,6 +632,18 @@
               "detail": "Build and Test run 47109040476, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47110288573/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47109040476/attempts/1"
+            },
+            {
+              "time": "2026-12-03T13:16:08Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/ovn-ci/ovn-test/actions/runs/47109040476.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47110288573/attempts/1"
+            },
+            {
+              "time": "2026-12-03T13:16:14Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/47109040513.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47110288573/attempts/1"
             }
           ]
         }
