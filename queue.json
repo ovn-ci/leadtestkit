@@ -636,6 +636,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Zhang Hua\" <joshua.zhang@canonical.com>. Message-ID: <leadtest.537813.2357538.github-robot-build-and-test.reply.1796286330.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47078230741/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47066406090/attempts/1"
+            },
+            {
+              "time": "2026-12-03T09:55:39Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061445.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47080744933/attempts/1"
             }
           ]
         }
