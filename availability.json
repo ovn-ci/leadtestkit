@@ -3210,6 +3210,10 @@
     {
       "hour": "2026-12-03T09:00:00Z",
       "tries": 64
+    },
+    {
+      "hour": "2026-12-03T10:00:00Z",
+      "tries": 3
     }
   ],
   "patchwork_daily_tries": [
