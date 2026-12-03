@@ -789,21 +789,90 @@
         "email": "joshua.zhang@canonical.com"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "fbd07918571e30396721cfea61f8b60059f594a3",
+        "why": "default"
+      },
+      "branch": "series_537805",
       "discovered": "2026-12-03T07:05:30Z",
+      "started": "2026-12-03T07:18:10Z",
       "patches": [
         {
           "id": 2357522,
           "number": 1,
           "name": "[ovs-dev] utilities: Add manpage for ovn-brctl.",
           "msgid": "<20261203070309.336343-1-joshua.zhang@canonical.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn] utilities: Add manpage for ovn-brctl.",
+          "sender": {
+            "name": "Zhang Hua",
+            "email": "joshua.zhang@canonical.com"
+          },
+          "status": "pushed",
+          "sha": "09bc4f47d5f04f73a194f45477babc88a219a6c4",
+          "pushed": "2026-12-03T07:18:13Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (fbd07918571e).",
+              "updated": "2026-12-03T07:18:13Z",
+              "completed": "2026-12-03T07:18:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537805.2357522.apply-robot.final.1796282290.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537805-2357522-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-03T07:18:16Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-03T07:05:42Z",
               "action": "discovered",
               "detail": "Found in series 537805.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
+            },
+            {
+              "time": "2026-12-03T07:18:13Z",
+              "action": "applied",
+              "detail": "Commit 09bc4f47d5f04f73a194f45477babc88a219a6c4 on base main (fbd07918571e30396721cfea61f8b60059f594a3).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47055672507/attempts/1"
+            },
+            {
+              "time": "2026-12-03T07:18:15Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537805 to 09bc4f47d5f04f73a194f45477babc88a219a6c4.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47055672507/attempts/1"
+            },
+            {
+              "time": "2026-12-03T07:18:16Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 09bc4f47d5f04f73a194f45477babc88a219a6c4 (request 537805-2357522-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47055672507/attempts/1"
+            },
+            {
+              "time": "2026-12-03T07:18:18Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537805.2357522.apply-robot.final.1796282290.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47055672507/attempts/1"
             }
           ]
         }
@@ -820,6 +889,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
+        },
+        {
+          "time": "2026-12-03T07:18:11Z",
+          "action": "base-selected",
+          "detail": "main at fbd07918571e30396721cfea61f8b60059f594a3: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47055672507/attempts/1"
         }
       ]
     }
