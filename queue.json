@@ -701,6 +701,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Ales Musil\" <amusil@redhat.com>. Message-ID: <leadtest.537878.2357821.github-robot-build-and-test.reply.1796302025.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47112820999/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47109040476/attempts/1"
+            },
+            {
+              "time": "2026-12-03T13:33:05Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061456.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47115411080/attempts/1"
             }
           ]
         }
