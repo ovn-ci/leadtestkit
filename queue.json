@@ -557,6 +557,96 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
         }
       ]
+    },
+    {
+      "id": 537804,
+      "name": "[ovs-dev,v4] controller: Add option to restrict localnet patch ports to their VLAN.",
+      "version": 4,
+      "date": "2026-12-03T07:02:36+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537804",
+      "submitter": {
+        "name": "Howon Park",
+        "email": "hwpark@gabia.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-03T07:05:30Z",
+      "patches": [
+        {
+          "id": 2357521,
+          "number": 1,
+          "name": "[ovs-dev,v4] controller: Add option to restrict localnet patch ports to their VLAN.",
+          "msgid": "<20261203070236.1302-1-hwpark@gabia.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-03T07:05:36Z",
+              "action": "discovered",
+              "detail": "Found in series 537804.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-03T07:05:30Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
+        },
+        {
+          "time": "2026-12-03T07:05:36Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 537805,
+      "name": "[ovs-dev] utilities: Add manpage for ovn-brctl.",
+      "version": 1,
+      "date": "2026-12-03T07:03:09+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537805",
+      "submitter": {
+        "name": "Zhang Hua",
+        "email": "joshua.zhang@canonical.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-03T07:05:30Z",
+      "patches": [
+        {
+          "id": 2357522,
+          "number": 1,
+          "name": "[ovs-dev] utilities: Add manpage for ovn-brctl.",
+          "msgid": "<20261203070309.336343-1-joshua.zhang@canonical.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-03T07:05:42Z",
+              "action": "discovered",
+              "detail": "Found in series 537805.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-03T07:05:30Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
+        },
+        {
+          "time": "2026-12-03T07:05:42Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
+        }
+      ]
     }
   ]
 }
