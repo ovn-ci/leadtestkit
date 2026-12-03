@@ -86,16 +86,24 @@
               "id": 47066406090,
               "attempt": 2,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47066406090",
-              "status": "in_progress",
-              "updated": "2026-12-03T12:43:31Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-03T13:06:22Z",
+              "completed": "2026-12-03T13:06:22Z",
               "min_attempt": 1,
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.537813.2357538.github-robot-build-and-test.pending.1796286330.2@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537813.2357538.github-robot-build-and-test.final.1796286330.2@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -365,6 +373,20 @@
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.537813.2357538.github-robot-ovn-kubernetes.pending.1796286330.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47107809899/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47066406076/attempts/2"
+            },
+            {
+              "time": "2026-12-03T13:06:22Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 47066406090, attempt 2: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47110288573/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47066406090/attempts/2"
+            },
+            {
+              "time": "2026-12-03T13:06:33Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.537813.2357538.github-robot-build-and-test.final.1796286330.2@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47110288573/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47066406090/attempts/2"
             }
           ]
         }
@@ -431,6 +453,8 @@
           "status": "pushed",
           "sha": "b0119bbeedca4d86b3475a3743e5c56f658a5ac2",
           "pushed": "2026-12-03T12:47:08Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-03T13:06:21Z",
           "runs": [
             {
               "kind": "apply",
@@ -497,8 +521,8 @@
               "id": 47109040513,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47109040513",
-              "status": "in_progress",
-              "updated": "2026-12-03T12:51:43Z",
+              "status": "queued",
+              "updated": "2026-12-03T13:06:23Z",
               "pending": {
                 "email": "sent",
                 "message_id": "<leadtest.537878.2357821.github-robot-ovn-kubernetes.pending.1796302025.1@ovn.org>"
@@ -592,6 +616,13 @@
               "action": "report-sent",
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.537878.2357821.github-robot-ovn-kubernetes.pending.1796302025.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47107809899/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47109040513/attempts/1"
+            },
+            {
+              "time": "2026-12-03T13:06:23Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 47109040513, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47110288573/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47109040513/attempts/1"
             }
           ]
