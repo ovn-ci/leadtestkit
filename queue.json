@@ -33,7 +33,7 @@
             "name": "Mark Michelson",
             "email": "mmichels@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "d54e54fc59a43d1a02e62aae8c76967835c470e0",
           "pushed": "2026-12-03T20:55:19Z",
           "comments_seen": 3801725,
@@ -303,6 +303,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.538033.2358247.github-robot-ovn-kubernetes.final.1796331314.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47224695120/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47201086122/attempts/1"
+            },
+            {
+              "time": "2026-12-03T23:28:12Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47227065374/attempts/1"
             }
           ]
         }
@@ -643,8 +649,9 @@
             "name": "Mark Michelson",
             "email": "mmichels@redhat.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "aea7496db9e65168e421ec18326fd051475e4154",
+          "pushed": "2026-12-03T23:28:18Z",
           "runs": [
             {
               "kind": "apply",
@@ -662,6 +669,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538035-2358260-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-03T23:28:22Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -688,6 +706,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061470.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
+            },
+            {
+              "time": "2026-12-03T23:28:20Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538035 to aea7496db9e65168e421ec18326fd051475e4154.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47227065374/attempts/1"
+            },
+            {
+              "time": "2026-12-03T23:28:22Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit aea7496db9e65168e421ec18326fd051475e4154 (request 538035-2358260-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47227065374/attempts/1"
             }
           ]
         },
