@@ -8206,8 +8206,6 @@
           "status": "done",
           "sha": "22890862d6d16990fdc13ba92c92772b1da5d92a",
           "pushed": "2026-12-03T04:29:49Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-03T04:44:30Z",
           "runs": [
             {
               "kind": "apply",
@@ -8463,6 +8461,12 @@
               "action": "check-posted",
               "detail": "success check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061426.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
+            },
+            {
+              "time": "2026-12-03T11:17:15Z",
+              "action": "comments-skipped",
+              "detail": "Gave up waiting for comments: none in 6h0m0s of Patchwork being available since the activity was detected at 2026-12-03T04:44:30Z.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47093197787/attempts/1"
             }
           ]
         },
@@ -8479,8 +8483,6 @@
           "status": "done",
           "sha": "b78180df1715fd4e6f9d54f73289a3de80009a54",
           "pushed": "2026-12-03T04:45:01Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-03T04:44:30Z",
           "runs": [
             {
               "kind": "apply",
@@ -8736,6 +8738,12 @@
               "action": "check-posted",
               "detail": "success check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061435.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47059759218/attempts/1"
+            },
+            {
+              "time": "2026-12-03T11:17:21Z",
+              "action": "comments-skipped",
+              "detail": "Gave up waiting for comments: none in 6h0m0s of Patchwork being available since the activity was detected at 2026-12-03T04:44:30Z.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47093197787/attempts/1"
             }
           ]
         }
