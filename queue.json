@@ -34,7 +34,7 @@
             "name": "Chanyeol Yoon",
             "email": "ycy1766@gmail.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "22890862d6d16990fdc13ba92c92772b1da5d92a",
           "pushed": "2026-12-03T04:29:49Z",
           "comments_pending": true,
@@ -282,6 +282,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.537761.2357380.github-robot-ovn-kubernetes.final.1796272170.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47051737149/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47035679430/attempts/1"
+            },
+            {
+              "time": "2026-12-03T06:55:25Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47053673154/attempts/1"
             }
           ]
         },
