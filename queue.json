@@ -35,7 +35,8 @@
           },
           "status": "pushed",
           "sha": "d9b4d73d0a58ff5ab608f90363e66ece9da66130",
-          "pushed": "2026-12-03T07:11:13Z",
+          "pushed": "2026-12-03T09:19:25Z",
+          "comments_seen": 3801216,
           "runs": [
             {
               "kind": "apply",
@@ -85,24 +86,12 @@
               "id": 47055883056,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47055883056",
-              "status": "completed",
-              "conclusion": "failure",
-              "result": "fail",
-              "updated": "2026-12-03T07:52:27Z",
-              "completed": "2026-12-03T07:52:27Z",
-              "pending": {
-                "check": "posted",
-                "email": "sent",
-                "message_id": "<leadtest.537804.2357521.github-robot-build-and-test.pending.1796281868.1@ovn.org>"
-              },
-              "final": {
-                "email": "sent",
-                "message_id": "<leadtest.537804.2357521.github-robot-build-and-test.final.1796281868.1@ovn.org>"
-              },
-              "reply": {
-                "email": "sent",
-                "message_id": "<leadtest.537804.2357521.github-robot-build-and-test.reply.1796281868.1@ovn.org>"
-              }
+              "status": "requested",
+              "updated": "2026-12-03T09:19:25Z",
+              "min_attempt": 1,
+              "pending": {},
+              "final": {},
+              "reply": {}
             },
             {
               "kind": "push",
@@ -265,6 +254,25 @@
               "action": "check-posted",
               "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061437.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47061859869/attempts/1"
+            },
+            {
+              "time": "2026-12-03T09:19:25Z",
+              "action": "recheck-requested",
+              "detail": "Comment 3801216: recheck github-robot-_Build_and_Test.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47073275827/attempts/1"
+            },
+            {
+              "time": "2026-12-03T09:19:26Z",
+              "action": "rerun",
+              "detail": "Restarted github-robot: Build and Test run 47055883056 after attempt 1.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47073275827/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47055883056/attempts/1"
+            },
+            {
+              "time": "2026-12-03T09:19:26Z",
+              "action": "recheck-started",
+              "detail": "1 reruns accepted; 0 workflows queued for dispatch.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47073275827/attempts/1"
             }
           ]
         }
