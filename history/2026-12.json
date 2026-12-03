@@ -10457,6 +10457,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Steve Relf\" <steven.relf@nscale.com>, ovs-dev@openvswitch.org. Message-ID: <leadtest.537938.2357996.apply-robot.reply.1796312614.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47141225193/attempts/1"
+            },
+            {
+              "time": "2026-12-03T15:55:27Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061459.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47144245210/attempts/1"
             }
           ]
         }
