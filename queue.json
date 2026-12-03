@@ -33,7 +33,7 @@
             "name": "Howon Park",
             "email": "hwpark@gabia.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "d9b4d73d0a58ff5ab608f90363e66ece9da66130",
           "pushed": "2026-12-03T09:19:25Z",
           "comments_seen": 3801216,
@@ -354,6 +354,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.537804.2357521.github-robot-build-and-test.final.1796281868.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47078230741/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47055883056/attempts/2"
+            },
+            {
+              "time": "2026-12-03T09:53:11Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47078230741/attempts/1"
             }
           ]
         }
