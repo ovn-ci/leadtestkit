@@ -36,8 +36,7 @@
           "status": "pushed",
           "sha": "d54e54fc59a43d1a02e62aae8c76967835c470e0",
           "pushed": "2026-12-03T20:55:19Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-03T21:15:38Z",
+          "comments_seen": 3801725,
           "runs": [
             {
               "kind": "apply",
@@ -105,8 +104,8 @@
               "id": 47201086122,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47201086122",
-              "status": "queued",
-              "updated": "2026-12-03T21:09:27Z",
+              "status": "in_progress",
+              "updated": "2026-12-03T21:18:57Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -235,6 +234,13 @@
               "detail": "Build and Test run 47201086071, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47201086071/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:18:57Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 47201086122, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47201086122/attempts/1"
             }
           ]
         }
@@ -272,21 +278,90 @@
       },
       "total": 5,
       "cover_id": 2358259,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "574451bee0c3ca89baa56244be14296858561d0d",
+        "why": "default"
+      },
+      "branch": "series_538035",
       "discovered": "2026-12-03T21:09:21Z",
+      "started": "2026-12-03T21:19:00Z",
       "patches": [
         {
           "id": 2358261,
           "number": 1,
           "name": "[ovs-dev,v4,1/5] nbctl: Refactor lr-nat-del.",
           "msgid": "<20261203210705.290538-2-mmichels@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v4 1/5] nbctl: Refactor lr-nat-del.",
+          "sender": {
+            "name": "Mark Michelson",
+            "email": "mmichels@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "56e82fdc909364a395029ee28c82e10df6550904",
+          "pushed": "2026-12-03T21:19:34Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (574451bee0c3).",
+              "updated": "2026-12-03T21:19:34Z",
+              "completed": "2026-12-03T21:19:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538035.2358261.apply-robot.final.1796332740.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538035-2358261-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-03T21:19:38Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-03T21:09:27Z",
               "action": "discovered",
               "detail": "Found in series 538035.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47200977175/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:34Z",
+              "action": "applied",
+              "detail": "Commit 56e82fdc909364a395029ee28c82e10df6550904 on base main (574451bee0c3ca89baa56244be14296858561d0d).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:36Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538035 to 56e82fdc909364a395029ee28c82e10df6550904.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:38Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 56e82fdc909364a395029ee28c82e10df6550904 (request 538035-2358261-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:39Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538035.2358261.apply-robot.final.1796332740.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
             }
           ]
         },
@@ -295,13 +370,50 @@
           "number": 2,
           "name": "[ovs-dev,v4,2/5] nbctl: Fix lr-nat-del crash.",
           "msgid": "<20261203210705.290538-3-mmichels@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v4 2/5] nbctl: Fix lr-nat-del crash.",
+          "sender": {
+            "name": "Mark Michelson",
+            "email": "mmichels@redhat.com"
+          },
+          "status": "applied",
+          "sha": "aea7496db9e65168e421ec18326fd051475e4154",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (574451bee0c3).",
+              "updated": "2026-12-03T21:19:34Z",
+              "completed": "2026-12-03T21:19:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538035.2358260.apply-robot.final.1796332740.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-03T21:09:27Z",
               "action": "discovered",
               "detail": "Found in series 538035.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47200977175/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:34Z",
+              "action": "applied",
+              "detail": "Commit aea7496db9e65168e421ec18326fd051475e4154 on base main (574451bee0c3ca89baa56244be14296858561d0d).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:40Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538035.2358260.apply-robot.final.1796332740.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
             }
           ]
         },
@@ -310,13 +422,50 @@
           "number": 3,
           "name": "[ovs-dev,v4,3/5] nbctl: Allow deletion of NATs with malformed IP addresses.",
           "msgid": "<20261203210705.290538-4-mmichels@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v4 3/5] nbctl: Allow deletion of NATs with malformed IP addresses.",
+          "sender": {
+            "name": "Mark Michelson",
+            "email": "mmichels@redhat.com"
+          },
+          "status": "applied",
+          "sha": "84113b476e8f07b659a56b46cc09bd9253955290",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (574451bee0c3).",
+              "updated": "2026-12-03T21:19:34Z",
+              "completed": "2026-12-03T21:19:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538035.2358262.apply-robot.final.1796332740.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-03T21:09:27Z",
               "action": "discovered",
               "detail": "Found in series 538035.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47200977175/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:34Z",
+              "action": "applied",
+              "detail": "Commit 84113b476e8f07b659a56b46cc09bd9253955290 on base main (574451bee0c3ca89baa56244be14296858561d0d).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:41Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538035.2358262.apply-robot.final.1796332740.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
             }
           ]
         },
@@ -325,13 +474,50 @@
           "number": 4,
           "name": "[ovs-dev,v4,4/5] nbctl: Document --match option for lr-nat-del.",
           "msgid": "<20261203210705.290538-5-mmichels@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v4 4/5] nbctl: Document --match option for lr-nat-del.",
+          "sender": {
+            "name": "Mark Michelson",
+            "email": "mmichels@redhat.com"
+          },
+          "status": "applied",
+          "sha": "07b5d1d18dc3534a4718bb86eb448f4c32d76546",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (574451bee0c3).",
+              "updated": "2026-12-03T21:19:34Z",
+              "completed": "2026-12-03T21:19:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538035.2358264.apply-robot.final.1796332740.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-03T21:09:27Z",
               "action": "discovered",
               "detail": "Found in series 538035.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47200977175/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:34Z",
+              "action": "applied",
+              "detail": "Commit 07b5d1d18dc3534a4718bb86eb448f4c32d76546 on base main (574451bee0c3ca89baa56244be14296858561d0d).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:41Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538035.2358264.apply-robot.final.1796332740.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
             }
           ]
         },
@@ -340,13 +526,50 @@
           "number": 5,
           "name": "[ovs-dev,v4,5/5] nb: Add a \"name\" column to NAT, along with nbctl commands.",
           "msgid": "<20261203210705.290538-6-mmichels@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v4 5/5] nb: Add a \"name\" column to NAT, along with nbctl commands.",
+          "sender": {
+            "name": "Mark Michelson",
+            "email": "mmichels@redhat.com"
+          },
+          "status": "applied",
+          "sha": "ac6002fbfda55e98b7da8dc9622088a16270d104",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (574451bee0c3).",
+              "updated": "2026-12-03T21:19:34Z",
+              "completed": "2026-12-03T21:19:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538035.2358265.apply-robot.final.1796332740.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-03T21:09:27Z",
               "action": "discovered",
               "detail": "Found in series 538035.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47200977175/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:34Z",
+              "action": "applied",
+              "detail": "Commit ac6002fbfda55e98b7da8dc9622088a16270d104 on base main (574451bee0c3ca89baa56244be14296858561d0d).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
+            },
+            {
+              "time": "2026-12-03T21:19:42Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538035.2358265.apply-robot.final.1796332740.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
             }
           ]
         }
@@ -363,6 +586,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 5 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47200977175/attempts/1"
+        },
+        {
+          "time": "2026-12-03T21:19:32Z",
+          "action": "base-selected",
+          "detail": "main at 574451bee0c3ca89baa56244be14296858561d0d: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
         }
       ]
     }
