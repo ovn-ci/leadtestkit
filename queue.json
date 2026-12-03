@@ -1,4 +1,178 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 537761,
+      "name": "northd: Fix deny sampling and pass ACL observation data",
+      "version": 3,
+      "date": "2026-12-03T04:26:10+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=537761",
+      "submitter": {
+        "name": "Chanyeol Yoon",
+        "email": "ycy1766@gmail.com"
+      },
+      "total": 2,
+      "cover_id": 2357379,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "fbd07918571e30396721cfea61f8b60059f594a3",
+        "why": "default"
+      },
+      "branch": "series_537761",
+      "discovered": "2026-12-03T04:29:23Z",
+      "started": "2026-12-03T04:29:30Z",
+      "patches": [
+        {
+          "id": 2357380,
+          "number": 1,
+          "name": "[ovs-dev,v3,1/2] northd: Clear pass ACL observation data on tier advance.",
+          "msgid": "<20261203042612.94941-2-ycy1766@gmail.com>",
+          "subject": "[ovs-dev] [PATCH ovn v3 1/2] northd: Clear pass ACL observation data on tier advance.",
+          "sender": {
+            "name": "Chanyeol Yoon",
+            "email": "ycy1766@gmail.com"
+          },
+          "status": "pushed",
+          "sha": "22890862d6d16990fdc13ba92c92772b1da5d92a",
+          "pushed": "2026-12-03T04:29:49Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (fbd07918571e).",
+              "updated": "2026-12-03T04:29:49Z",
+              "completed": "2026-12-03T04:29:49Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537761.2357380.apply-robot.final.1796272170.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "537761-2357380-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-03T04:29:52Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-03T04:29:29Z",
+              "action": "discovered",
+              "detail": "Found in series 537761.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+            },
+            {
+              "time": "2026-12-03T04:29:49Z",
+              "action": "applied",
+              "detail": "Commit 22890862d6d16990fdc13ba92c92772b1da5d92a on base main (fbd07918571e30396721cfea61f8b60059f594a3).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+            },
+            {
+              "time": "2026-12-03T04:29:50Z",
+              "action": "pushed",
+              "detail": "Updated branch series_537761 to 22890862d6d16990fdc13ba92c92772b1da5d92a.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+            },
+            {
+              "time": "2026-12-03T04:29:52Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 22890862d6d16990fdc13ba92c92772b1da5d92a (request 537761-2357380-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+            },
+            {
+              "time": "2026-12-03T04:29:55Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537761.2357380.apply-robot.final.1796272170.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2357381,
+          "number": 2,
+          "name": "[ovs-dev,v3,2/2] northd: Sample denied IP traffic in all conntrack states.",
+          "msgid": "<20261203042612.94941-3-ycy1766@gmail.com>",
+          "subject": "[ovs-dev] [PATCH ovn v3 2/2] northd: Sample denied IP traffic in all conntrack states.",
+          "sender": {
+            "name": "Chanyeol Yoon",
+            "email": "ycy1766@gmail.com"
+          },
+          "status": "applied",
+          "sha": "b78180df1715fd4e6f9d54f73289a3de80009a54",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (fbd07918571e).",
+              "updated": "2026-12-03T04:29:49Z",
+              "completed": "2026-12-03T04:29:49Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.537761.2357381.apply-robot.final.1796272170.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-03T04:29:29Z",
+              "action": "discovered",
+              "detail": "Found in series 537761.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+            },
+            {
+              "time": "2026-12-03T04:29:49Z",
+              "action": "applied",
+              "detail": "Commit b78180df1715fd4e6f9d54f73289a3de80009a54 on base main (fbd07918571e30396721cfea61f8b60059f594a3).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+            },
+            {
+              "time": "2026-12-03T04:29:55Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.537761.2357381.apply-robot.final.1796272170.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-03T04:29:23Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+        },
+        {
+          "time": "2026-12-03T04:29:29Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+        },
+        {
+          "time": "2026-12-03T04:29:47Z",
+          "action": "base-selected",
+          "detail": "main at fbd07918571e30396721cfea61f8b60059f594a3: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47035046271/attempts/1"
+        }
+      ]
+    }
+  ]
 }
