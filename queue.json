@@ -607,6 +607,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Zhang Hua\" <joshua.zhang@canonical.com>. Message-ID: <leadtest.537805.2357522.github-robot-build-and-test.reply.1796282290.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47064052491/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47056831768/attempts/1"
+            },
+            {
+              "time": "2026-12-03T08:58:26Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061442.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47066270007/attempts/1"
             }
           ]
         }
@@ -841,6 +847,18 @@
               "detail": "ovn-kubernetes run 47066406076, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47066270007/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47066406076/attempts/1"
+            },
+            {
+              "time": "2026-12-03T08:58:04Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061438.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47066270007/attempts/1"
+            },
+            {
+              "time": "2026-12-03T08:58:15Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061439.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47066270007/attempts/1"
             }
           ]
         }
