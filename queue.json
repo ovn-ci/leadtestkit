@@ -33,7 +33,7 @@
             "name": "Zhang Hua",
             "email": "joshua.zhang@canonical.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "e0f8a99bcde84e73704f0e5452f556deec56403a",
           "pushed": "2026-12-03T12:40:18Z",
           "comments_seen": 3801382,
@@ -423,6 +423,12 @@
               "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Zhang Hua\" <joshua.zhang@canonical.com>. Message-ID: <leadtest.537813.2357538.github-robot-ovn-kubernetes.reply.1796286330.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47129227108/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47066406076/attempts/2"
+            },
+            {
+              "time": "2026-12-03T14:54:23Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47129227108/attempts/1"
             }
           ]
         }
