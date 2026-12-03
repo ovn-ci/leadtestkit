@@ -1,4 +1,50 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 538033,
+      "name": "[ovs-dev,v2] route-policies: Add new \"redirect\" action for route policies.",
+      "version": 2,
+      "date": "2026-12-03T20:49:56+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=538033",
+      "submitter": {
+        "name": "Mark Michelson",
+        "email": "mmichels@redhat.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-03T20:52:51Z",
+      "patches": [
+        {
+          "id": 2358247,
+          "number": 1,
+          "name": "[ovs-dev,v2] route-policies: Add new \"redirect\" action for route policies.",
+          "msgid": "<20261203204959.283174-1-mmichels@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-03T20:52:56Z",
+              "action": "discovered",
+              "detail": "Found in series 538033.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47198313055/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-03T20:52:51Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47198313055/attempts/1"
+        },
+        {
+          "time": "2026-12-03T20:52:56Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47198313055/attempts/1"
+        }
+      ]
+    }
+  ]
 }
