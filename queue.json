@@ -319,6 +319,8 @@
           "status": "pushed",
           "sha": "aea7496db9e65168e421ec18326fd051475e4154",
           "pushed": "2026-12-03T23:28:18Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-03T23:46:58Z",
           "runs": [
             {
               "kind": "apply",
