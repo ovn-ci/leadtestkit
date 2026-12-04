@@ -965,8 +965,8 @@
               "id": 47255430554,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47255430554",
-              "status": "queued",
-              "updated": "2026-12-04T03:06:25Z",
+              "status": "in_progress",
+              "updated": "2026-12-04T03:25:45Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1100,6 +1100,13 @@
               "detail": "Build and Test run 47255430574, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47257071892/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47255430574/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:25:45Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 47255430554, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47257071892/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47255430554/attempts/1"
             }
           ]
         },
@@ -1180,6 +1187,66 @@
           "action": "base-selected",
           "detail": "main at 574451bee0c3ca89baa56244be14296858561d0d: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47203652988/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 538104,
+      "name": "[ovs-dev,v5,1/2] northd: Track router echo request/reply in the router port ct zone.",
+      "version": 5,
+      "date": "2026-12-04T03:24:29+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=538104",
+      "submitter": {
+        "name": "Jacob Tanenbaum",
+        "email": "jtanenba@redhat.com"
+      },
+      "total": 2,
+      "status": "queued",
+      "discovered": "2026-12-04T03:25:39Z",
+      "patches": [
+        {
+          "id": 2358385,
+          "number": 1,
+          "name": "[ovs-dev,v5,1/2] northd: Track router echo request/reply in the router port ct zone.",
+          "msgid": "<20261204032430.2765870-1-jtanenba@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-04T03:25:45Z",
+              "action": "discovered",
+              "detail": "Found in series 538104.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47257071892/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2358386,
+          "number": 2,
+          "name": "[ovs-dev,v5,2/2] controller: Track peer patch port changes for CT zone updates.",
+          "msgid": "<20261204032430.2765870-2-jtanenba@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-04T03:25:45Z",
+              "action": "discovered",
+              "detail": "Found in series 538104.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47257071892/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-04T03:25:39Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47257071892/attempts/1"
+        },
+        {
+          "time": "2026-12-04T03:25:45Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47257071892/attempts/1"
         }
       ]
     }
