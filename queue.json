@@ -1,4 +1,125 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 538265,
+      "name": "[ovs-dev,v3] controller: Add test and docs for primary OVS controllers.",
+      "version": 3,
+      "date": "2026-12-04T17:12:47+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=538265",
+      "submitter": {
+        "name": "Jacob Tanenbaum",
+        "email": "jtanenba@redhat.com"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "d64762802c67ab1938c59cbad9fe976573052212",
+        "why": "default"
+      },
+      "branch": "series_538265",
+      "discovered": "2026-12-04T17:13:27Z",
+      "started": "2026-12-04T17:13:40Z",
+      "patches": [
+        {
+          "id": 2358900,
+          "number": 1,
+          "name": "[ovs-dev,v3] controller: Add test and docs for primary OVS controllers.",
+          "msgid": "<20261204171247.42487-1-jtanenba@redhat.com>",
+          "subject": "[ovs-dev] [Patch ovn v3] controller: Add test and docs for primary OVS controllers.",
+          "sender": {
+            "name": "Jacob Tanenbaum",
+            "email": "jtanenba@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "d391df2ea27f762ee64265e7805b981d23b3dc40",
+          "pushed": "2026-12-04T17:13:47Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (d64762802c67).",
+              "updated": "2026-12-04T17:13:47Z",
+              "completed": "2026-12-04T17:13:47Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538265.2358900.apply-robot.final.1796404420.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538265-2358900-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-04T17:13:50Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-04T17:13:33Z",
+              "action": "discovered",
+              "detail": "Found in series 538265.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47383955545/attempts/1"
+            },
+            {
+              "time": "2026-12-04T17:13:47Z",
+              "action": "applied",
+              "detail": "Commit d391df2ea27f762ee64265e7805b981d23b3dc40 on base main (d64762802c67ab1938c59cbad9fe976573052212).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47383955545/attempts/1"
+            },
+            {
+              "time": "2026-12-04T17:13:49Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538265 to d391df2ea27f762ee64265e7805b981d23b3dc40.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47383955545/attempts/1"
+            },
+            {
+              "time": "2026-12-04T17:13:50Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit d391df2ea27f762ee64265e7805b981d23b3dc40 (request 538265-2358900-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47383955545/attempts/1"
+            },
+            {
+              "time": "2026-12-04T17:13:53Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538265.2358900.apply-robot.final.1796404420.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47383955545/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-04T17:13:27Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47383955545/attempts/1"
+        },
+        {
+          "time": "2026-12-04T17:13:33Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47383955545/attempts/1"
+        },
+        {
+          "time": "2026-12-04T17:13:45Z",
+          "action": "base-selected",
+          "detail": "main at d64762802c67ab1938c59cbad9fe976573052212: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47383955545/attempts/1"
+        }
+      ]
+    }
+  ]
 }
