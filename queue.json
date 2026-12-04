@@ -1,4 +1,25 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 538189,
+      "name": "",
+      "date": "",
+      "submitter": {
+        "email": ""
+      },
+      "total": 0,
+      "status": "new",
+      "discovered": "2026-12-04T11:06:44Z",
+      "patches": [],
+      "decisions": [
+        {
+          "time": "2026-12-04T11:06:44Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47320322284/attempts/1"
+        }
+      ]
+    }
+  ]
 }
