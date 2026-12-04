@@ -2029,7 +2029,7 @@
             "name": "Lucas Vargas Dias",
             "email": "lucas.vdias@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "479a355758c8325a5632ee01e4c0ce46cfcadb74",
           "pushed": "2026-12-04T12:13:33Z",
           "comments_seen": 3802085,
@@ -2449,6 +2449,12 @@
               "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Lucas Vargas Dias\" <lucas.vdias@magalu.cloud>. Message-ID: <leadtest.536994.2355243.github-robot-ovn-kubernetes.reply.1796064522.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47348435103/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/46570064864/attempts/2"
+            },
+            {
+              "time": "2026-12-04T14:18:20Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47348435103/attempts/1"
             }
           ]
         }
