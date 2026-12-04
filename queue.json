@@ -34,7 +34,7 @@
             "name": "Mark Michelson",
             "email": "mmichels@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "56e82fdc909364a395029ee28c82e10df6550904",
           "pushed": "2026-12-03T21:19:34Z",
           "comments_seen": 3801743,
@@ -325,6 +325,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.538035.2358261.github-robot-ovn-kubernetes.final.1796332740.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47231625005/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47205426319/attempts/1"
+            },
+            {
+              "time": "2026-12-04T00:16:45Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47233860440/attempts/1"
             }
           ]
         },
@@ -341,8 +347,7 @@
           "status": "pushed",
           "sha": "aea7496db9e65168e421ec18326fd051475e4154",
           "pushed": "2026-12-03T23:28:18Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-03T23:46:58Z",
+          "comments_seen": 3801783,
           "runs": [
             {
               "kind": "apply",
@@ -422,6 +427,7 @@
               "status": "in_progress",
               "updated": "2026-12-03T23:58:51Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.538035.2358260.github-robot-ovn-kubernetes.pending.1796332740.1@ovn.org>"
               },
@@ -563,6 +569,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Mark Michelson\" <mmichels@redhat.com>. Message-ID: <leadtest.538035.2358260.github-robot-build-and-test.reply.1796332740.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47231625005/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47227626144/attempts/1"
+            },
+            {
+              "time": "2026-12-04T00:17:14Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/47227626118.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47233860440/attempts/1"
             }
           ]
         },
@@ -576,8 +588,9 @@
             "name": "Mark Michelson",
             "email": "mmichels@redhat.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "84113b476e8f07b659a56b46cc09bd9253955290",
+          "pushed": "2026-12-04T00:16:52Z",
           "runs": [
             {
               "kind": "apply",
@@ -595,6 +608,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538035-2358262-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-04T00:16:56Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -621,6 +645,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061472.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47206327231/attempts/1"
+            },
+            {
+              "time": "2026-12-04T00:16:53Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538035 to 84113b476e8f07b659a56b46cc09bd9253955290.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47233860440/attempts/1"
+            },
+            {
+              "time": "2026-12-04T00:16:56Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 84113b476e8f07b659a56b46cc09bd9253955290 (request 538035-2358262-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47233860440/attempts/1"
             }
           ]
         },
