@@ -4958,6 +4958,8 @@
           "status": "done",
           "sha": "0a85fe9f607e23d383db6ae25994eee9d5f3ea7d",
           "pushed": "2026-12-01T06:58:49Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-04T11:46:34Z",
           "runs": [
             {
               "kind": "apply",
