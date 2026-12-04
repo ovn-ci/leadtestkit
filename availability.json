@@ -2,6 +2,11 @@
   "schema": 16,
   "since": "2026-11-19T21:25:04Z",
   "failing": {
+    "github": {
+      "service": "github",
+      "since": "2026-12-04T01:20:42Z",
+      "reason": "HTTP 502 from https://api.github.com/repos/ovn-ci/ovn-test/actions/runs/47234922096/jobs?filter=latest&per_page=100 with response \"{\\n \\\"message\\\": \\\"Server Error\\\"\\n}\""
+    },
     "patchwork": {
       "service": "patchwork",
       "since": "2026-12-04T01:03:07Z",
@@ -3331,8 +3336,8 @@
     },
     {
       "hour": "2026-12-04T01:00:00Z",
-      "tries": 17,
-      "failed": 16
+      "tries": 22,
+      "failed": 21
     }
   ],
   "patchwork_daily_tries": [
