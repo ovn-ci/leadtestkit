@@ -1245,8 +1245,8 @@
               "id": 47261797599,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797599",
-              "status": "queued",
-              "updated": "2026-12-04T03:51:35Z",
+              "status": "in_progress",
+              "updated": "2026-12-04T05:32:25Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1261,8 +1261,8 @@
               "id": 47261797878,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797878",
-              "status": "queued",
-              "updated": "2026-12-04T04:09:32Z",
+              "status": "in_progress",
+              "updated": "2026-12-04T05:32:25Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1395,6 +1395,20 @@
               "action": "workflow-updated",
               "detail": "ovn-kubernetes run 47261797878, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47262643382/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797878/attempts/1"
+            },
+            {
+              "time": "2026-12-04T05:32:25Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 47261797599, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47271788003/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797599/attempts/1"
+            },
+            {
+              "time": "2026-12-04T05:32:25Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 47261797878, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47271788003/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797878/attempts/1"
             }
           ]
