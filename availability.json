@@ -2,11 +2,6 @@
   "schema": 16,
   "since": "2026-11-19T21:25:04Z",
   "failing": {
-    "github": {
-      "service": "github",
-      "since": "2026-12-04T01:11:25Z",
-      "reason": "HTTP 502 from https://api.github.com/repos/ovn-ci/ovn-test/actions/runs/47227626118/jobs?filter=latest&per_page=100 with response \"{\\n \\\"message\\\": \\\"Server Error\\\"\\n}\""
-    },
     "patchwork": {
       "service": "patchwork",
       "since": "2026-12-04T01:03:07Z",
@@ -2497,6 +2492,12 @@
       "since": "2026-12-04T01:04:30Z",
       "until": "2026-12-04T01:09:45Z",
       "reason": "HTTP 502 from https://api.github.com/repos/ovn-ci/ovn-test/actions/runs/47227626118/jobs?filter=latest&per_page=100 with response \"{\\n \\\"message\\\": \\\"Server Error\\\"\\n}\""
+    },
+    {
+      "service": "github",
+      "since": "2026-12-04T01:11:25Z",
+      "until": "2026-12-04T01:16:44Z",
+      "reason": "HTTP 502 from https://api.github.com/repos/ovn-ci/ovn-test/actions/runs/47227626118/jobs?filter=latest&per_page=100 with response \"{\\n \\\"message\\\": \\\"Server Error\\\"\\n}\""
     }
   ],
   "patchwork_hourly_tries": [
@@ -3330,8 +3331,8 @@
     },
     {
       "hour": "2026-12-04T01:00:00Z",
-      "tries": 12,
-      "failed": 11
+      "tries": 17,
+      "failed": 16
     }
   ],
   "patchwork_daily_tries": [
