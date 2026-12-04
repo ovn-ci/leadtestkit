@@ -1213,12 +1213,60 @@
             },
             {
               "kind": "dispatch",
-              "workflow": "leadtest-checkpatch.yml",
+              "workflow": "Checkpatch",
               "file": "leadtest-checkpatch.yml",
               "correlation_id": "538035-2358265-leadtest-checkpatch-1",
-              "status": "requested",
-              "updated": "2026-12-04T03:47:33Z",
-              "pending": {},
+              "id": 47261795994,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261795994",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "warning",
+              "details": "Warnings:\n== Checking \"patch.mbox\" ==\nWARNING: ovn-nbctl return should be checked Consider adding check or check_uuid in front.\n#324 FILE: tests/ovn-nbctl.at:3952:\novn-nbctl: no matching NAT with the name (foo)\n\nWARNING: ovn-nbctl return should be checked Consider adding check or check_uuid in front.\n#346 FILE: tests/ovn-nbctl.at:3974:\novn-nbctl: no matching NAT with the type (dnat), name (bar)\n\nWARNING: ovn-nbctl return should be checked Consider adding check or check_uuid in front.\n#364 FILE: tests/ovn-nbctl.at:3992:\novn-nbctl: no matching NAT with the type (snat)\n\nWARNING: Line is 446 characters long (recommended limit is 79)\n#381 FILE: utilities/ovn-nbctl.8.xml:1442:\n      <dt>[<code>--may-exist</code>] [<code>--stateless</code>] [<code>--gateway-port</code>=<var>GATEWAY_PORT</var>] [--portrange] [<code>--match</code>=<var>MATCH</var>] [<code>--priority</code>=<var>PRIORITY</var>] [<code>--name</code>=<var>NAME</var>] <code>lr-nat-add</code> <var>router</var> <var>type</var> <var>external_ip</var> <var>logical_ip</var> [<var>logical_port</var> <var>external_mac</var>] [<var>external_port_range</var>]</dt>\n\nWARNING: Line is 221 characters long (recommended limit is 79)\n#403 FILE: utilities/ovn-nbctl.8.xml:1550:\n      <dt>[<code>--if-exists</code>] [<code>--match</code>=<var>MATCH</var>] [<code>--name</code>=<var>NAME</var>] <code>lr-nat-del</code> <var>router</var> [<var>type</var> [<var>ip</var>] [<var>gateway_port</var>]]</dt>\n\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\n#427 FILE: utilities/ovn-nbctl.c:487:\n  [--name=NAME]\\n\\\n\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\n#432 FILE: utilities/ovn-nbctl.c:491:\n  [--if-exists] [--match=MATCH] [--name=NAME]\\n\\\n\nLines checked: 623, Warnings: 10, Errors: 0",
+              "updated": "2026-12-04T03:51:35Z",
+              "completed": "2026-12-04T03:51:35Z",
+              "pending": {
+                "check": "skipped",
+                "email": "skipped"
+              },
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538035.2358265.github-robot-checkpatch.final.1796332740.1@ovn.org>"
+              },
+              "reply": {
+                "email": "sent",
+                "message_id": "<leadtest.538035.2358265.github-robot-checkpatch.reply.1796332740.1@ovn.org>"
+              }
+            },
+            {
+              "kind": "push",
+              "workflow": "Build and Test",
+              "id": 47261797599,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797599",
+              "status": "queued",
+              "updated": "2026-12-04T03:51:35Z",
+              "pending": {
+                "check": "posted",
+                "email": "sent",
+                "message_id": "<leadtest.538035.2358265.github-robot-build-and-test.pending.1796332740.1@ovn.org>"
+              },
+              "final": {},
+              "reply": {}
+            },
+            {
+              "kind": "push",
+              "workflow": "ovn-kubernetes",
+              "id": 47261797878,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797878",
+              "status": "queued",
+              "updated": "2026-12-04T03:51:35Z",
+              "pending": {
+                "check": "posted",
+                "email": "sent",
+                "message_id": "<leadtest.538035.2358265.github-robot-ovn-kubernetes.pending.1796332740.1@ovn.org>"
+              },
               "final": {},
               "reply": {}
             }
@@ -1259,6 +1307,74 @@
               "action": "dispatched",
               "detail": "leadtest-checkpatch.yml from main for commit ac6002fbfda55e98b7da8dc9622088a16270d104 (request 538035-2358265-leadtest-checkpatch-1).",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:35Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 47261797599, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797599/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:35Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 47261797878, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797878/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:35Z",
+              "action": "workflow-updated",
+              "detail": "Checkpatch run 47261795994, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261795994/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:36Z",
+              "action": "workflow-warnings",
+              "detail": "Checkpatch run 47261795994, attempt 1 passed with 1 warning:\n== Checking \"patch.mbox\" ==\nWARNING: ovn-nbctl return should be checked Consider adding check or check_uuid in front.\n#324 FILE: tests/ovn-nbctl.at:3952:\novn-nbctl: no matching NAT with the name (foo)\n\nWARNING: ovn-nbctl return should be checked Consider adding check or check_uuid in front.\n#346 FILE: tests/ovn-nbctl.at:3974:\novn-nbctl: no matching NAT with the type (dnat), name (bar)\n\nWARNING: ovn-nbctl return should be checked Consider adding check or check_uuid in front.\n#364 FILE: tests/ovn-nbctl.at:3992:\novn-nbctl: no matching NAT with the type (snat)\n\nWARNING: Line is 446 characters long (recommended limit is 79)\n#381 FILE: utilities/ovn-nbctl.8.xml:1442:\n      <dt>[<code>--may-exist</code>] [<code>--stateless</code>] [<code>--gateway-port</code>=<var>GATEWAY_PORT</var>] [--portrange] [<code>--match</code>=<var>MATCH</var>] [<code>--priority</code>=<var>PRIORITY</var>] [<code>--name</code>=<var>NAME</var>] <code>lr-nat-add</code> <var>router</var> <var>type</var> <var>external_ip</var> <var>logical_ip</var> [<var>logical_port</var> <var>external_mac</var>] [<var>external_port_range</var>]</dt>\n\nWARNING: Line is 221 characters long (recommended limit is 79)\n#403 FILE: utilities/ovn-nbctl.8.xml:1550:\n      <dt>[<code>--if-exists</code>] [<code>--match</code>=<var>MATCH</var>] [<code>--name</code>=<var>NAME</var>] <code>lr-nat-del</code> <var>router</var> [<var>type</var> [<var>ip</var>] [<var>gateway_port</var>]]</dt>\n\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\n#427 FILE: utilities/ovn-nbctl.c:487:\n  [--name=NAME]\\n\\\n\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\n#432 FILE: utilities/ovn-nbctl.c:491:\n  [--if-exists] [--match=MATCH] [--name=NAME]\\n\\\n\nLines checked: 623, Warnings: 10, Errors: 0",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261795994/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:43Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Checkpatch (warning). Message-ID: <leadtest.538035.2358265.github-robot-checkpatch.final.1796332740.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261795994/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:44Z",
+              "action": "reply-sent",
+              "detail": "Replied about github-robot: Checkpatch (warning) to \"Mark Michelson\" <mmichels@redhat.com>, ovs-dev@openvswitch.org. Message-ID: <leadtest.538035.2358265.github-robot-checkpatch.reply.1796332740.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261795994/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:45Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/ovn-ci/ovn-test/actions/runs/47261797599.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:46Z",
+              "action": "report-sent",
+              "detail": "Sent pending email for github-robot: Build and Test (pending). Message-ID: <leadtest.538035.2358265.github-robot-build-and-test.pending.1796332740.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797599/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:51Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/47261797878.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:51:52Z",
+              "action": "report-sent",
+              "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.538035.2358265.github-robot-ovn-kubernetes.pending.1796332740.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47260835111/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47261797878/attempts/1"
             }
           ]
         }
