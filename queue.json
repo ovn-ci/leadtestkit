@@ -1201,21 +1201,90 @@
         "email": "jtanenba@redhat.com"
       },
       "total": 2,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "574451bee0c3ca89baa56244be14296858561d0d",
+        "why": "default"
+      },
+      "branch": "series_538104",
       "discovered": "2026-12-04T03:25:39Z",
+      "started": "2026-12-04T03:26:49Z",
       "patches": [
         {
           "id": 2358385,
           "number": 1,
           "name": "[ovs-dev,v5,1/2] northd: Track router echo request/reply in the router port ct zone.",
           "msgid": "<20261204032430.2765870-1-jtanenba@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [Patch ovn v5 1/2] northd: Track router echo request/reply in the router port ct zone.",
+          "sender": {
+            "name": "Jacob Tanenbaum",
+            "email": "jtanenba@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "67ada435a3e03088a63dbc8d1af167bba8ea6487",
+          "pushed": "2026-12-04T03:26:58Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (574451bee0c3).",
+              "updated": "2026-12-04T03:26:58Z",
+              "completed": "2026-12-04T03:26:58Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538104.2358385.apply-robot.final.1796354809.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538104-2358385-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-04T03:27:02Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-04T03:25:45Z",
               "action": "discovered",
               "detail": "Found in series 538104.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47257071892/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:26:58Z",
+              "action": "applied",
+              "detail": "Commit 67ada435a3e03088a63dbc8d1af167bba8ea6487 on base main (574451bee0c3ca89baa56244be14296858561d0d).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47258972803/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:27:00Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538104 to 67ada435a3e03088a63dbc8d1af167bba8ea6487.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47258972803/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:27:02Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 67ada435a3e03088a63dbc8d1af167bba8ea6487 (request 538104-2358385-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47258972803/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:27:02Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538104.2358385.apply-robot.final.1796354809.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47258972803/attempts/1"
             }
           ]
         },
@@ -1224,13 +1293,50 @@
           "number": 2,
           "name": "[ovs-dev,v5,2/2] controller: Track peer patch port changes for CT zone updates.",
           "msgid": "<20261204032430.2765870-2-jtanenba@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [Patch ovn v5 2/2] controller: Track peer patch port changes for CT zone updates.",
+          "sender": {
+            "name": "Jacob Tanenbaum",
+            "email": "jtanenba@redhat.com"
+          },
+          "status": "applied",
+          "sha": "06b00e251fb026ac5260b07c00836aef9dc98af6",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (574451bee0c3).",
+              "updated": "2026-12-04T03:26:58Z",
+              "completed": "2026-12-04T03:26:58Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538104.2358386.apply-robot.final.1796354809.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-04T03:25:45Z",
               "action": "discovered",
               "detail": "Found in series 538104.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47257071892/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:26:58Z",
+              "action": "applied",
+              "detail": "Commit 06b00e251fb026ac5260b07c00836aef9dc98af6 on base main (574451bee0c3ca89baa56244be14296858561d0d).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47258972803/attempts/1"
+            },
+            {
+              "time": "2026-12-04T03:27:03Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538104.2358386.apply-robot.final.1796354809.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47258972803/attempts/1"
             }
           ]
         }
@@ -1247,6 +1353,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 2 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47257071892/attempts/1"
+        },
+        {
+          "time": "2026-12-04T03:26:56Z",
+          "action": "base-selected",
+          "detail": "main at 574451bee0c3ca89baa56244be14296858561d0d: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47258972803/attempts/1"
         }
       ]
     }
