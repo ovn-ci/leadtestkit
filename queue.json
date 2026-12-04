@@ -3,21 +3,57 @@
   "series": [
     {
       "id": 538189,
-      "name": "",
-      "date": "",
+      "name": "[ovs-dev] tests: Drop neighbor exchange linker wrappers.",
+      "version": 1,
+      "date": "2026-12-04T11:04:03+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=538189",
       "submitter": {
-        "email": ""
+        "name": "Guillaume Boutry",
+        "email": "guillaume.boutry@canonical.com"
       },
-      "total": 0,
-      "status": "new",
+      "total": 1,
+      "status": "queued",
       "discovered": "2026-12-04T11:06:44Z",
-      "patches": [],
+      "patches": [
+        {
+          "id": 2358677,
+          "number": 1,
+          "name": "[ovs-dev] tests: Drop neighbor exchange linker wrappers.",
+          "msgid": "<20261204110403.3898498-1-guillaume.boutry@canonical.com>",
+          "subject": "[ovs-dev] [PATCH ovn] tests: Drop neighbor exchange linker wrappers.",
+          "sender": {
+            "name": "Guillaume Boutry",
+            "email": "guillaume.boutry@canonical.com"
+          },
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-04T11:27:42Z",
+              "action": "discovered",
+              "detail": "Found in series 538189.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47322647944/attempts/1"
+            }
+          ]
+        }
+      ],
       "decisions": [
         {
           "time": "2026-12-04T11:06:44Z",
           "action": "discovered",
           "detail": "Found in Patchwork.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47320322284/attempts/1"
+        },
+        {
+          "time": "2026-12-04T11:28:06Z",
+          "action": "submitter",
+          "detail": "Patchwork recorded Guillaume Boutry via dev <ovs-dev@openvswitch.org>, rewritten by the list; the sender of the patch email is \"Guillaume Boutry\" <guillaume.boutry@canonical.com>.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47322647944/attempts/1"
+        },
+        {
+          "time": "2026-12-04T11:28:06Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47322647944/attempts/1"
         }
       ]
     }
