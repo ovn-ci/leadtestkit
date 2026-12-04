@@ -799,6 +799,12 @@
               "action": "check-posted",
               "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/47234922092.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47236018605/attempts/1"
+            },
+            {
+              "time": "2026-12-04T00:44:08Z",
+              "action": "check-posted",
+              "detail": "warning check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061488.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47236018605/attempts/1"
             }
           ]
         },
