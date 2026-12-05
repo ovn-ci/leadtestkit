@@ -3679,6 +3679,11 @@
       "hour": "2026-12-05T03:00:00Z",
       "tries": 62,
       "failed": 46
+    },
+    {
+      "hour": "2026-12-05T04:00:00Z",
+      "tries": 4,
+      "failed": 3
     }
   ],
   "patchwork_daily_tries": [
