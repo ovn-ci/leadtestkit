@@ -1,7 +1,13 @@
 {
   "schema": 16,
   "since": "2026-11-19T21:25:04Z",
-  "failing": {},
+  "failing": {
+    "patchwork": {
+      "service": "patchwork",
+      "since": "2026-12-06T15:11:51Z",
+      "reason": "HTTP 502 from https://patchwork.ozlabs.org/api/1.2/series/?order=-id&per_page=50&project=ovn with response \"(html page)\""
+    }
+  },
   "periods": [
     {
       "service": "patchwork",
@@ -4072,8 +4078,8 @@
     },
     {
       "hour": "2026-12-06T15:00:00Z",
-      "tries": 6,
-      "failed": 5
+      "tries": 13,
+      "failed": 11
     }
   ],
   "patchwork_daily_tries": [
