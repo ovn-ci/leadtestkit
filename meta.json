@@ -6,7 +6,7 @@
     "project": "ovn",
     "test_repo": "github.com/ovn-ci/ovn-test"
   },
-  "tools_synced": "2026-12-06T16:39:59Z",
+  "tools_synced": "2026-12-07T16:43:46Z",
   "events": {
     "series-completed": 5473778
   },
