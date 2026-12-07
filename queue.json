@@ -288,6 +288,179 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47901889613/attempts/1"
         }
       ]
+    },
+    {
+      "id": 538776,
+      "name": "controller: Make nb_cfg wait for ovs cfg to be applied.",
+      "version": 1,
+      "date": "2026-12-07T21:00:26+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=538776",
+      "submitter": {
+        "name": "Rosemarie O'Riorden",
+        "email": "rosemarie@redhat.com"
+      },
+      "total": 2,
+      "cover_id": 2360457,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "d64762802c67ab1938c59cbad9fe976573052212",
+        "why": "default"
+      },
+      "branch": "series_538776",
+      "discovered": "2026-12-07T21:01:29Z",
+      "started": "2026-12-07T21:01:39Z",
+      "patches": [
+        {
+          "id": 2360459,
+          "number": 1,
+          "name": "[ovs-dev,1/2] controller: Don't write ct zone and mirrors every run.",
+          "msgid": "<20261207210028.246632-2-rosemarie@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 1/2] controller: Don't write ct zone and mirrors every run.",
+          "sender": {
+            "name": "Rosemarie O'Riorden",
+            "email": "rosemarie@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "c5c3e23b4babce44416885cca8730311146cb696",
+          "pushed": "2026-12-07T21:01:55Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (d64762802c67).",
+              "updated": "2026-12-07T21:01:55Z",
+              "completed": "2026-12-07T21:01:55Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538776.2360459.apply-robot.final.1796677299.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538776-2360459-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-07T21:01:59Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-07T21:01:35Z",
+              "action": "discovered",
+              "detail": "Found in series 538776.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:01:55Z",
+              "action": "applied",
+              "detail": "Commit c5c3e23b4babce44416885cca8730311146cb696 on base main (d64762802c67ab1938c59cbad9fe976573052212).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:01:57Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538776 to c5c3e23b4babce44416885cca8730311146cb696.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:01:59Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit c5c3e23b4babce44416885cca8730311146cb696 (request 538776-2360459-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:02:01Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538776.2360459.apply-robot.final.1796677299.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2360460,
+          "number": 2,
+          "name": "[ovs-dev,2/2] controller: Make nb_cfg wait for ovs cfg to be applied.",
+          "msgid": "<20261207210028.246632-3-rosemarie@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 2/2] controller: Make nb_cfg wait for ovs cfg to be applied.",
+          "sender": {
+            "name": "Rosemarie O'Riorden",
+            "email": "rosemarie@redhat.com"
+          },
+          "status": "applied",
+          "sha": "00c345a0c11f010b91396555beac1f779da49cb8",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (d64762802c67).",
+              "updated": "2026-12-07T21:01:55Z",
+              "completed": "2026-12-07T21:01:55Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538776.2360460.apply-robot.final.1796677299.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-07T21:01:35Z",
+              "action": "discovered",
+              "detail": "Found in series 538776.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:01:55Z",
+              "action": "applied",
+              "detail": "Commit 00c345a0c11f010b91396555beac1f779da49cb8 on base main (d64762802c67ab1938c59cbad9fe976573052212).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:02:03Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538776.2360460.apply-robot.final.1796677299.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-07T21:01:29Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+        },
+        {
+          "time": "2026-12-07T21:01:35Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+        },
+        {
+          "time": "2026-12-07T21:01:53Z",
+          "action": "base-selected",
+          "detail": "main at d64762802c67ab1938c59cbad9fe976573052212: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+        }
+      ]
     }
   ]
 }
