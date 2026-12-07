@@ -4218,8 +4218,8 @@
     },
     {
       "hour": "2026-12-07T04:00:00Z",
-      "tries": 27,
-      "failed": 22
+      "tries": 34,
+      "failed": 27
     }
   ],
   "patchwork_daily_tries": [
