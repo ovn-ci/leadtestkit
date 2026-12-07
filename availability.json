@@ -4417,8 +4417,13 @@
     },
     {
       "hour": "2026-12-07T15:00:00Z",
-      "tries": 45,
-      "failed": 28
+      "tries": 46,
+      "failed": 29
+    },
+    {
+      "hour": "2026-12-07T16:00:00Z",
+      "tries": 4,
+      "failed": 4
     }
   ],
   "patchwork_daily_tries": [
