@@ -34,7 +34,7 @@
             "name": "Rosemarie O'Riorden",
             "email": "rosemarie@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "c5c3e23b4babce44416885cca8730311146cb696",
           "pushed": "2026-12-07T21:01:55Z",
           "comments_pending": true,
@@ -289,6 +289,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.538776.2360459.github-robot-ovn-kubernetes.final.1796677299.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47941562510/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47918186412/attempts/1"
+            },
+            {
+              "time": "2026-12-07T23:28:18Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47941562510/attempts/1"
             }
           ]
         },
