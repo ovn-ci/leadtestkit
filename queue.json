@@ -557,15 +557,23 @@
               "id": 47921627298,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/47921627298",
-              "status": "queued",
-              "updated": "2026-12-07T21:24:16Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-07T21:28:30Z",
+              "completed": "2026-12-07T21:28:30Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.538776.2360460.github-robot-checkpatch.pending.1796677299.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538776.2360460.github-robot-checkpatch.final.1796677299.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -696,6 +704,20 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061725.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47919679366/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:28:30Z",
+              "action": "workflow-updated",
+              "detail": "Checkpatch run 47921627298, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47919679366/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47921627298/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:28:31Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Checkpatch (success). Message-ID: <leadtest.538776.2360460.github-robot-checkpatch.final.1796677299.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47919679366/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47921627298/attempts/1"
             }
           ]
         }
