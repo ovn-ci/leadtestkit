@@ -514,8 +514,9 @@
             "name": "Rosemarie O'Riorden",
             "email": "rosemarie@redhat.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "00c345a0c11f010b91396555beac1f779da49cb8",
+          "pushed": "2026-12-07T21:19:43Z",
           "comments_pending": true,
           "comments_pending_since": "2026-12-07T21:15:08Z",
           "runs": [
@@ -535,6 +536,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538776-2360460-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-07T21:19:47Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -555,6 +567,18 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538776.2360460.apply-robot.final.1796677299.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47916811973/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:19:45Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538776 to 00c345a0c11f010b91396555beac1f779da49cb8.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47919679366/attempts/1"
+            },
+            {
+              "time": "2026-12-07T21:19:47Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 00c345a0c11f010b91396555beac1f779da49cb8 (request 538776-2360460-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47919679366/attempts/1"
             }
           ]
         }
