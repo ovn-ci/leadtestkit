@@ -18427,6 +18427,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48170487479/attempts/1"
+            },
+            {
+              "time": "2026-12-08T22:25:36Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061849.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48176069227/attempts/1"
             }
           ]
         }
@@ -18535,6 +18541,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Mark Michelson\" <mmichels@redhat.com>, ovs-dev@openvswitch.org. Message-ID: <leadtest.539042.2361314.apply-robot.reply.1796767288.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48170487479/attempts/1"
+            },
+            {
+              "time": "2026-12-08T22:25:53Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061850.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48176069227/attempts/1"
             }
           ]
         }
