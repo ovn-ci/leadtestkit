@@ -632,8 +632,9 @@
             "name": "Han Zhou",
             "email": "hzhou@ovn.org"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "c29cf0631e91f9783cd2f009a7224ca7e3ee9ea9",
+          "pushed": "2026-12-08T01:25:40Z",
           "runs": [
             {
               "kind": "apply",
@@ -651,6 +652,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538786-2360503-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-08T01:25:44Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -677,6 +689,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061755.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47931001788/attempts/1"
+            },
+            {
+              "time": "2026-12-08T01:25:41Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538786 to c29cf0631e91f9783cd2f009a7224ca7e3ee9ea9.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47962317327/attempts/1"
+            },
+            {
+              "time": "2026-12-08T01:25:44Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit c29cf0631e91f9783cd2f009a7224ca7e3ee9ea9 (request 538786-2360503-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47962317327/attempts/1"
             }
           ]
         },
