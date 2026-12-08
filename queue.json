@@ -1831,8 +1831,8 @@
               "id": 48000493766,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/48000493766",
-              "status": "queued",
-              "updated": "2026-12-08T06:20:21Z",
+              "status": "in_progress",
+              "updated": "2026-12-08T06:35:31Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1974,6 +1974,13 @@
               "action": "check-posted",
               "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061815.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1"
+            },
+            {
+              "time": "2026-12-08T06:35:31Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 48000493766, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48000493766/attempts/1"
             }
           ]
         }
@@ -1996,6 +2003,126 @@
           "action": "base-selected",
           "detail": "main at d64762802c67ab1938c59cbad9fe976573052212: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47931001788/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 538856,
+      "name": "[ovs-dev,v2] controller: Skip ND flows for IPv4-only port security.",
+      "version": 2,
+      "date": "2026-12-08T06:33:01+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=538856",
+      "submitter": {
+        "name": "Anas Mokhtari",
+        "email": "an.mokhtari@esi-sba.dz"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "d64762802c67ab1938c59cbad9fe976573052212",
+        "why": "default"
+      },
+      "branch": "series_538856",
+      "discovered": "2026-12-08T06:35:25Z",
+      "started": "2026-12-08T06:35:36Z",
+      "patches": [
+        {
+          "id": 2360718,
+          "number": 1,
+          "name": "[ovs-dev,v2] controller: Skip ND flows for IPv4-only port security.",
+          "msgid": "<20261208063301.17214-1-an.mokhtari@esi-sba.dz>",
+          "subject": "[ovs-dev] [PATCH ovn v2] controller: Skip ND flows for IPv4-only port security.",
+          "sender": {
+            "name": "Anas Mokhtari",
+            "email": "an.mokhtari@esi-sba.dz"
+          },
+          "status": "pushed",
+          "sha": "80d8ded01eedb59ce323ca74fde16b8f86cd8491",
+          "pushed": "2026-12-08T06:35:39Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (d64762802c67).",
+              "updated": "2026-12-08T06:35:39Z",
+              "completed": "2026-12-08T06:35:39Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538856.2360718.apply-robot.final.1796711736.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "538856-2360718-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-08T06:35:42Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-08T06:35:30Z",
+              "action": "discovered",
+              "detail": "Found in series 538856.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1"
+            },
+            {
+              "time": "2026-12-08T06:35:39Z",
+              "action": "applied",
+              "detail": "Commit 80d8ded01eedb59ce323ca74fde16b8f86cd8491 on base main (d64762802c67ab1938c59cbad9fe976573052212).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1"
+            },
+            {
+              "time": "2026-12-08T06:35:40Z",
+              "action": "pushed",
+              "detail": "Updated branch series_538856 to 80d8ded01eedb59ce323ca74fde16b8f86cd8491.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1"
+            },
+            {
+              "time": "2026-12-08T06:35:42Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 80d8ded01eedb59ce323ca74fde16b8f86cd8491 (request 538856-2360718-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1"
+            },
+            {
+              "time": "2026-12-08T06:35:42Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.538856.2360718.apply-robot.final.1796711736.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-08T06:35:25Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1"
+        },
+        {
+          "time": "2026-12-08T06:35:30Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1"
+        },
+        {
+          "time": "2026-12-08T06:35:37Z",
+          "action": "base-selected",
+          "detail": "main at d64762802c67ab1938c59cbad9fe976573052212: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48002007929/attempts/1"
         }
       ]
     }
