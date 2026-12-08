@@ -2378,6 +2378,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Anas Mokhtari\" <an.mokhtari@esi-sba.dz>. Message-ID: <leadtest.538856.2360718.github-robot-build-and-test.reply.1796711736.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48010394090/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48003515014/attempts/1"
+            },
+            {
+              "time": "2026-12-08T07:52:32Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061825.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48012552289/attempts/1"
             }
           ]
         }
