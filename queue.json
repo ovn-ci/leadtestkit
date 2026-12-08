@@ -2216,6 +2216,12 @@
               "detail": "Checkpatch run 48003514015, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48004055932/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48003514015/attempts/1"
+            },
+            {
+              "time": "2026-12-08T06:47:11Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061818.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48004055932/attempts/1"
             }
           ]
         }
