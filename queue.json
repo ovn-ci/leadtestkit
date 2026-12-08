@@ -1726,6 +1726,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Han Zhou\" <hzhou@ovn.org>. Message-ID: <leadtest.538786.2360504.github-robot-build-and-test.reply.1796682445.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47992064060/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47986926554/attempts/1"
+            },
+            {
+              "time": "2026-12-08T05:32:58Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061813.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47994047001/attempts/1"
             }
           ]
         },
