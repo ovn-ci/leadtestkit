@@ -314,7 +314,7 @@
             "name": "Rosemarie O'Riorden",
             "email": "rosemarie@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "00c345a0c11f010b91396555beac1f779da49cb8",
           "pushed": "2026-12-07T21:19:43Z",
           "comments_pending": true,
@@ -592,6 +592,12 @@
               "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Rosemarie O'Riorden\" <rosemarie@redhat.com>. Message-ID: <leadtest.538776.2360460.github-robot-ovn-kubernetes.reply.1796677299.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47946514760/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/47921629010/attempts/1"
+            },
+            {
+              "time": "2026-12-08T00:11:33Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47948860462/attempts/1"
             }
           ]
         }
@@ -1436,21 +1442,71 @@
         "email": "an.mokhtari@esi-sba.dz"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "d64762802c67ab1938c59cbad9fe976573052212",
+        "why": "default"
+      },
       "discovered": "2026-12-08T00:01:53Z",
+      "started": "2026-12-08T00:11:41Z",
       "patches": [
         {
           "id": 2360546,
           "number": 1,
           "name": "[ovs-dev] controller: Skip ND flows for IPv4-only port security.",
           "msgid": "<CAPPv2in4qPTCsiSOmtzpj2Pd9wsKssiAYYX59n0GBmpCwnottA@mail.gmail.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn] controller: Skip ND flows for IPv4-only port security.",
+          "sender": {
+            "name": "MOKHTARI ANAS NEDJMEDDINE",
+            "email": "an.mokhtari@esi-sba.dz"
+          },
+          "status": "apply-failed",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "fail",
+              "details": "Failed to apply on top of main (d64762802c67):\n\nApplying: controller: Skip ND flows for IPv4-only port security.\nPatch failed at 0001 controller: Skip ND flows for IPv4-only port security.\n\nerror: patch fragment without header at .git/rebase-apply/patch:34: @@ -47556,6 +47548,15 @@ AT_CHECK([ovs-ofctl dump-flows br-int\nerror: could not build fake ancestor",
+              "updated": "2026-12-08T00:11:44Z",
+              "completed": "2026-12-08T00:11:44Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.538798.2360546.apply-robot.final.1796688701.1@ovn.org>"
+              },
+              "reply": {
+                "email": "sent",
+                "message_id": "<leadtest.538798.2360546.apply-robot.reply.1796688701.1@ovn.org>"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-08T00:01:59Z",
               "action": "discovered",
               "detail": "Found in series 538798.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47946514760/attempts/1"
+            },
+            {
+              "time": "2026-12-08T00:11:44Z",
+              "action": "apply-failed",
+              "detail": "Failed to apply on top of main (d64762802c67):\n\nApplying: controller: Skip ND flows for IPv4-only port security.\nPatch failed at 0001 controller: Skip ND flows for IPv4-only port security.\n\nerror: patch fragment without header at .git/rebase-apply/patch:34: @@ -47556,6 +47548,15 @@ AT_CHECK([ovs-ofctl dump-flows br-int\nerror: could not build fake ancestor",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47948860462/attempts/1"
+            },
+            {
+              "time": "2026-12-08T00:11:46Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (fail). Message-ID: <leadtest.538798.2360546.apply-robot.final.1796688701.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47948860462/attempts/1"
+            },
+            {
+              "time": "2026-12-08T00:11:47Z",
+              "action": "reply-sent",
+              "detail": "Replied about apply-robot (fail) to \"MOKHTARI ANAS NEDJMEDDINE\" <an.mokhtari@esi-sba.dz>, ovs-dev@openvswitch.org. Message-ID: <leadtest.538798.2360546.apply-robot.reply.1796688701.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47948860462/attempts/1"
             }
           ]
         }
@@ -1467,6 +1523,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47946514760/attempts/1"
+        },
+        {
+          "time": "2026-12-08T00:11:44Z",
+          "action": "base-selected",
+          "detail": "main at d64762802c67ab1938c59cbad9fe976573052212: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/47948860462/attempts/1"
         }
       ]
     }
