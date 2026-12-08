@@ -1,4 +1,49 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 539032,
+      "name": "[ovs-dev,v0] northd: Don't flood IPv6 ND NA/RS/RA to all routers if disabled.",
+      "date": "2026-12-08T19:33:16+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=539032",
+      "submitter": {
+        "name": "Lucas Vargas Dias",
+        "email": "lucas.vdias@magalu.cloud"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-08T19:36:38Z",
+      "patches": [
+        {
+          "id": 2361293,
+          "number": 1,
+          "name": "[ovs-dev,v0] northd: Don't flood IPv6 ND NA/RS/RA to all routers if disabled.",
+          "msgid": "<20261208193316.46894-1-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-08T19:36:44Z",
+              "action": "discovered",
+              "detail": "Found in series 539032.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48141723584/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-08T19:36:38Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48141723584/attempts/1"
+        },
+        {
+          "time": "2026-12-08T19:36:44Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48141723584/attempts/1"
+        }
+      ]
+    }
+  ]
 }
