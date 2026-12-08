@@ -33,7 +33,7 @@
             "name": "Anas Mokhtari",
             "email": "an.mokhtari@esi-sba.dz"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "80d8ded01eedb59ce323ca74fde16b8f86cd8491",
           "pushed": "2026-12-08T06:35:39Z",
           "comments_seen": 3804053,
@@ -325,6 +325,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.538856.2360718.github-robot-ovn-kubernetes.final.1796711736.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48026551138/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48003514988/attempts/1"
+            },
+            {
+              "time": "2026-12-08T09:25:25Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48026551138/attempts/1"
             }
           ]
         }
