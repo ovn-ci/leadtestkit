@@ -4418,8 +4418,8 @@
     },
     {
       "hour": "2026-12-08T04:00:00Z",
-      "tries": 21,
-      "failed": 1
+      "tries": 28,
+      "failed": 5
     }
   ],
   "patchwork_daily_tries": [
