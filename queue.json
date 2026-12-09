@@ -57,12 +57,60 @@
             },
             {
               "kind": "dispatch",
-              "workflow": "leadtest-checkpatch.yml",
+              "workflow": "Checkpatch",
               "file": "leadtest-checkpatch.yml",
               "correlation_id": "539302-2362094-leadtest-checkpatch-1",
-              "status": "requested",
-              "updated": "2026-12-09T21:41:39Z",
-              "pending": {},
+              "id": 48411997074,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411997074",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "warning",
+              "details": "Warnings:\n== Checking \"patch.mbox\" ==\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\n#482 FILE: utilities/ovn-nbctl.c:463:\n  [--may-exist] lr-vrf-add ROUTER TABLE_ID [KEY=VALUE]...\\n\\\n\nWARNING: Line lacks whitespace around operator\n#483 FILE: utilities/ovn-nbctl.c:464:\n                            add a VRF with optional name, gateway-port,\\n\\\n\nWARNING: Line is 83 characters long (recommended limit is 79)\nWARNING: Line lacks whitespace around operator\n#484 FILE: utilities/ovn-nbctl.c:465:\n                            export-port, import-table, export-table, options:KEY\\n\\\n\nWARNING: Line lacks whitespace around operator\n#485 FILE: utilities/ovn-nbctl.c:466:\n  [--if-exists] lr-vrf-del ROUTER TABLE_ID\\n\\\n\nWARNING: Line lacks whitespace around operator\n#487 FILE: utilities/ovn-nbctl.c:468:\n  lr-vrf-list ROUTER        list configured VRFs on ROUTER\\n\\\n\nLines checked: 844, Warnings: 8, Errors: 0",
+              "updated": "2026-12-09T21:45:25Z",
+              "completed": "2026-12-09T21:45:25Z",
+              "pending": {
+                "check": "skipped",
+                "email": "skipped"
+              },
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362094.github-robot-checkpatch.final.1796852454.1@ovn.org>"
+              },
+              "reply": {
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362094.github-robot-checkpatch.reply.1796852454.1@ovn.org>"
+              }
+            },
+            {
+              "kind": "push",
+              "workflow": "Build and Test",
+              "id": 48411997890,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411997890",
+              "status": "queued",
+              "updated": "2026-12-09T21:45:25Z",
+              "pending": {
+                "check": "posted",
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362094.github-robot-build-and-test.pending.1796852454.1@ovn.org>"
+              },
+              "final": {},
+              "reply": {}
+            },
+            {
+              "kind": "push",
+              "workflow": "ovn-kubernetes",
+              "id": 48411998313,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411998313",
+              "status": "in_progress",
+              "updated": "2026-12-09T21:45:25Z",
+              "pending": {
+                "check": "posted",
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362094.github-robot-ovn-kubernetes.pending.1796852454.1@ovn.org>"
+              },
               "final": {},
               "reply": {}
             }
@@ -103,6 +151,74 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061866.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:25Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 48411997890, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411997890/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:25Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 48411998313, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411998313/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:25Z",
+              "action": "workflow-updated",
+              "detail": "Checkpatch run 48411997074, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411997074/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:26Z",
+              "action": "workflow-warnings",
+              "detail": "Checkpatch run 48411997074, attempt 1 passed with 1 warning:\n== Checking \"patch.mbox\" ==\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\nWARNING: Line lacks whitespace around operator\n#482 FILE: utilities/ovn-nbctl.c:463:\n  [--may-exist] lr-vrf-add ROUTER TABLE_ID [KEY=VALUE]...\\n\\\n\nWARNING: Line lacks whitespace around operator\n#483 FILE: utilities/ovn-nbctl.c:464:\n                            add a VRF with optional name, gateway-port,\\n\\\n\nWARNING: Line is 83 characters long (recommended limit is 79)\nWARNING: Line lacks whitespace around operator\n#484 FILE: utilities/ovn-nbctl.c:465:\n                            export-port, import-table, export-table, options:KEY\\n\\\n\nWARNING: Line lacks whitespace around operator\n#485 FILE: utilities/ovn-nbctl.c:466:\n  [--if-exists] lr-vrf-del ROUTER TABLE_ID\\n\\\n\nWARNING: Line lacks whitespace around operator\n#487 FILE: utilities/ovn-nbctl.c:468:\n  lr-vrf-list ROUTER        list configured VRFs on ROUTER\\n\\\n\nLines checked: 844, Warnings: 8, Errors: 0",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411997074/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:34Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Checkpatch (warning). Message-ID: <leadtest.539302.2362094.github-robot-checkpatch.final.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411997074/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:35Z",
+              "action": "reply-sent",
+              "detail": "Replied about github-robot: Checkpatch (warning) to \"Alexandra Rukomoinikova\" <ARukomoinikova@k2.cloud>, ovs-dev@openvswitch.org. Message-ID: <leadtest.539302.2362094.github-robot-checkpatch.reply.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411997074/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:35Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/ovn-ci/ovn-test/actions/runs/48411997890.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:36Z",
+              "action": "report-sent",
+              "detail": "Sent pending email for github-robot: Build and Test (pending). Message-ID: <leadtest.539302.2362094.github-robot-build-and-test.pending.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411997890/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:42Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/48411998313.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:42Z",
+              "action": "report-sent",
+              "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.539302.2362094.github-robot-ovn-kubernetes.pending.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48411998313/attempts/1"
             }
           ]
         },
@@ -116,8 +232,9 @@
             "name": "Alexandra Rukomoinikova",
             "email": "ARukomoinikova@k2.cloud"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "83671e8d1a417b40f877640ea7fd81a7164980b6",
+          "pushed": "2026-12-09T21:45:29Z",
           "runs": [
             {
               "kind": "apply",
@@ -135,6 +252,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539302-2362095-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-09T21:45:33Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -160,6 +288,18 @@
               "time": "2026-12-09T21:41:56Z",
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061865.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:31Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539302 to 83671e8d1a417b40f877640ea7fd81a7164980b6.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:45:33Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 83671e8d1a417b40f877640ea7fd81a7164980b6 (request 539302-2362095-leadtest-checkpatch-1).",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
             }
           ]
