@@ -32,7 +32,7 @@
             "name": "Lucas Vargas Dias",
             "email": "lucas.vdias@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "4d48d19e6e8aac87f30e56f64df7b1dd25484ad5",
           "pushed": "2026-12-09T12:02:51Z",
           "comments_seen": 3804981,
@@ -359,6 +359,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.539032.2361293.github-robot-build-and-test.final.1796758812.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48303891956/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48144808774/attempts/2"
+            },
+            {
+              "time": "2026-12-09T12:46:46Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48303891956/attempts/1"
             }
           ]
         }
