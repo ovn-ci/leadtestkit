@@ -213,6 +213,18 @@
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.539126.2361506.github-robot-ovn-kubernetes.pending.1796800258.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48249638022/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48249849418/attempts/1"
+            },
+            {
+              "time": "2026-12-09T07:25:31Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061851.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48251769950/attempts/1"
+            },
+            {
+              "time": "2026-12-09T07:25:43Z",
+              "action": "check-posted",
+              "detail": "warning check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061852.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48251769950/attempts/1"
             }
           ]
         }
