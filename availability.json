@@ -1,13 +1,7 @@
 {
   "schema": 16,
   "since": "2026-11-19T21:25:04Z",
-  "failing": {
-    "patchwork": {
-      "service": "patchwork",
-      "since": "2026-12-09T00:00:08Z",
-      "reason": "events series-completed page 1: HTTP 502 from https://patchwork.ozlabs.org/api/1.2/events/?category=series-completed&order=-id&per_page=1024&project=ovn&page=1 with response \"(html page)\""
-    }
-  },
+  "failing": {},
   "periods": [
     {
       "service": "patchwork",
@@ -3699,126 +3693,15 @@
       "since": "2026-12-08T23:42:04Z",
       "until": "2026-12-08T23:50:26Z",
       "reason": "events series-completed page 1: HTTP 502 from https://patchwork.ozlabs.org/api/1.2/events/?category=series-completed&order=-id&per_page=1024&project=ovn&page=1 with response \"(html page)\""
+    },
+    {
+      "service": "patchwork",
+      "since": "2026-12-09T00:00:08Z",
+      "until": "2026-12-09T00:03:29Z",
+      "reason": "events series-completed page 1: HTTP 502 from https://patchwork.ozlabs.org/api/1.2/events/?category=series-completed&order=-id&per_page=1024&project=ovn&page=1 with response \"(html page)\""
     }
   ],
   "patchwork_hourly_tries": [
-    {
-      "hour": "2026-12-01T00:00:00Z",
-      "tries": 56,
-      "failed": 22
-    },
-    {
-      "hour": "2026-12-01T01:00:00Z",
-      "tries": 51,
-      "failed": 16
-    },
-    {
-      "hour": "2026-12-01T02:00:00Z",
-      "tries": 36,
-      "failed": 2
-    },
-    {
-      "hour": "2026-12-01T03:00:00Z",
-      "tries": 39,
-      "failed": 10
-    },
-    {
-      "hour": "2026-12-01T04:00:00Z",
-      "tries": 34,
-      "failed": 6
-    },
-    {
-      "hour": "2026-12-01T05:00:00Z",
-      "tries": 24
-    },
-    {
-      "hour": "2026-12-01T06:00:00Z",
-      "tries": 35,
-      "failed": 4
-    },
-    {
-      "hour": "2026-12-01T07:00:00Z",
-      "tries": 32,
-      "failed": 3
-    },
-    {
-      "hour": "2026-12-01T08:00:00Z",
-      "tries": 30
-    },
-    {
-      "hour": "2026-12-01T09:00:00Z",
-      "tries": 43,
-      "failed": 18
-    },
-    {
-      "hour": "2026-12-01T10:00:00Z",
-      "tries": 26,
-      "failed": 1
-    },
-    {
-      "hour": "2026-12-01T11:00:00Z",
-      "tries": 24
-    },
-    {
-      "hour": "2026-12-01T12:00:00Z",
-      "tries": 27,
-      "failed": 2
-    },
-    {
-      "hour": "2026-12-01T13:00:00Z",
-      "tries": 29,
-      "failed": 5
-    },
-    {
-      "hour": "2026-12-01T14:00:00Z",
-      "tries": 30,
-      "failed": 6
-    },
-    {
-      "hour": "2026-12-01T15:00:00Z",
-      "tries": 38,
-      "failed": 15
-    },
-    {
-      "hour": "2026-12-01T16:00:00Z",
-      "tries": 27,
-      "failed": 6
-    },
-    {
-      "hour": "2026-12-01T17:00:00Z",
-      "tries": 38,
-      "failed": 16
-    },
-    {
-      "hour": "2026-12-01T18:00:00Z",
-      "tries": 48,
-      "failed": 31
-    },
-    {
-      "hour": "2026-12-01T19:00:00Z",
-      "tries": 44,
-      "failed": 27
-    },
-    {
-      "hour": "2026-12-01T20:00:00Z",
-      "tries": 52,
-      "failed": 34
-    },
-    {
-      "hour": "2026-12-01T21:00:00Z",
-      "tries": 46,
-      "failed": 28
-    },
-    {
-      "hour": "2026-12-01T22:00:00Z",
-      "tries": 38,
-      "failed": 18
-    },
-    {
-      "hour": "2026-12-01T23:00:00Z",
-      "tries": 35,
-      "failed": 14
-    },
     {
       "hour": "2026-12-02T00:00:00Z",
       "tries": 31,
@@ -4654,8 +4537,8 @@
     },
     {
       "hour": "2026-12-09T00:00:00Z",
-      "tries": 1,
-      "failed": 1
+      "tries": 3,
+      "failed": 2
     }
   ],
   "patchwork_daily_tries": [
@@ -4688,6 +4571,11 @@
       "day": "2026-11-30",
       "tries": 1271,
       "failed": 259
+    },
+    {
+      "day": "2026-12-01",
+      "tries": 882,
+      "failed": 284
     }
   ]
 }
