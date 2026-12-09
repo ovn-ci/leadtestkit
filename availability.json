@@ -4,8 +4,8 @@
   "failing": {
     "patchwork": {
       "service": "patchwork",
-      "since": "2026-12-09T15:54:47Z",
-      "reason": "events series-completed page 1: HTTP 502 from https://patchwork.ozlabs.org/api/1.2/events/?category=series-completed&order=-id&per_page=1024&project=ovn&page=1 with response \"(html page)\""
+      "since": "2026-12-09T15:57:45Z",
+      "reason": "HTTP 502 from https://patchwork.ozlabs.org/api/1.2/series/?order=-id&per_page=50&project=ovn with response \"(html page)\""
     }
   },
   "periods": [
@@ -3963,6 +3963,12 @@
       "since": "2026-12-09T15:32:32Z",
       "until": "2026-12-09T15:35:37Z",
       "reason": "events series-completed page 1: HTTP 502 from https://patchwork.ozlabs.org/api/1.2/events/?category=series-completed&order=-id&per_page=1024&project=ovn&page=1 with response \"(html page)\""
+    },
+    {
+      "service": "patchwork",
+      "since": "2026-12-09T15:54:47Z",
+      "until": "2026-12-09T15:56:12Z",
+      "reason": "events series-completed page 1: HTTP 502 from https://patchwork.ozlabs.org/api/1.2/events/?category=series-completed&order=-id&per_page=1024&project=ovn&page=1 with response \"(html page)\""
     }
   ],
   "patchwork_hourly_tries": [
@@ -4876,8 +4882,8 @@
     },
     {
       "hour": "2026-12-09T15:00:00Z",
-      "tries": 49,
-      "failed": 40
+      "tries": 56,
+      "failed": 46
     }
   ],
   "patchwork_daily_tries": [
