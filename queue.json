@@ -1,4 +1,386 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 539302,
+      "name": "Support multiple VRFs per OVN logical router.",
+      "version": 1,
+      "date": "2026-12-09T21:36:50+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=539302",
+      "submitter": {
+        "name": "Alexandra Rukomoinikova",
+        "email": "ARukomoinikova@k2.cloud"
+      },
+      "total": 6,
+      "cover_id": 2362093,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "7f6d10e342117c19a9a8b7954f1fc209aa4c55d9",
+        "why": "default"
+      },
+      "branch": "series_539302",
+      "discovered": "2026-12-09T21:40:39Z",
+      "started": "2026-12-09T21:40:54Z",
+      "patches": [
+        {
+          "id": 2362094,
+          "number": 1,
+          "name": "[ovs-dev,1/6] ovn-nb, ovn-sb: Add dynamic routing VRF schema.",
+          "msgid": "<20261209213702.24849-2-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn 1/6] ovn-nb, ovn-sb: Add dynamic routing VRF schema.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "pushed",
+          "sha": "fba85bb96096a44c618de97e246796e1d75a8ee3",
+          "pushed": "2026-12-09T21:41:34Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (7f6d10e34211).",
+              "updated": "2026-12-09T21:41:34Z",
+              "completed": "2026-12-09T21:41:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362094.apply-robot.final.1796852454.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539302-2362094-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-09T21:41:39Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-09T21:40:51Z",
+              "action": "discovered",
+              "detail": "Found in series 539302.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:34Z",
+              "action": "applied",
+              "detail": "Commit fba85bb96096a44c618de97e246796e1d75a8ee3 on base main (7f6d10e342117c19a9a8b7954f1fc209aa4c55d9).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:36Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539302 to fba85bb96096a44c618de97e246796e1d75a8ee3.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:39Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit fba85bb96096a44c618de97e246796e1d75a8ee3 (request 539302-2362094-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:40Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539302.2362094.apply-robot.final.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362095,
+          "number": 2,
+          "name": "[ovs-dev,2/6] northd: Sync dynamic routing VRFs to Southbound.",
+          "msgid": "<20261209213702.24849-3-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn 2/6] northd: Sync dynamic routing VRFs to Southbound.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "applied",
+          "sha": "83671e8d1a417b40f877640ea7fd81a7164980b6",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (7f6d10e34211).",
+              "updated": "2026-12-09T21:41:34Z",
+              "completed": "2026-12-09T21:41:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362095.apply-robot.final.1796852454.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-09T21:40:51Z",
+              "action": "discovered",
+              "detail": "Found in series 539302.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:34Z",
+              "action": "applied",
+              "detail": "Commit 83671e8d1a417b40f877640ea7fd81a7164980b6 on base main (7f6d10e342117c19a9a8b7954f1fc209aa4c55d9).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:40Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539302.2362095.apply-robot.final.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362096,
+          "number": 3,
+          "name": "[ovs-dev,3/6] controller: Manage multiple dynamic routing VRFs per router.",
+          "msgid": "<20261209213702.24849-4-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn 3/6] controller: Manage multiple dynamic routing VRFs per router.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "applied",
+          "sha": "cb810ef21d31ad97309f5b484b233c35e4c245a8",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (7f6d10e34211).",
+              "updated": "2026-12-09T21:41:34Z",
+              "completed": "2026-12-09T21:41:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362096.apply-robot.final.1796852454.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-09T21:40:51Z",
+              "action": "discovered",
+              "detail": "Found in series 539302.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:34Z",
+              "action": "applied",
+              "detail": "Commit cb810ef21d31ad97309f5b484b233c35e4c245a8 on base main (7f6d10e342117c19a9a8b7954f1fc209aa4c55d9).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:42Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539302.2362096.apply-robot.final.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362098,
+          "number": 4,
+          "name": "[ovs-dev,4/6] controller, northd: Learn routes from multiple VRFs on logical router.",
+          "msgid": "<20261209213702.24849-5-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn 4/6] controller, northd: Learn routes from multiple VRFs on logical router.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "applied",
+          "sha": "8b2b9c8ee281da156639a2014d9c00c320d5cb22",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (7f6d10e34211).",
+              "updated": "2026-12-09T21:41:34Z",
+              "completed": "2026-12-09T21:41:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362098.apply-robot.final.1796852454.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-09T21:40:51Z",
+              "action": "discovered",
+              "detail": "Found in series 539302.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:34Z",
+              "action": "applied",
+              "detail": "Commit 8b2b9c8ee281da156639a2014d9c00c320d5cb22 on base main (7f6d10e342117c19a9a8b7954f1fc209aa4c55d9).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:42Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539302.2362098.apply-robot.final.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362097,
+          "number": 5,
+          "name": "[ovs-dev,5/6] northd, controller: Export static/connected routes to VRFs.",
+          "msgid": "<20261209213702.24849-6-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn 5/6] northd, controller: Export static/connected routes to VRFs.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "applied",
+          "sha": "8b6038b49b9281df4cc15f1da7be41e50adedb96",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (7f6d10e34211).",
+              "updated": "2026-12-09T21:41:34Z",
+              "completed": "2026-12-09T21:41:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362097.apply-robot.final.1796852454.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-09T21:40:51Z",
+              "action": "discovered",
+              "detail": "Found in series 539302.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:34Z",
+              "action": "applied",
+              "detail": "Commit 8b6038b49b9281df4cc15f1da7be41e50adedb96 on base main (7f6d10e342117c19a9a8b7954f1fc209aa4c55d9).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:43Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539302.2362097.apply-robot.final.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2362099,
+          "number": 6,
+          "name": "[ovs-dev,6/6] controller: Recreate managed VRFs when their table ID changes.",
+          "msgid": "<20261209213702.24849-7-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn 6/6] controller: Recreate managed VRFs when their table ID changes.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "applied",
+          "sha": "914637d491cb5f477d587315d4663bdb6583ced7",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (7f6d10e34211).",
+              "updated": "2026-12-09T21:41:34Z",
+              "completed": "2026-12-09T21:41:34Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539302.2362099.apply-robot.final.1796852454.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-09T21:40:51Z",
+              "action": "discovered",
+              "detail": "Found in series 539302.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:34Z",
+              "action": "applied",
+              "detail": "Commit 914637d491cb5f477d587315d4663bdb6583ced7 on base main (7f6d10e342117c19a9a8b7954f1fc209aa4c55d9).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            },
+            {
+              "time": "2026-12-09T21:41:44Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539302.2362099.apply-robot.final.1796852454.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-09T21:40:39Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+        },
+        {
+          "time": "2026-12-09T21:40:51Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 6 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+        },
+        {
+          "time": "2026-12-09T21:41:31Z",
+          "action": "base-selected",
+          "detail": "main at 7f6d10e342117c19a9a8b7954f1fc209aa4c55d9: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48411638967/attempts/1"
+        }
+      ]
+    }
+  ]
 }
