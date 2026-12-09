@@ -18178,6 +18178,8 @@
           "status": "done",
           "sha": "4d48d19e6e8aac87f30e56f64df7b1dd25484ad5",
           "pushed": "2026-12-08T19:40:18Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-09T11:59:19Z",
           "runs": [
             {
               "kind": "apply",
