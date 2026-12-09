@@ -536,6 +536,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Alexandra Rukomoinikova\" <ARukomoinikova@k2.cloud>. Message-ID: <leadtest.539302.2362095.github-robot-build-and-test.reply.1796852454.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48427697810/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48412731875/attempts/1"
+            },
+            {
+              "time": "2026-12-09T23:29:34Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061884.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48430187227/attempts/1"
             }
           ]
         },
