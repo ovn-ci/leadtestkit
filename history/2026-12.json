@@ -20817,6 +20817,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Alexandra Rukomoinikova\" <ARukomoinikova@k2.cloud>, ovs-dev@openvswitch.org. Message-ID: <leadtest.539571.2362870.apply-robot.reply.1796945338.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48672080199/attempts/1"
+            },
+            {
+              "time": "2026-12-10T23:40:23Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/061941.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48674504984/attempts/1"
             }
           ]
         },
