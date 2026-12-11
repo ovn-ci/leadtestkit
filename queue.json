@@ -34,7 +34,7 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "ad6ed7fdc0e036927f4eb163eafdf5060448513e",
           "pushed": "2026-12-11T15:48:08Z",
           "comments_pending": true,
@@ -282,6 +282,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.539748.2363350.github-robot-ovn-kubernetes.final.1797004008.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48844226307/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48817693677/attempts/1"
+            },
+            {
+              "time": "2026-12-11T18:26:03Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48844226307/attempts/1"
             }
           ]
         },
