@@ -37,6 +37,8 @@
           "status": "pushed",
           "sha": "ad6ed7fdc0e036927f4eb163eafdf5060448513e",
           "pushed": "2026-12-11T15:48:08Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -210,8 +212,11 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "5b6ff3ccffdeb2c99733ae5887d55bc6fa93506c",
+          "pushed": "2026-12-11T15:56:57Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -229,6 +234,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539748-2363351-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-11T15:57:01Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -249,6 +265,18 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363351.apply-robot.final.1797004008.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:56:59Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539748 to 5b6ff3ccffdeb2c99733ae5887d55bc6fa93506c.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48818928142/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:57:01Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 5b6ff3ccffdeb2c99733ae5887d55bc6fa93506c (request 539748-2363351-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48818928142/attempts/1"
             }
           ]
         },
@@ -264,6 +292,8 @@
           },
           "status": "applied",
           "sha": "f7981f7191230dd4bdddeba5cf3cd7b8419a15dd",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -316,6 +346,8 @@
           },
           "status": "applied",
           "sha": "e7c2dd2866298b5e64674db309712bd26f026173",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -368,6 +400,8 @@
           },
           "status": "applied",
           "sha": "ae53600dc98c81720c31e10fb49446f75c684440",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -420,6 +454,8 @@
           },
           "status": "applied",
           "sha": "cde7c5dfae9e41f58d3fe4ec9e9800e86b52fd34",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -472,6 +508,8 @@
           },
           "status": "applied",
           "sha": "bb275482db3c44fed8396e88d98d71c1feb220ab",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -524,6 +562,8 @@
           },
           "status": "applied",
           "sha": "182ee7aa28ce4dc50d269cd335b6ede3a69f317a",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -576,6 +616,8 @@
           },
           "status": "applied",
           "sha": "c7a0cb9588aba2a1f31c248adb696c07e517ea51",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -628,6 +670,8 @@
           },
           "status": "applied",
           "sha": "fbfbff2e9cf28e39885d61d9046f51009f64bed3",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -680,6 +724,8 @@
           },
           "status": "applied",
           "sha": "5989673541f85a679f8f244cbee2f2731ec23f1b",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
@@ -732,6 +778,8 @@
           },
           "status": "applied",
           "sha": "424e198dc32c2e9c6535946e2b40b18334515ae7",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-11T15:55:48Z",
           "runs": [
             {
               "kind": "apply",
