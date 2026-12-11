@@ -1,4 +1,698 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 539748,
+      "name": "Enable DP group optimization for flows that only differ by port names.",
+      "version": 1,
+      "date": "2026-12-11T15:43:11+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=539748",
+      "submitter": {
+        "name": "Dumitru Ceara",
+        "email": "dceara@redhat.com"
+      },
+      "total": 12,
+      "cover_id": 2363349,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "2be11bca6a7f61b1ccbcc67cca51302a2318a669",
+        "why": "default"
+      },
+      "branch": "series_539748",
+      "discovered": "2026-12-11T15:46:42Z",
+      "started": "2026-12-11T15:46:48Z",
+      "patches": [
+        {
+          "id": 2363350,
+          "number": 1,
+          "name": "[ovs-dev,01/12] northd: Fix stateless NAT gateway redirect flows.",
+          "msgid": "<20261211154323.2093561-2-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 01/12] northd: Fix stateless NAT gateway redirect flows.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "ad6ed7fdc0e036927f4eb163eafdf5060448513e",
+          "pushed": "2026-12-11T15:48:08Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363350.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539748-2363350-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-11T15:48:11Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit ad6ed7fdc0e036927f4eb163eafdf5060448513e on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:10Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539748 to ad6ed7fdc0e036927f4eb163eafdf5060448513e.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:11Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit ad6ed7fdc0e036927f4eb163eafdf5060448513e (request 539748-2363350-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:13Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363350.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363351,
+          "number": 2,
+          "name": "[ovs-dev,02/12] configure: Enable extra compiler checks.",
+          "msgid": "<20261211154323.2093561-3-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 02/12] configure: Enable extra compiler checks.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "5b6ff3ccffdeb2c99733ae5887d55bc6fa93506c",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363351.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit 5b6ff3ccffdeb2c99733ae5887d55bc6fa93506c on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:14Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363351.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363352,
+          "number": 3,
+          "name": "[ovs-dev,03/12] lflow: Support port keys instead of names in matches/actions.",
+          "msgid": "<20261211154323.2093561-4-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 03/12] lflow: Support port keys instead of names in matches/actions.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "f7981f7191230dd4bdddeba5cf3cd7b8419a15dd",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363352.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit f7981f7191230dd4bdddeba5cf3cd7b8419a15dd on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:15Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363352.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363354,
+          "number": 4,
+          "name": "[ovs-dev,04/12] ovn-sbctl, ovn-trace: Display tagged port names.",
+          "msgid": "<20261211154323.2093561-5-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 04/12] ovn-sbctl, ovn-trace: Display tagged port names.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "e7c2dd2866298b5e64674db309712bd26f026173",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363354.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit e7c2dd2866298b5e64674db309712bd26f026173 on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:16Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363354.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363353,
+          "number": 5,
+          "name": "[ovs-dev,05/12] northd: Use port keys for switch port security and mirroring.",
+          "msgid": "<20261211154323.2093561-6-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 05/12] northd: Use port keys for switch port security and mirroring.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "ae53600dc98c81720c31e10fb49446f75c684440",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363353.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit ae53600dc98c81720c31e10fb49446f75c684440 on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:16Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363353.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363355,
+          "number": 6,
+          "name": "[ovs-dev,06/12] northd: Use port keys for switch forwarding flows.",
+          "msgid": "<20261211154323.2093561-7-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 06/12] northd: Use port keys for switch forwarding flows.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "cde7c5dfae9e41f58d3fe4ec9e9800e86b52fd34",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363355.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit cde7c5dfae9e41f58d3fe4ec9e9800e86b52fd34 on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:17Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363355.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363357,
+          "number": 7,
+          "name": "[ovs-dev,07/12] northd: Use port keys in switch and router service flows.",
+          "msgid": "<20261211154323.2093561-8-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 07/12] northd: Use port keys in switch and router service flows.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "bb275482db3c44fed8396e88d98d71c1feb220ab",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363357.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit bb275482db3c44fed8396e88d98d71c1feb220ab on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:18Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363357.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363356,
+          "number": 8,
+          "name": "[ovs-dev,08/12] northd: Use port keys for router admission, MTU and TTL.",
+          "msgid": "<20261211154323.2093561-9-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 08/12] northd: Use port keys for router admission, MTU and TTL.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "182ee7aa28ce4dc50d269cd335b6ede3a69f317a",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363356.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit 182ee7aa28ce4dc50d269cd335b6ede3a69f317a on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:19Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363356.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363360,
+          "number": 9,
+          "name": "[ovs-dev,09/12] northd: Use port keys for routing and neighbor flows.",
+          "msgid": "<20261211154323.2093561-10-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 09/12] northd: Use port keys for routing and neighbor flows.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "c7a0cb9588aba2a1f31c248adb696c07e517ea51",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363360.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit c7a0cb9588aba2a1f31c248adb696c07e517ea51 on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:20Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363360.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363361,
+          "number": 10,
+          "name": "[ovs-dev,10/12] northd: Use port keys for gateway redirect and NAT flows.",
+          "msgid": "<20261211154323.2093561-11-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 10/12] northd: Use port keys for gateway redirect and NAT flows.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "fbfbff2e9cf28e39885d61d9046f51009f64bed3",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363361.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit fbfbff2e9cf28e39885d61d9046f51009f64bed3 on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:20Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363361.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363358,
+          "number": 11,
+          "name": "[ovs-dev,11/12] northd: Validate numeric port tags in CI.",
+          "msgid": "<20261211154323.2093561-12-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 11/12] northd: Validate numeric port tags in CI.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "5989673541f85a679f8f244cbee2f2731ec23f1b",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363358.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit 5989673541f85a679f8f244cbee2f2731ec23f1b on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:21Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363358.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2363359,
+          "number": 12,
+          "name": "[ovs-dev,12/12] northd: Test grouping of flows with port keys.",
+          "msgid": "<20261211154323.2093561-13-dceara@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 12/12] northd: Test grouping of flows with port keys.",
+          "sender": {
+            "name": "Dumitru Ceara",
+            "email": "dceara@redhat.com"
+          },
+          "status": "applied",
+          "sha": "424e198dc32c2e9c6535946e2b40b18334515ae7",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T15:48:08Z",
+              "completed": "2026-12-11T15:48:08Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363359.apply-robot.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T15:46:47Z",
+              "action": "discovered",
+              "detail": "Found in series 539748.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:08Z",
+              "action": "applied",
+              "detail": "Commit 424e198dc32c2e9c6535946e2b40b18334515ae7 on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:48:22Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539748.2363359.apply-robot.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-11T15:46:42Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+        },
+        {
+          "time": "2026-12-11T15:46:47Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 12 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+        },
+        {
+          "time": "2026-12-11T15:48:05Z",
+          "action": "base-selected",
+          "detail": "main at 2be11bca6a7f61b1ccbcc67cca51302a2318a669: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48816074016/attempts/1"
+        }
+      ]
+    }
+  ]
 }
