@@ -33,7 +33,7 @@
             "name": "Alexandra Rukomoinikova",
             "email": "ARukomoinikova@k2.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "47c9dd86306867f4d6665aebbc47370a9600c677",
           "pushed": "2026-12-11T12:55:24Z",
           "runs": [
@@ -294,6 +294,12 @@
               "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Alexandra Rukomoinikova\" <ARukomoinikova@k2.cloud>. Message-ID: <leadtest.539697.2363242.github-robot-ovn-kubernetes.reply.1796993718.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48807511236/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48786953794/attempts/1"
+            },
+            {
+              "time": "2026-12-11T15:11:35Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48810340425/attempts/1"
             }
           ]
         }
