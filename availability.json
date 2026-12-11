@@ -5243,8 +5243,8 @@
     },
     {
       "hour": "2026-12-11T14:00:00Z",
-      "tries": 12,
-      "failed": 5
+      "tries": 17,
+      "failed": 9
     }
   ],
   "patchwork_daily_tries": [
