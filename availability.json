@@ -5210,7 +5210,7 @@
     },
     {
       "hour": "2026-12-11T11:00:00Z",
-      "tries": 2
+      "tries": 4
     }
   ],
   "patchwork_daily_tries": [
