@@ -1,4 +1,125 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 539697,
+      "name": "[ovs-dev,v6] northd: Handle external ARP requests on the HA chassis.",
+      "version": 6,
+      "date": "2026-12-11T12:53:12+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=539697",
+      "submitter": {
+        "name": "Alexandra Rukomoinikova",
+        "email": "ARukomoinikova@k2.cloud"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "2be11bca6a7f61b1ccbcc67cca51302a2318a669",
+        "why": "default"
+      },
+      "branch": "series_539697",
+      "discovered": "2026-12-11T12:55:02Z",
+      "started": "2026-12-11T12:55:18Z",
+      "patches": [
+        {
+          "id": 2363242,
+          "number": 1,
+          "name": "[ovs-dev,v6] northd: Handle external ARP requests on the HA chassis.",
+          "msgid": "<20261211125313.21086-1-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v6] northd: Handle external ARP requests on the HA chassis.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "pushed",
+          "sha": "47c9dd86306867f4d6665aebbc47370a9600c677",
+          "pushed": "2026-12-11T12:55:24Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-11T12:55:24Z",
+              "completed": "2026-12-11T12:55:24Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539697.2363242.apply-robot.final.1796993718.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539697-2363242-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-11T12:55:27Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-11T12:55:14Z",
+              "action": "discovered",
+              "detail": "Found in series 539697.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48786835868/attempts/1"
+            },
+            {
+              "time": "2026-12-11T12:55:24Z",
+              "action": "applied",
+              "detail": "Commit 47c9dd86306867f4d6665aebbc47370a9600c677 on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48786835868/attempts/1"
+            },
+            {
+              "time": "2026-12-11T12:55:25Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539697 to 47c9dd86306867f4d6665aebbc47370a9600c677.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48786835868/attempts/1"
+            },
+            {
+              "time": "2026-12-11T12:55:27Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 47c9dd86306867f4d6665aebbc47370a9600c677 (request 539697-2363242-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48786835868/attempts/1"
+            },
+            {
+              "time": "2026-12-11T12:55:28Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.539697.2363242.apply-robot.final.1796993718.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48786835868/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-11T12:55:02Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48786835868/attempts/1"
+        },
+        {
+          "time": "2026-12-11T12:55:14Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48786835868/attempts/1"
+        },
+        {
+          "time": "2026-12-11T12:55:21Z",
+          "action": "base-selected",
+          "detail": "main at 2be11bca6a7f61b1ccbcc67cca51302a2318a669: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48786835868/attempts/1"
+        }
+      ]
+    }
+  ]
 }
