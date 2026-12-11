@@ -1432,7 +1432,7 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "cde7c5dfae9e41f58d3fe4ec9e9800e86b52fd34",
           "pushed": "2026-12-11T21:38:09Z",
           "comments_seen": 3807079,
@@ -1682,6 +1682,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.539748.2363355.github-robot-ovn-kubernetes.final.1797004008.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48881195577/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:42Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1"
             }
           ]
         },
@@ -1718,12 +1724,60 @@
             },
             {
               "kind": "dispatch",
-              "workflow": "leadtest-checkpatch.yml",
+              "workflow": "Checkpatch",
               "file": "leadtest-checkpatch.yml",
               "correlation_id": "539748-2363357-leadtest-checkpatch-1",
-              "status": "requested",
-              "updated": "2026-12-11T23:47:36Z",
-              "pending": {},
+              "id": 48900767626,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900767626",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "warning",
+              "details": "Warnings:\n== Checking \"patch.mbox\" ==\nWARNING: Line is 81 characters long (recommended limit is 79)\n#312 FILE: northd/northd.c:10739:\n                  \"ip4.src == {0.0.0.0, %s/%u} && ip4.dst == 255.255.255.255 && \"\n\nWARNING: Line is 88 characters long (recommended limit is 79)\n#372 FILE: northd/northd.c:10794:\n                                  \" && nd_ns && ip6.dst == {%s, %s} && nd.target == %s\",\n\nWARNING: Line is 85 characters long (recommended limit is 79)\n#472 FILE: northd/northd.c:17329:\n                      \"ip4.src == {0.0.0.0, %s/%u} && ip4.dst == 255.255.255.255 && \"\n\nWARNING: Line is 85 characters long (recommended limit is 79)\n#505 FILE: northd/northd.c:17354:\n                      \"ip4.src == {0.0.0.0, %s/%u} && ip4.dst == 255.255.255.255 && \"\n\nWARNING: Line is 85 characters long (recommended limit is 79)\n#534 FILE: northd/northd.c:17377:\n                      \"ip4.src == {0.0.0.0, %s/%u} && ip4.dst == 255.255.255.255 && \"\n\nLines checked: 588, Warnings: 5, Errors: 0",
+              "updated": "2026-12-11T23:50:43Z",
+              "completed": "2026-12-11T23:50:43Z",
+              "pending": {
+                "check": "skipped",
+                "email": "skipped"
+              },
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363357.github-robot-checkpatch.final.1797004008.1@ovn.org>"
+              },
+              "reply": {
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363357.github-robot-checkpatch.reply.1797004008.1@ovn.org>"
+              }
+            },
+            {
+              "kind": "push",
+              "workflow": "Build and Test",
+              "id": 48900768487,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900768487",
+              "status": "in_progress",
+              "updated": "2026-12-11T23:50:43Z",
+              "pending": {
+                "check": "posted",
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363357.github-robot-build-and-test.pending.1797004008.1@ovn.org>"
+              },
+              "final": {},
+              "reply": {}
+            },
+            {
+              "kind": "push",
+              "workflow": "ovn-kubernetes",
+              "id": 48900768465,
+              "attempt": 1,
+              "url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900768465",
+              "status": "in_progress",
+              "updated": "2026-12-11T23:50:43Z",
+              "pending": {
+                "check": "posted",
+                "email": "sent",
+                "message_id": "<leadtest.539748.2363357.github-robot-ovn-kubernetes.pending.1797004008.1@ovn.org>"
+              },
               "final": {},
               "reply": {}
             }
@@ -1770,6 +1824,74 @@
               "action": "dispatched",
               "detail": "leadtest-checkpatch.yml from main for commit bb275482db3c44fed8396e88d98d71c1feb220ab (request 539748-2363357-leadtest-checkpatch-1).",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:43Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 48900768487, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900768487/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:43Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 48900768465, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900768465/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:43Z",
+              "action": "workflow-updated",
+              "detail": "Checkpatch run 48900767626, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900767626/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:44Z",
+              "action": "workflow-warnings",
+              "detail": "Checkpatch run 48900767626, attempt 1 passed with 1 warning:\n== Checking \"patch.mbox\" ==\nWARNING: Line is 81 characters long (recommended limit is 79)\n#312 FILE: northd/northd.c:10739:\n                  \"ip4.src == {0.0.0.0, %s/%u} && ip4.dst == 255.255.255.255 && \"\n\nWARNING: Line is 88 characters long (recommended limit is 79)\n#372 FILE: northd/northd.c:10794:\n                                  \" && nd_ns && ip6.dst == {%s, %s} && nd.target == %s\",\n\nWARNING: Line is 85 characters long (recommended limit is 79)\n#472 FILE: northd/northd.c:17329:\n                      \"ip4.src == {0.0.0.0, %s/%u} && ip4.dst == 255.255.255.255 && \"\n\nWARNING: Line is 85 characters long (recommended limit is 79)\n#505 FILE: northd/northd.c:17354:\n                      \"ip4.src == {0.0.0.0, %s/%u} && ip4.dst == 255.255.255.255 && \"\n\nWARNING: Line is 85 characters long (recommended limit is 79)\n#534 FILE: northd/northd.c:17377:\n                      \"ip4.src == {0.0.0.0, %s/%u} && ip4.dst == 255.255.255.255 && \"\n\nLines checked: 588, Warnings: 5, Errors: 0",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900767626/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:45Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Checkpatch (warning). Message-ID: <leadtest.539748.2363357.github-robot-checkpatch.final.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900767626/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:46Z",
+              "action": "reply-sent",
+              "detail": "Replied about github-robot: Checkpatch (warning) to \"Dumitru Ceara\" <dceara@redhat.com>, ovs-dev@openvswitch.org. Message-ID: <leadtest.539748.2363357.github-robot-checkpatch.reply.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900767626/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:47Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/ovn-ci/ovn-test/actions/runs/48900768487.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:49Z",
+              "action": "report-sent",
+              "detail": "Sent pending email for github-robot: Build and Test (pending). Message-ID: <leadtest.539748.2363357.github-robot-build-and-test.pending.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900768487/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:52Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/48900768465.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1"
+            },
+            {
+              "time": "2026-12-11T23:50:54Z",
+              "action": "report-sent",
+              "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.539748.2363357.github-robot-ovn-kubernetes.pending.1797004008.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48899700095/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48900768465/attempts/1"
             }
           ]
         },
