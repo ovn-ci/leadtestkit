@@ -292,8 +292,8 @@
               "id": 48819358406,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/48819358406",
-              "status": "in_progress",
-              "updated": "2026-12-11T16:08:10Z",
+              "status": "queued",
+              "updated": "2026-12-11T16:13:24Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -308,8 +308,8 @@
               "id": 48819358403,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/48819358403",
-              "status": "in_progress",
-              "updated": "2026-12-11T16:03:47Z",
+              "status": "queued",
+              "updated": "2026-12-11T16:13:24Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -416,6 +416,20 @@
               "detail": "Build and Test run 48819358406, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48818928142/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48819358406/attempts/1"
+            },
+            {
+              "time": "2026-12-11T16:13:24Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 48819358406, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48821771436/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48819358406/attempts/1"
+            },
+            {
+              "time": "2026-12-11T16:13:24Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 48819358403, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48821771436/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48819358403/attempts/1"
             }
           ]
         },
