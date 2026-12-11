@@ -5193,8 +5193,8 @@
     },
     {
       "hour": "2026-12-11T10:00:00Z",
-      "tries": 3,
-      "failed": 2
+      "tries": 8,
+      "failed": 6
     }
   ],
   "patchwork_daily_tries": [
