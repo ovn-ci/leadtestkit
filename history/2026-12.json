@@ -21242,6 +21242,59 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48810340425/attempts/1"
         }
       ]
+    },
+    {
+      "id": 539845,
+      "name": "[ovs-dev,RFC] northd: Add stateless_router_port_egress_acl LSP option.",
+      "version": 1,
+      "date": "2026-12-12T03:04:48+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=539845",
+      "submitter": {
+        "name": "Chanyeol Yoon",
+        "email": "ycy1766@gmail.com"
+      },
+      "total": 1,
+      "status": "skipped",
+      "reason": "RFC",
+      "discovered": "2026-12-12T03:05:15Z",
+      "finished": "2026-12-12T03:05:15Z",
+      "patches": [
+        {
+          "id": 2363720,
+          "number": 1,
+          "name": "[ovs-dev,RFC] northd: Add stateless_router_port_egress_acl LSP option.",
+          "msgid": "<20261212030448.84876-1-ycy1766@gmail.com>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-12T03:05:21Z",
+              "action": "discovered",
+              "detail": "Found in series 539845.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48922001792/attempts/1"
+            },
+            {
+              "time": "2026-12-12T03:05:21Z",
+              "action": "skipped",
+              "detail": "Series skipped: RFC",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48922001792/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-12T03:05:15Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48922001792/attempts/1"
+        },
+        {
+          "time": "2026-12-12T03:05:21Z",
+          "action": "skipped",
+          "detail": "RFC",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48922001792/attempts/1"
+        }
+      ]
     }
   ]
 }
