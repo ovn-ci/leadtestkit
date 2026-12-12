@@ -2550,7 +2550,7 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "fbfbff2e9cf28e39885d61d9046f51009f64bed3",
           "pushed": "2026-12-12T02:55:22Z",
           "comments_seen": 3807212,
@@ -2826,6 +2826,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.539748.2363361.github-robot-ovn-kubernetes.final.1797004008.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48934681902/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/48922073906/attempts/1"
+            },
+            {
+              "time": "2026-12-12T05:27:19Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48934681902/attempts/1"
             }
           ]
         },
@@ -3089,8 +3095,9 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "424e198dc32c2e9c6535946e2b40b18334515ae7",
+          "pushed": "2026-12-12T05:27:24Z",
           "runs": [
             {
               "kind": "apply",
@@ -3108,6 +3115,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "539748-2363359-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-12T05:27:28Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -3140,6 +3158,18 @@
               "action": "comments-skipped",
               "detail": "Gave up waiting for comments: none in 6h0m0s of Patchwork being available since the activity was detected at 2026-12-11T15:55:48Z.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48893266922/attempts/1"
+            },
+            {
+              "time": "2026-12-12T05:27:25Z",
+              "action": "pushed",
+              "detail": "Updated branch series_539748 to 424e198dc32c2e9c6535946e2b40b18334515ae7.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48934681902/attempts/1"
+            },
+            {
+              "time": "2026-12-12T05:27:28Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 424e198dc32c2e9c6535946e2b40b18334515ae7 (request 539748-2363359-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/48934681902/attempts/1"
             }
           ]
         }
