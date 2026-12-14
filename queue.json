@@ -3,21 +3,46 @@
   "series": [
     {
       "id": 540089,
-      "name": "",
-      "date": "",
+      "name": "[ovs-dev,v5] controller: Add option to restrict localnet patch ports to their VLAN.",
+      "version": 5,
+      "date": "2026-12-14T01:18:48+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540089",
       "submitter": {
-        "email": ""
+        "name": "Howon Park",
+        "email": "hwpark@gabia.com"
       },
-      "total": 0,
-      "status": "new",
+      "total": 1,
+      "status": "queued",
       "discovered": "2026-12-14T01:19:44Z",
-      "patches": [],
+      "patches": [
+        {
+          "id": 2364517,
+          "number": 1,
+          "name": "[ovs-dev,v5] controller: Add option to restrict localnet patch ports to their VLAN.",
+          "msgid": "<20261214011848.73166-1-hwpark@gabia.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-14T01:39:35Z",
+              "action": "discovered",
+              "detail": "Found in series 540089.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49191521318/attempts/1"
+            }
+          ]
+        }
+      ],
       "decisions": [
         {
           "time": "2026-12-14T01:19:44Z",
           "action": "discovered",
           "detail": "Found in Patchwork.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49189813499/attempts/1"
+        },
+        {
+          "time": "2026-12-14T01:39:35Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49191521318/attempts/1"
         }
       ]
     }
