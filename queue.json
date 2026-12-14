@@ -1,4 +1,106 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 540288,
+      "name": "[ovs-dev] bfd: Bootstrap session lookup with a zero Your, Discriminator",
+      "version": 1,
+      "date": "2026-12-14T22:28:45+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540288",
+      "submitter": {
+        "name": "Thomas Goirand",
+        "email": "zigo@debian.org"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "2be11bca6a7f61b1ccbcc67cca51302a2318a669",
+        "why": "default"
+      },
+      "discovered": "2026-12-14T22:31:47Z",
+      "started": "2026-12-14T22:32:04Z",
+      "patches": [
+        {
+          "id": 2365035,
+          "number": 1,
+          "name": "[ovs-dev] bfd: Bootstrap session lookup with a zero Your, Discriminator",
+          "msgid": "<f3cb2548-86be-4709-a92d-7e8fdeb9187d@debian.org>",
+          "subject": "[ovs-dev] [PATCH ovn] bfd: Bootstrap session lookup with a zero Your, Discriminator",
+          "sender": {
+            "name": "Thomas Goirand",
+            "email": "zigo@debian.org"
+          },
+          "status": "apply-failed",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "fail",
+              "details": "Failed to apply on top of main (2be11bca6a7f):\n\nApplying: bfd: Bootstrap session lookup with a zero Your, Discriminator\nUsing index info to reconstruct a base tree...\nPatch failed at 0001 bfd: Bootstrap session lookup with a zero Your, Discriminator\n\nerror: patch failed: controller/pinctrl.c:7894\nerror: controller/pinctrl.c: patch does not apply\nerror: Did you hand edit your patch?\nIt does not apply to blobs recorded in its index.",
+              "updated": "2026-12-14T22:32:11Z",
+              "completed": "2026-12-14T22:32:11Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540288.2365035.apply-robot.final.1797287524.1@ovn.org>"
+              },
+              "reply": {
+                "email": "sent",
+                "message_id": "<leadtest.540288.2365035.apply-robot.reply.1797287524.1@ovn.org>"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-14T22:31:52Z",
+              "action": "discovered",
+              "detail": "Found in series 540288.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49408241176/attempts/1"
+            },
+            {
+              "time": "2026-12-14T22:32:11Z",
+              "action": "apply-failed",
+              "detail": "Failed to apply on top of main (2be11bca6a7f):\n\nApplying: bfd: Bootstrap session lookup with a zero Your, Discriminator\nUsing index info to reconstruct a base tree...\nPatch failed at 0001 bfd: Bootstrap session lookup with a zero Your, Discriminator\n\nerror: patch failed: controller/pinctrl.c:7894\nerror: controller/pinctrl.c: patch does not apply\nerror: Did you hand edit your patch?\nIt does not apply to blobs recorded in its index.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49408241176/attempts/1"
+            },
+            {
+              "time": "2026-12-14T22:32:12Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (fail). Message-ID: <leadtest.540288.2365035.apply-robot.final.1797287524.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49408241176/attempts/1"
+            },
+            {
+              "time": "2026-12-14T22:32:13Z",
+              "action": "reply-sent",
+              "detail": "Replied about apply-robot (fail) to \"Thomas Goirand\" <zigo@debian.org>, ovs-dev@openvswitch.org. Message-ID: <leadtest.540288.2365035.apply-robot.reply.1797287524.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49408241176/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-14T22:31:47Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49408241176/attempts/1"
+        },
+        {
+          "time": "2026-12-14T22:31:52Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49408241176/attempts/1"
+        },
+        {
+          "time": "2026-12-14T22:32:10Z",
+          "action": "base-selected",
+          "detail": "main at 2be11bca6a7f61b1ccbcc67cca51302a2318a669: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49408241176/attempts/1"
+        }
+      ]
+    }
+  ]
 }
