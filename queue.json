@@ -33,7 +33,7 @@
             "name": "Aeliton G. Silva",
             "email": "aeliton.silva@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "31e5b44d856c60a043cd9ff82fa3a07ad823ae77",
           "pushed": "2026-12-14T13:07:29Z",
           "comments_seen": 3808146,
@@ -274,6 +274,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540208.2364788.github-robot-ovn-kubernetes.final.1797253635.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49318007551/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49293340933/attempts/1"
+            },
+            {
+              "time": "2026-12-14T15:32:24Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49321261383/attempts/1"
             }
           ]
         },
