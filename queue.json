@@ -12,21 +12,90 @@
         "email": "hwpark@gabia.com"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "2be11bca6a7f61b1ccbcc67cca51302a2318a669",
+        "why": "default"
+      },
+      "branch": "series_540089",
       "discovered": "2026-12-14T01:19:44Z",
+      "started": "2026-12-14T01:40:48Z",
       "patches": [
         {
           "id": 2364517,
           "number": 1,
           "name": "[ovs-dev,v5] controller: Add option to restrict localnet patch ports to their VLAN.",
           "msgid": "<20261214011848.73166-1-hwpark@gabia.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v5] controller: Add option to restrict localnet patch ports to their VLAN.",
+          "sender": {
+            "name": "Howon Park",
+            "email": "hwpark@gabia.com"
+          },
+          "status": "pushed",
+          "sha": "33c940c409a51bd9bde14846c8400aedb443fe7c",
+          "pushed": "2026-12-14T01:40:54Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-14T01:40:54Z",
+              "completed": "2026-12-14T01:40:54Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540089.2364517.apply-robot.final.1797212448.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540089-2364517-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-14T01:40:57Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-14T01:39:35Z",
               "action": "discovered",
               "detail": "Found in series 540089.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49191521318/attempts/1"
+            },
+            {
+              "time": "2026-12-14T01:40:54Z",
+              "action": "applied",
+              "detail": "Commit 33c940c409a51bd9bde14846c8400aedb443fe7c on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49193172199/attempts/1"
+            },
+            {
+              "time": "2026-12-14T01:40:55Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540089 to 33c940c409a51bd9bde14846c8400aedb443fe7c.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49193172199/attempts/1"
+            },
+            {
+              "time": "2026-12-14T01:40:57Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 33c940c409a51bd9bde14846c8400aedb443fe7c (request 540089-2364517-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49193172199/attempts/1"
+            },
+            {
+              "time": "2026-12-14T01:40:57Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540089.2364517.apply-robot.final.1797212448.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49193172199/attempts/1"
             }
           ]
         }
@@ -43,6 +112,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49191521318/attempts/1"
+        },
+        {
+          "time": "2026-12-14T01:40:52Z",
+          "action": "base-selected",
+          "detail": "main at 2be11bca6a7f61b1ccbcc67cca51302a2318a669: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49193172199/attempts/1"
         }
       ]
     }
