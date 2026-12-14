@@ -26877,6 +26877,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Thomas Goirand\" <zigo@debian.org>, ovs-dev@openvswitch.org. Message-ID: <leadtest.540288.2365035.apply-robot.reply.1797287524.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49408241176/attempts/1"
+            },
+            {
+              "time": "2026-12-14T22:40:34Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062245.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49411038175/attempts/1"
             }
           ]
         }
