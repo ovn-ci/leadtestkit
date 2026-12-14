@@ -33,7 +33,7 @@
             "name": "Howon Park",
             "email": "hwpark@gabia.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "33c940c409a51bd9bde14846c8400aedb443fe7c",
           "pushed": "2026-12-14T04:25:33Z",
           "comments_seen": 3807781,
@@ -409,6 +409,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540089.2364517.github-robot-ovn-kubernetes.final.1797212448.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49213852398/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49193309302/attempts/2"
+            },
+            {
+              "time": "2026-12-14T04:52:54Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49213852398/attempts/1"
             }
           ]
         }
