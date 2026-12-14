@@ -1,4 +1,50 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 540273,
+      "name": "[ovs-dev] ci: Move the x86 libraries installation into Dockerfiles.",
+      "version": 1,
+      "date": "2026-12-14T19:13:07+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540273",
+      "submitter": {
+        "name": "Ales Musil",
+        "email": "amusil@redhat.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-14T19:27:53Z",
+      "patches": [
+        {
+          "id": 2364978,
+          "number": 1,
+          "name": "[ovs-dev] ci: Move the x86 libraries installation into Dockerfiles.",
+          "msgid": "<20261214191307.2814883-1-amusil@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-14T19:28:05Z",
+              "action": "discovered",
+              "detail": "Found in series 540273.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49369068535/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-14T19:27:53Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49369068535/attempts/1"
+        },
+        {
+          "time": "2026-12-14T19:28:05Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49369068535/attempts/1"
+        }
+      ]
+    }
+  ]
 }
