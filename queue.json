@@ -33,7 +33,7 @@
             "name": "Ales Musil",
             "email": "amusil@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "cb469c6bcf275d2f57e68dd4f2223d647c334c22",
           "pushed": "2026-12-14T19:29:20Z",
           "runs": [
@@ -286,6 +286,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540273.2364978.github-robot-ovn-kubernetes.final.1797276555.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49399536664/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49373153084/attempts/1"
+            },
+            {
+              "time": "2026-12-14T21:52:41Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49399536664/attempts/1"
             }
           ]
         }
