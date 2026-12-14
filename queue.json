@@ -33,7 +33,7 @@
             "name": "Numan",
             "email": "numans@ovn.org"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "1cfea29feb4f3031ea6688b9b2512954ef6fa6f8",
           "pushed": "2026-12-14T16:25:35Z",
           "runs": [
@@ -294,6 +294,12 @@
               "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Numan\" <numans@ovn.org>. Message-ID: <leadtest.540247.2364878.github-robot-ovn-kubernetes.reply.1797265530.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49362908206/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49334562667/attempts/1"
+            },
+            {
+              "time": "2026-12-14T18:52:26Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49362908206/attempts/1"
             }
           ]
         }
