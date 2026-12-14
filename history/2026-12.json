@@ -9605,6 +9605,8 @@
           "sha": "d9b4d73d0a58ff5ab608f90363e66ece9da66130",
           "pushed": "2026-12-03T09:19:25Z",
           "comments_seen": 3807029,
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-14T01:30:42Z",
           "runs": [
             {
               "kind": "apply",
