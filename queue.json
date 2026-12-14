@@ -12,21 +12,90 @@
         "email": "amusil@redhat.com"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "2be11bca6a7f61b1ccbcc67cca51302a2318a669",
+        "why": "default"
+      },
+      "branch": "series_540273",
       "discovered": "2026-12-14T19:27:53Z",
+      "started": "2026-12-14T19:29:15Z",
       "patches": [
         {
           "id": 2364978,
           "number": 1,
           "name": "[ovs-dev] ci: Move the x86 libraries installation into Dockerfiles.",
           "msgid": "<20261214191307.2814883-1-amusil@redhat.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn] ci: Move the x86 libraries installation into Dockerfiles.",
+          "sender": {
+            "name": "Ales Musil",
+            "email": "amusil@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "cb469c6bcf275d2f57e68dd4f2223d647c334c22",
+          "pushed": "2026-12-14T19:29:20Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-14T19:29:20Z",
+              "completed": "2026-12-14T19:29:20Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540273.2364978.apply-robot.final.1797276555.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540273-2364978-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-14T19:29:23Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-14T19:28:05Z",
               "action": "discovered",
               "detail": "Found in series 540273.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49369068535/attempts/1"
+            },
+            {
+              "time": "2026-12-14T19:29:20Z",
+              "action": "applied",
+              "detail": "Commit cb469c6bcf275d2f57e68dd4f2223d647c334c22 on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49372192062/attempts/1"
+            },
+            {
+              "time": "2026-12-14T19:29:21Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540273 to cb469c6bcf275d2f57e68dd4f2223d647c334c22.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49372192062/attempts/1"
+            },
+            {
+              "time": "2026-12-14T19:29:23Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit cb469c6bcf275d2f57e68dd4f2223d647c334c22 (request 540273-2364978-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49372192062/attempts/1"
+            },
+            {
+              "time": "2026-12-14T19:29:24Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540273.2364978.apply-robot.final.1797276555.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49372192062/attempts/1"
             }
           ]
         }
@@ -43,6 +112,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49369068535/attempts/1"
+        },
+        {
+          "time": "2026-12-14T19:29:18Z",
+          "action": "base-selected",
+          "detail": "main at 2be11bca6a7f61b1ccbcc67cca51302a2318a669: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49372192062/attempts/1"
         }
       ]
     }
