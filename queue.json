@@ -33,7 +33,7 @@
             "name": "Alexandra Rukomoinikova",
             "email": "ARukomoinikova@k2.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "1dbf4882624b6f27908c2cd46f3cdb3c084df0dc",
           "pushed": "2026-12-15T15:16:24Z",
           "runs": [
@@ -306,6 +306,12 @@
               "time": "2026-12-15T18:25:15Z",
               "action": "check-posted",
               "detail": "fail check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062399.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49611408717/attempts/1"
+            },
+            {
+              "time": "2026-12-15T18:28:29Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49611408717/attempts/1"
             }
           ]
