@@ -3524,6 +3524,12 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540506.2365650.apply-robot.final.1797368673.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49639107902/attempts/1"
+            },
+            {
+              "time": "2026-12-15T21:05:24Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062446.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49639107902/attempts/1"
             }
           ]
         },
@@ -3581,6 +3587,12 @@
               "time": "2026-12-15T21:05:00Z",
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Tiago Pires\" <tiago.pires@magalu.cloud>, ovs-dev@openvswitch.org. Message-ID: <leadtest.540506.2365652.apply-robot.reply.1797368673.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49639107902/attempts/1"
+            },
+            {
+              "time": "2026-12-15T21:05:35Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062447.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49639107902/attempts/1"
             }
           ]
