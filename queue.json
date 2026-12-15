@@ -595,7 +595,7 @@
             "name": "Tiago Pires",
             "email": "tiago.pires@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "bfe0e5d41f1161119fa20dcbbc9ce1b665455ac3",
           "pushed": "2026-12-15T20:06:19Z",
           "comments_seen": 3809188,
@@ -886,6 +886,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540488.2365610.github-robot-ovn-kubernetes.final.1797352303.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49635360781/attempts/1"
+            },
+            {
+              "time": "2026-12-15T22:46:51Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
             }
           ]
         }
@@ -1575,6 +1581,217 @@
           "action": "base-selected",
           "detail": "main at e486af71825aa7ca0ff2da13a3b99098f714dde1: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49654029241/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 540559,
+      "name": "Enable DP group optimization for flows that only differ by port names.",
+      "version": 2,
+      "date": "2026-12-15T22:42:39+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540559",
+      "submitter": {
+        "name": "Dumitru Ceara",
+        "email": "dceara@redhat.com"
+      },
+      "total": 12,
+      "cover_id": 2365816,
+      "status": "queued",
+      "discovered": "2026-12-15T22:46:27Z",
+      "patches": [
+        {
+          "id": 2365817,
+          "number": 1,
+          "name": "[ovs-dev,v2,01/12] northd: Fix stateless NAT gateway redirect flows.",
+          "msgid": "<20261215224251.3237493-2-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365818,
+          "number": 2,
+          "name": "[ovs-dev,v2,02/12] lflow: Support port keys instead of names in matches/actions.",
+          "msgid": "<20261215224251.3237493-3-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365819,
+          "number": 3,
+          "name": "[ovs-dev,v2,03/12] ovn-sbctl, ovn-trace: Display tagged port names.",
+          "msgid": "<20261215224251.3237493-4-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365820,
+          "number": 4,
+          "name": "[ovs-dev,v2,04/12] configure: Enable extra compiler checks.",
+          "msgid": "<20261215224251.3237493-5-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365821,
+          "number": 5,
+          "name": "[ovs-dev,v2,05/12] northd: Validate numeric port tags in CI.",
+          "msgid": "<20261215224251.3237493-6-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365822,
+          "number": 6,
+          "name": "[ovs-dev,v2,06/12] northd: Use port keys for switch port security and mirroring.",
+          "msgid": "<20261215224251.3237493-7-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365823,
+          "number": 7,
+          "name": "[ovs-dev,v2,07/12] northd: Use port keys for switch forwarding flows.",
+          "msgid": "<20261215224251.3237493-8-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365824,
+          "number": 8,
+          "name": "[ovs-dev,v2,08/12] northd: Use port keys in switch and router service flows.",
+          "msgid": "<20261215224251.3237493-9-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365827,
+          "number": 9,
+          "name": "[ovs-dev,v2,09/12] northd: Use port keys for router admission, MTU and TTL.",
+          "msgid": "<20261215224251.3237493-10-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365826,
+          "number": 10,
+          "name": "[ovs-dev,v2,10/12] northd: Use port keys for routing and neighbor flows.",
+          "msgid": "<20261215224251.3237493-11-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365828,
+          "number": 11,
+          "name": "[ovs-dev,v2,11/12] northd: Use port keys for gateway redirect and NAT flows.",
+          "msgid": "<20261215224251.3237493-12-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365825,
+          "number": 12,
+          "name": "[ovs-dev,v2,12/12] northd: Test grouping of flows with port keys.",
+          "msgid": "<20261215224251.3237493-13-dceara@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T22:46:33Z",
+              "action": "discovered",
+              "detail": "Found in series 540559.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-15T22:46:27Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
+        },
+        {
+          "time": "2026-12-15T22:46:33Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 12 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49662753059/attempts/1"
         }
       ]
     }
