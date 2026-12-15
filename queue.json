@@ -33,7 +33,7 @@
             "name": "Belle Atkins",
             "email": "isabelleatkins@hotmail.co.uk"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "fcf09a2c59e8a4085cc5674cc68e004949c63b40",
           "pushed": "2026-12-15T15:38:55Z",
           "comments_seen": 3809110,
@@ -370,6 +370,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540452.2365535.github-robot-ovn-kubernetes.final.1797346542.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49595436321/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49569106699/attempts/1"
+            },
+            {
+              "time": "2026-12-15T17:18:53Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49595436321/attempts/1"
             }
           ]
         }
