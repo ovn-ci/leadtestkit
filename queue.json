@@ -3994,21 +3994,90 @@
         "email": "dmitrii.s@protonmail.com"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "e486af71825aa7ca0ff2da13a3b99098f714dde1",
+        "why": "default"
+      },
+      "branch": "series_540514",
       "discovered": "2026-12-15T19:04:37Z",
+      "started": "2026-12-15T22:00:18Z",
       "patches": [
         {
           "id": 2365673,
           "number": 1,
           "name": "[ovs-dev] controller: Handle compute chassis BFD updates incrementally.",
           "msgid": "<20261215185542.1318915-1-dmitrii.s@protonmail.com>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn] controller: Handle compute chassis BFD updates incrementally.",
+          "sender": {
+            "name": "Dmitrii Shcherbakov",
+            "email": "dmitrii.s@protonmail.com"
+          },
+          "status": "pushed",
+          "sha": "3fdffaad599d8c9d5f0a535ef177196fe02e6275",
+          "pushed": "2026-12-15T22:00:26Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e486af71825a).",
+              "updated": "2026-12-15T22:00:26Z",
+              "completed": "2026-12-15T22:00:26Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540514.2365673.apply-robot.final.1797372018.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540514-2365673-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-15T22:00:29Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-15T19:04:54Z",
               "action": "discovered",
               "detail": "Found in series 540514.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+            },
+            {
+              "time": "2026-12-15T22:00:26Z",
+              "action": "applied",
+              "detail": "Commit 3fdffaad599d8c9d5f0a535ef177196fe02e6275 on base main (e486af71825aa7ca0ff2da13a3b99098f714dde1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49654029241/attempts/1"
+            },
+            {
+              "time": "2026-12-15T22:00:27Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540514 to 3fdffaad599d8c9d5f0a535ef177196fe02e6275.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49654029241/attempts/1"
+            },
+            {
+              "time": "2026-12-15T22:00:29Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 3fdffaad599d8c9d5f0a535ef177196fe02e6275 (request 540514-2365673-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49654029241/attempts/1"
+            },
+            {
+              "time": "2026-12-15T22:00:30Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540514.2365673.apply-robot.final.1797372018.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49654029241/attempts/1"
             }
           ]
         }
@@ -4025,6 +4094,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+        },
+        {
+          "time": "2026-12-15T22:00:23Z",
+          "action": "base-selected",
+          "detail": "main at e486af71825aa7ca0ff2da13a3b99098f714dde1: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49654029241/attempts/1"
         }
       ]
     }
