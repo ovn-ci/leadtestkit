@@ -1,4 +1,177 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 540368,
+      "name": "[ovs-dev,1/2] pinctrl: Fix IGMP storm on tunnel_key reuse.",
+      "version": 1,
+      "date": "2026-12-15T09:17:54+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540368",
+      "submitter": {
+        "name": "Xavier Simonart",
+        "email": "xsimonar@redhat.com"
+      },
+      "total": 2,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "2be11bca6a7f61b1ccbcc67cca51302a2318a669",
+        "why": "default"
+      },
+      "branch": "series_540368",
+      "discovered": "2026-12-15T09:20:49Z",
+      "started": "2026-12-15T09:20:58Z",
+      "patches": [
+        {
+          "id": 2365262,
+          "number": 1,
+          "name": "[ovs-dev,1/2] pinctrl: Fix IGMP storm on tunnel_key reuse.",
+          "msgid": "<20261215091755.949879-1-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 1/2] pinctrl: Fix IGMP storm on tunnel_key reuse.",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "11feb7a14dda8b48531f6ce11c7ba210f246b9ce",
+          "pushed": "2026-12-15T09:21:13Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-15T09:21:13Z",
+              "completed": "2026-12-15T09:21:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540368.2365262.apply-robot.final.1797326458.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540368-2365262-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-15T09:21:16Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-15T09:20:57Z",
+              "action": "discovered",
+              "detail": "Found in series 540368.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:21:13Z",
+              "action": "applied",
+              "detail": "Commit 11feb7a14dda8b48531f6ce11c7ba210f246b9ce on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:21:14Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540368 to 11feb7a14dda8b48531f6ce11c7ba210f246b9ce.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:21:16Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 11feb7a14dda8b48531f6ce11c7ba210f246b9ce (request 540368-2365262-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:21:18Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540368.2365262.apply-robot.final.1797326458.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365263,
+          "number": 2,
+          "name": "[ovs-dev,2/2] pinctrl: Detect tunnel_key reuse via uuid.",
+          "msgid": "<20261215091755.949879-2-xsimonar@redhat.com>",
+          "subject": "[ovs-dev] [PATCH ovn 2/2] pinctrl: Detect tunnel_key reuse via uuid.",
+          "sender": {
+            "name": "Xavier Simonart",
+            "email": "xsimonar@redhat.com"
+          },
+          "status": "applied",
+          "sha": "effbd10f105552895eda862ec426fa430a191126",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (2be11bca6a7f).",
+              "updated": "2026-12-15T09:21:13Z",
+              "completed": "2026-12-15T09:21:13Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540368.2365263.apply-robot.final.1797326458.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-15T09:20:57Z",
+              "action": "discovered",
+              "detail": "Found in series 540368.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:21:13Z",
+              "action": "applied",
+              "detail": "Commit effbd10f105552895eda862ec426fa430a191126 on base main (2be11bca6a7f61b1ccbcc67cca51302a2318a669).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:21:19Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540368.2365263.apply-robot.final.1797326458.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-15T09:20:49Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+        },
+        {
+          "time": "2026-12-15T09:20:57Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+        },
+        {
+          "time": "2026-12-15T09:21:10Z",
+          "action": "base-selected",
+          "detail": "main at 2be11bca6a7f61b1ccbcc67cca51302a2318a669: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+        }
+      ]
+    }
+  ]
 }
