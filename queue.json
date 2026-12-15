@@ -577,6 +577,178 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
         }
       ]
+    },
+    {
+      "id": 540397,
+      "name": "[ovs-dev,v2,1/2] northd: Add connected-peer dynamic routing redistribution.",
+      "version": 2,
+      "date": "2026-12-15T12:03:12+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540397",
+      "submitter": {
+        "name": "Tiago Pires",
+        "email": "tiago.pires@magalu.cloud"
+      },
+      "total": 2,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "5ea5f4feb720ddbfb984141681a95a52155f3ed9",
+        "why": "default"
+      },
+      "branch": "series_540397",
+      "discovered": "2026-12-15T12:03:59Z",
+      "started": "2026-12-15T12:04:19Z",
+      "patches": [
+        {
+          "id": 2365344,
+          "number": 1,
+          "name": "[ovs-dev,v2,1/2] northd: Add connected-peer dynamic routing redistribution.",
+          "msgid": "<20261215120313.1334560-1-tiago.pires@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v2 1/2] northd: Add connected-peer dynamic routing redistribution.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "ac898f1da5b97ce124e42b15e9637b55c8ff501e",
+          "pushed": "2026-12-15T12:04:32Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (5ea5f4feb720).",
+              "updated": "2026-12-15T12:04:32Z",
+              "completed": "2026-12-15T12:04:32Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540397.2365344.apply-robot.final.1797336259.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540397-2365344-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-15T12:04:34Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-15T12:04:05Z",
+              "action": "discovered",
+              "detail": "Found in series 540397.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+            },
+            {
+              "time": "2026-12-15T12:04:32Z",
+              "action": "applied",
+              "detail": "Commit ac898f1da5b97ce124e42b15e9637b55c8ff501e on base main (5ea5f4feb720ddbfb984141681a95a52155f3ed9).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+            },
+            {
+              "time": "2026-12-15T12:04:33Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540397 to ac898f1da5b97ce124e42b15e9637b55c8ff501e.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+            },
+            {
+              "time": "2026-12-15T12:04:34Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit ac898f1da5b97ce124e42b15e9637b55c8ff501e (request 540397-2365344-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+            },
+            {
+              "time": "2026-12-15T12:04:35Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540397.2365344.apply-robot.final.1797336259.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2365345,
+          "number": 2,
+          "name": "[ovs-dev,v2,2/2] route-exchange: Rate-limit error retries.",
+          "msgid": "<20261215120313.1334560-2-tiago.pires@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v2 2/2] route-exchange: Rate-limit error retries.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "c91119b0c4d24254003154b7b204fac2a43b5f83",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (5ea5f4feb720).",
+              "updated": "2026-12-15T12:04:32Z",
+              "completed": "2026-12-15T12:04:32Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540397.2365345.apply-robot.final.1797336259.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-15T12:04:05Z",
+              "action": "discovered",
+              "detail": "Found in series 540397.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+            },
+            {
+              "time": "2026-12-15T12:04:32Z",
+              "action": "applied",
+              "detail": "Commit c91119b0c4d24254003154b7b204fac2a43b5f83 on base main (5ea5f4feb720ddbfb984141681a95a52155f3ed9).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+            },
+            {
+              "time": "2026-12-15T12:04:36Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540397.2365345.apply-robot.final.1797336259.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-15T12:03:59Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+        },
+        {
+          "time": "2026-12-15T12:04:05Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+        },
+        {
+          "time": "2026-12-15T12:04:29Z",
+          "action": "base-selected",
+          "detail": "main at 5ea5f4feb720ddbfb984141681a95a52155f3ed9: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49534065104/attempts/1"
+        }
+      ]
     }
   ]
 }
