@@ -25568,7 +25568,7 @@
           "status": "done",
           "sha": "31e5b44d856c60a043cd9ff82fa3a07ad823ae77",
           "pushed": "2026-12-14T13:07:29Z",
-          "comments_seen": 3808146,
+          "comments_seen": 3809214,
           "runs": [
             {
               "kind": "apply",
@@ -27578,8 +27578,6 @@
           "status": "done",
           "sha": "ac898f1da5b97ce124e42b15e9637b55c8ff501e",
           "pushed": "2026-12-15T12:04:32Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-15T12:10:14Z",
           "runs": [
             {
               "kind": "apply",
@@ -27842,6 +27840,12 @@
               "action": "check-posted",
               "detail": "success check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062291.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49565647797/attempts/1"
+            },
+            {
+              "time": "2026-12-15T18:23:52Z",
+              "action": "comments-skipped",
+              "detail": "Gave up waiting for comments: none in 6h0m0s of Patchwork being available since the activity was detected at 2026-12-15T12:10:14Z.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49611408717/attempts/1"
             }
           ]
         },
