@@ -212,6 +212,18 @@
               "detail": "Build and Test run 49506743909, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49507369155/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49506743909/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:43:02Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062246.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49507369155/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:43:28Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062248.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49507369155/attempts/1"
             }
           ]
         },
@@ -289,6 +301,12 @@
               "time": "2026-12-15T09:42:48Z",
               "action": "dispatched",
               "detail": "leadtest-checkpatch.yml from main for commit effbd10f105552895eda862ec426fa430a191126 (request 540368-2365263-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49507369155/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:43:17Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062247.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49507369155/attempts/1"
             }
           ]
