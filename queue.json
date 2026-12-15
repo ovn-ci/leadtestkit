@@ -33,7 +33,7 @@
             "name": "Tiago Pires",
             "email": "tiago.pires@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "4edbd1fa0275b61b45634db523db5e3acd5ce8de",
           "pushed": "2026-12-15T16:32:39Z",
           "comments_seen": 3809210,
@@ -295,6 +295,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540488.2365609.github-robot-ovn-kubernetes.final.1797352303.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49614510758/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49590589825/attempts/1"
+            },
+            {
+              "time": "2026-12-15T19:05:07Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
             }
           ]
         },
@@ -656,6 +662,171 @@
           "action": "queued",
           "detail": "Eligible for testing; 3 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49605169772/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 540513,
+      "name": "[ovs-dev] controller: Keep chassis capabilities during OVS feature discovery.",
+      "version": 1,
+      "date": "2026-12-15T18:54:09+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540513",
+      "submitter": {
+        "name": "Dmitrii Shcherbakov",
+        "email": "dmitrii.s@protonmail.com"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "5ea5f4feb720ddbfb984141681a95a52155f3ed9",
+        "why": "default"
+      },
+      "branch": "series_540513",
+      "discovered": "2026-12-15T19:04:37Z",
+      "started": "2026-12-15T19:05:14Z",
+      "patches": [
+        {
+          "id": 2365672,
+          "number": 1,
+          "name": "[ovs-dev] controller: Keep chassis capabilities during OVS feature discovery.",
+          "msgid": "<20261215185401.1316797-1-dmitrii.s@protonmail.com>",
+          "subject": "[ovs-dev] [PATCH ovn] controller: Keep chassis capabilities during OVS feature discovery.",
+          "sender": {
+            "name": "Dmitrii Shcherbakov",
+            "email": "dmitrii.s@protonmail.com"
+          },
+          "status": "pushed",
+          "sha": "7dee142bcdeed9c25ca87353b5f6e6f351da80ad",
+          "pushed": "2026-12-15T19:05:17Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (5ea5f4feb720).",
+              "updated": "2026-12-15T19:05:17Z",
+              "completed": "2026-12-15T19:05:17Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540513.2365672.apply-robot.final.1797361514.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540513-2365672-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-15T19:05:21Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-15T19:04:49Z",
+              "action": "discovered",
+              "detail": "Found in series 540513.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+            },
+            {
+              "time": "2026-12-15T19:05:17Z",
+              "action": "applied",
+              "detail": "Commit 7dee142bcdeed9c25ca87353b5f6e6f351da80ad on base main (5ea5f4feb720ddbfb984141681a95a52155f3ed9).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+            },
+            {
+              "time": "2026-12-15T19:05:19Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540513 to 7dee142bcdeed9c25ca87353b5f6e6f351da80ad.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+            },
+            {
+              "time": "2026-12-15T19:05:21Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 7dee142bcdeed9c25ca87353b5f6e6f351da80ad (request 540513-2365672-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+            },
+            {
+              "time": "2026-12-15T19:05:22Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540513.2365672.apply-robot.final.1797361514.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-15T19:04:37Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+        },
+        {
+          "time": "2026-12-15T19:04:49Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+        },
+        {
+          "time": "2026-12-15T19:05:16Z",
+          "action": "base-selected",
+          "detail": "main at 5ea5f4feb720ddbfb984141681a95a52155f3ed9: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 540514,
+      "name": "[ovs-dev] controller: Handle compute chassis BFD updates incrementally.",
+      "version": 1,
+      "date": "2026-12-15T18:55:51+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540514",
+      "submitter": {
+        "name": "Dmitrii Shcherbakov",
+        "email": "dmitrii.s@protonmail.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-15T19:04:37Z",
+      "patches": [
+        {
+          "id": 2365673,
+          "number": 1,
+          "name": "[ovs-dev] controller: Handle compute chassis BFD updates incrementally.",
+          "msgid": "<20261215185542.1318915-1-dmitrii.s@protonmail.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-15T19:04:54Z",
+              "action": "discovered",
+              "detail": "Found in series 540514.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-15T19:04:37Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
+        },
+        {
+          "time": "2026-12-15T19:04:54Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49620679821/attempts/1"
         }
       ]
     }
