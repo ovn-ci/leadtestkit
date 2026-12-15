@@ -111,15 +111,23 @@
               "id": 49506743972,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/49506743972",
-              "status": "in_progress",
-              "updated": "2026-12-15T09:24:25Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-15T11:42:12Z",
+              "completed": "2026-12-15T11:42:12Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.540368.2365262.github-robot-ovn-kubernetes.pending.1797326458.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540368.2365262.github-robot-ovn-kubernetes.final.1797326458.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             }
           ],
           "decisions": [
@@ -252,6 +260,20 @@
               "action": "check-posted",
               "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062255.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49512745837/attempts/1"
+            },
+            {
+              "time": "2026-12-15T11:42:12Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 49506743972, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49531530728/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49506743972/attempts/1"
+            },
+            {
+              "time": "2026-12-15T11:42:18Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540368.2365262.github-robot-ovn-kubernetes.final.1797326458.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49531530728/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49506743972/attempts/1"
             }
           ]
         },
