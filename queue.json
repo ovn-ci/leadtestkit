@@ -282,8 +282,7 @@
           "status": "pushed",
           "sha": "c91119b0c4d24254003154b7b204fac2a43b5f83",
           "pushed": "2026-12-15T12:14:51Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-15T12:10:14Z",
+          "comments_seen": 3808963,
           "runs": [
             {
               "kind": "apply",
