@@ -301,6 +301,12 @@
               "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Alexandra Rukomoinikova\" <ARukomoinikova@k2.cloud>. Message-ID: <leadtest.540464.2365553.github-robot-ovn-kubernetes.reply.1797347780.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49611408717/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49573635233/attempts/1"
+            },
+            {
+              "time": "2026-12-15T18:25:15Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062399.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49611408717/attempts/1"
             }
           ]
         }
