@@ -33,7 +33,7 @@
             "name": "Xavier Simonart",
             "email": "xsimonar@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "11feb7a14dda8b48531f6ce11c7ba210f246b9ce",
           "pushed": "2026-12-15T09:21:13Z",
           "comments_pending": true,
@@ -274,6 +274,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540368.2365262.github-robot-ovn-kubernetes.final.1797326458.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49531530728/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49506743972/attempts/1"
+            },
+            {
+              "time": "2026-12-15T11:45:34Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49531530728/attempts/1"
             }
           ]
         },
