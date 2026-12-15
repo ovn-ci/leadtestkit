@@ -36,6 +36,8 @@
           "status": "pushed",
           "sha": "11feb7a14dda8b48531f6ce11c7ba210f246b9ce",
           "pushed": "2026-12-15T09:21:13Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-15T09:42:25Z",
           "runs": [
             {
               "kind": "apply",
@@ -85,8 +87,8 @@
               "id": 49506743909,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/49506743909",
-              "status": "queued",
-              "updated": "2026-12-15T09:27:40Z",
+              "status": "in_progress",
+              "updated": "2026-12-15T09:42:41Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -203,6 +205,13 @@
               "detail": "Build and Test run 49506743909, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49506743909/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:42:41Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49506743909, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49507369155/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49506743909/attempts/1"
             }
           ]
         },
@@ -216,8 +225,11 @@
             "name": "Xavier Simonart",
             "email": "xsimonar@redhat.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "effbd10f105552895eda862ec426fa430a191126",
+          "pushed": "2026-12-15T09:42:44Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-15T09:42:25Z",
           "runs": [
             {
               "kind": "apply",
@@ -235,6 +247,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540368-2365263-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-15T09:42:48Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -255,6 +278,18 @@
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540368.2365263.apply-robot.final.1797326458.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49504691023/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:42:46Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540368 to effbd10f105552895eda862ec426fa430a191126.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49507369155/attempts/1"
+            },
+            {
+              "time": "2026-12-15T09:42:48Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit effbd10f105552895eda862ec426fa430a191126 (request 540368-2365263-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49507369155/attempts/1"
             }
           ]
         }
