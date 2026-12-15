@@ -5853,7 +5853,7 @@
     },
     {
       "hour": "2026-12-15T10:00:00Z",
-      "tries": 8
+      "tries": 11
     }
   ],
   "patchwork_daily_tries": [
