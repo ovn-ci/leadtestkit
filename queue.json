@@ -541,8 +541,7 @@
           "status": "pushed",
           "sha": "bc46ab7ed792e2489a43a5af37a64cbca10eecba",
           "pushed": "2026-12-15T17:11:11Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-15T16:40:48Z",
+          "comments_seen": 3809202,
           "runs": [
             {
               "kind": "apply",
