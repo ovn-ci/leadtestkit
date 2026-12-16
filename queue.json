@@ -1846,7 +1846,7 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "e6faab5144dc491ea6a489969b8bfb50585d36f1",
           "pushed": "2026-12-16T06:56:32Z",
           "runs": [
@@ -2114,6 +2114,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540559.2365822.github-robot-ovn-kubernetes.final.1797375575.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49766260878/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49739241168/attempts/1"
+            },
+            {
+              "time": "2026-12-16T09:51:43Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49766260878/attempts/1"
             }
           ]
         },
@@ -2127,8 +2133,9 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "a435b30d3e79ff2ad384bc0befd3388fe5fcaa4e",
+          "pushed": "2026-12-16T09:51:57Z",
           "runs": [
             {
               "kind": "apply",
@@ -2146,6 +2153,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540559-2365823-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-16T09:52:01Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -2172,6 +2190,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062475.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49665510777/attempts/1"
+            },
+            {
+              "time": "2026-12-16T09:51:59Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540559 to a435b30d3e79ff2ad384bc0befd3388fe5fcaa4e.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49766260878/attempts/1"
+            },
+            {
+              "time": "2026-12-16T09:52:01Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit a435b30d3e79ff2ad384bc0befd3388fe5fcaa4e (request 540559-2365823-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49766260878/attempts/1"
             }
           ]
         },
@@ -3992,8 +4022,8 @@
               "id": 49762178696,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/49762178696",
-              "status": "queued",
-              "updated": "2026-12-16T09:28:35Z",
+              "status": "in_progress",
+              "updated": "2026-12-16T09:51:47Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -4129,6 +4159,13 @@
               "detail": "ovn-kubernetes run 49762178886, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49763511645/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49762178886/attempts/1"
+            },
+            {
+              "time": "2026-12-16T09:51:47Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49762178696, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49766260878/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49762178696/attempts/1"
             }
           ]
         }
