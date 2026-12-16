@@ -3097,6 +3097,81 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49665510777/attempts/1"
         }
       ]
+    },
+    {
+      "id": 540709,
+      "name": "[ovs-dev,v5,1/3] northd: Fall back to IPv6 nexthop for redistributed IPv4 routes.",
+      "version": 5,
+      "date": "2026-12-16T12:40:50+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540709",
+      "submitter": {
+        "name": "Tiago Pires",
+        "email": "tiago.pires@magalu.cloud"
+      },
+      "total": 3,
+      "status": "queued",
+      "discovered": "2026-12-16T12:41:15Z",
+      "patches": [
+        {
+          "id": 2366467,
+          "number": 1,
+          "name": "[ovs-dev,v5,1/3] northd: Fall back to IPv6 nexthop for redistributed IPv4 routes.",
+          "msgid": "<20261216124052.1616037-1-tiago.pires@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-16T12:41:28Z",
+              "action": "discovered",
+              "detail": "Found in series 540709.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2366469,
+          "number": 2,
+          "name": "[ovs-dev,v5,2/3] northd: Add connected-peer dynamic routing redistribution.",
+          "msgid": "<20261216124052.1616037-2-tiago.pires@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-16T12:41:28Z",
+              "action": "discovered",
+              "detail": "Found in series 540709.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2366468,
+          "number": 3,
+          "name": "[ovs-dev,v5,3/3] route-exchange: Rate-limit error retries.",
+          "msgid": "<20261216124052.1616037-3-tiago.pires@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-16T12:41:28Z",
+              "action": "discovered",
+              "detail": "Found in series 540709.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-16T12:41:15Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+        },
+        {
+          "time": "2026-12-16T12:41:28Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 3 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+        }
+      ]
     }
   ]
 }
