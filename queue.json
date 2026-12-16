@@ -3656,7 +3656,7 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "544cd27cea1d9855f8eb22a833a0691bc8d00fde",
           "pushed": "2026-12-16T17:28:56Z",
           "runs": [
@@ -3909,6 +3909,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540559.2365825.github-robot-ovn-kubernetes.final.1797375575.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49908556247/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49859637951/attempts/1"
+            },
+            {
+              "time": "2026-12-16T21:54:21Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49911509031/attempts/1"
             }
           ]
         }
@@ -3966,7 +3972,7 @@
             "name": "Aeliton G. Silva",
             "email": "aeliton.silva@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "a319c18ca91b6135a392728203a625e7328f4eae",
           "pushed": "2026-12-16T20:55:35Z",
           "comments_seen": 3810273,
@@ -4222,6 +4228,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.540830.2366877.github-robot-build-and-test.final.1797454526.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49908556247/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49902718527/attempts/1"
+            },
+            {
+              "time": "2026-12-16T21:54:25Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49911509031/attempts/1"
             }
           ]
         },
