@@ -34,7 +34,7 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "809412862de54d19bdae7bc328b8e2a7327e5b57",
           "pushed": "2026-12-16T08:42:17Z",
           "comments_seen": 3809573,
@@ -422,6 +422,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540559.2365817.github-robot-ovn-kubernetes.final.1797375575.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49769000350/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49669302169/attempts/2"
+            },
+            {
+              "time": "2026-12-16T10:12:05Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49769000350/attempts/1"
             }
           ]
         },
@@ -2230,8 +2236,8 @@
               "id": 49768506950,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/49768506950",
-              "status": "in_progress",
-              "updated": "2026-12-16T10:01:53Z",
+              "status": "queued",
+              "updated": "2026-12-16T10:12:12Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -2358,6 +2364,13 @@
               "detail": "Sent final email for github-robot: Checkpatch (success). Message-ID: <leadtest.540559.2365823.github-robot-checkpatch.final.1797375575.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49769000350/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49768506311/attempts/1"
+            },
+            {
+              "time": "2026-12-16T10:12:12Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 49768506950, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49769000350/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49768506950/attempts/1"
             }
           ]
         },
