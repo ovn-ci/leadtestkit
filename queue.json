@@ -4577,7 +4577,7 @@
             "name": "Jacob Tanenbaum",
             "email": "jtanenba@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "657f571c83774cc2b84ff59afc066a87e087b88e",
           "pushed": "2026-12-16T15:47:14Z",
           "runs": [
@@ -4866,6 +4866,12 @@
               "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Jacob Tanenbaum\" <jtanenba@redhat.com>. Message-ID: <leadtest.540751.2366586.github-robot-ovn-kubernetes.reply.1797436030.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49868208713/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49837275906/attempts/1"
+            },
+            {
+              "time": "2026-12-16T18:44:35Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49868208713/attempts/1"
             }
           ]
         }
