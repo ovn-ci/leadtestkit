@@ -3990,6 +3990,51 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
         }
       ]
+    },
+    {
+      "id": 540751,
+      "name": "[ovs-dev,v2] northd: Distributed NAT on routers without a distributed gateway port.",
+      "version": 2,
+      "date": "2026-12-16T15:16:46+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540751",
+      "submitter": {
+        "name": "Jacob Tanenbaum",
+        "email": "jtanenba@redhat.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-16T15:27:27Z",
+      "patches": [
+        {
+          "id": 2366586,
+          "number": 1,
+          "name": "[ovs-dev,v2] northd: Distributed NAT on routers without a distributed gateway port.",
+          "msgid": "<20261216151646.27523-1-jtanenba@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-16T15:27:40Z",
+              "action": "discovered",
+              "detail": "Found in series 540751.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49829946404/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-16T15:27:27Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49829946404/attempts/1"
+        },
+        {
+          "time": "2026-12-16T15:27:40Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49829946404/attempts/1"
+        }
+      ]
     }
   ]
 }
