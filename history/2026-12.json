@@ -31492,6 +31492,12 @@
               "action": "reply-sent",
               "detail": "Replied about apply-robot (fail) to \"Jacob Tanenbaum\" <jtanenba@redhat.com>, ovs-dev@openvswitch.org. Message-ID: <leadtest.540589.2365935.apply-robot.reply.1797390994.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49707624387/attempts/1"
+            },
+            {
+              "time": "2026-12-16T03:49:11Z",
+              "action": "check-posted",
+              "detail": "fail check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062522.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49709760409/attempts/1"
             }
           ]
         }
