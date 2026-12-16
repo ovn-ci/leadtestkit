@@ -321,7 +321,7 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "01cd1514621e3fb06d95fd52a3a0c93303f19e0c",
           "pushed": "2026-12-15T23:23:17Z",
           "runs": [
@@ -617,6 +617,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.540559.2365818.github-robot-ovn-kubernetes.final.1797375575.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49701274359/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49673224839/attempts/1"
+            },
+            {
+              "time": "2026-12-16T02:46:44Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49701274359/attempts/1"
             }
           ]
         },
@@ -2149,6 +2155,51 @@
           "action": "base-selected",
           "detail": "main at e486af71825aa7ca0ff2da13a3b99098f714dde1: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49680746412/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 540589,
+      "name": "[ovs-dev,v1] northd: Distributed NAT on routers without a distributed gateway port.",
+      "version": 1,
+      "date": "2026-12-16T02:45:25+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540589",
+      "submitter": {
+        "name": "Jacob Tanenbaum",
+        "email": "jtanenba@redhat.com"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-16T02:46:32Z",
+      "patches": [
+        {
+          "id": 2365935,
+          "number": 1,
+          "name": "[ovs-dev,v1] northd: Distributed NAT on routers without a distributed gateway port.",
+          "msgid": "<20261216024525.3232604-1-jtanenba@redhat.com>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-16T02:46:38Z",
+              "action": "discovered",
+              "detail": "Found in series 540589.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49701274359/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-16T02:46:32Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49701274359/attempts/1"
+        },
+        {
+          "time": "2026-12-16T02:46:38Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49701274359/attempts/1"
         }
       ]
     }
