@@ -3129,20 +3129,89 @@
         "email": "tiago.pires@magalu.cloud"
       },
       "total": 3,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "e486af71825aa7ca0ff2da13a3b99098f714dde1",
+        "why": "default"
+      },
+      "branch": "series_540709",
       "discovered": "2026-12-16T12:41:15Z",
+      "started": "2026-12-16T12:51:03Z",
       "patches": [
         {
           "id": 2366467,
           "number": 1,
           "name": "[ovs-dev,v5,1/3] northd: Fall back to IPv6 nexthop for redistributed IPv4 routes.",
           "msgid": "<20261216124052.1616037-1-tiago.pires@magalu.cloud>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v5 1/3] northd: Fall back to IPv6 nexthop for redistributed IPv4 routes.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "507b228044bb2e45482a9d580dba216ffa890861",
+          "pushed": "2026-12-16T12:51:22Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e486af71825a).",
+              "updated": "2026-12-16T12:51:22Z",
+              "completed": "2026-12-16T12:51:22Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540709.2366467.apply-robot.final.1797425463.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "540709-2366467-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-16T12:51:26Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-16T12:41:28Z",
               "action": "discovered",
               "detail": "Found in series 540709.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            },
+            {
+              "time": "2026-12-16T12:51:22Z",
+              "action": "applied",
+              "detail": "Commit 507b228044bb2e45482a9d580dba216ffa890861 on base main (e486af71825aa7ca0ff2da13a3b99098f714dde1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            },
+            {
+              "time": "2026-12-16T12:51:24Z",
+              "action": "pushed",
+              "detail": "Updated branch series_540709 to 507b228044bb2e45482a9d580dba216ffa890861.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            },
+            {
+              "time": "2026-12-16T12:51:26Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 507b228044bb2e45482a9d580dba216ffa890861 (request 540709-2366467-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            },
+            {
+              "time": "2026-12-16T12:51:27Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540709.2366467.apply-robot.final.1797425463.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
             }
           ]
@@ -3152,12 +3221,49 @@
           "number": 2,
           "name": "[ovs-dev,v5,2/3] northd: Add connected-peer dynamic routing redistribution.",
           "msgid": "<20261216124052.1616037-2-tiago.pires@magalu.cloud>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v5 2/3] northd: Add connected-peer dynamic routing redistribution.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "c493c9aebece6106adc6ac39214d1a1be60e9b5e",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e486af71825a).",
+              "updated": "2026-12-16T12:51:22Z",
+              "completed": "2026-12-16T12:51:22Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540709.2366469.apply-robot.final.1797425463.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-16T12:41:28Z",
               "action": "discovered",
               "detail": "Found in series 540709.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            },
+            {
+              "time": "2026-12-16T12:51:22Z",
+              "action": "applied",
+              "detail": "Commit c493c9aebece6106adc6ac39214d1a1be60e9b5e on base main (e486af71825aa7ca0ff2da13a3b99098f714dde1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            },
+            {
+              "time": "2026-12-16T12:51:28Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540709.2366469.apply-robot.final.1797425463.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
             }
           ]
@@ -3167,12 +3273,49 @@
           "number": 3,
           "name": "[ovs-dev,v5,3/3] route-exchange: Rate-limit error retries.",
           "msgid": "<20261216124052.1616037-3-tiago.pires@magalu.cloud>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v5 3/3] route-exchange: Rate-limit error retries.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "e69f152813f0ea684d453a5c7578b1084935e5a2",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (e486af71825a).",
+              "updated": "2026-12-16T12:51:22Z",
+              "completed": "2026-12-16T12:51:22Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540709.2366468.apply-robot.final.1797425463.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-16T12:41:28Z",
               "action": "discovered",
               "detail": "Found in series 540709.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            },
+            {
+              "time": "2026-12-16T12:51:22Z",
+              "action": "applied",
+              "detail": "Commit e69f152813f0ea684d453a5c7578b1084935e5a2 on base main (e486af71825aa7ca0ff2da13a3b99098f714dde1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+            },
+            {
+              "time": "2026-12-16T12:51:28Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.540709.2366468.apply-robot.final.1797425463.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
             }
           ]
@@ -3189,6 +3332,12 @@
           "time": "2026-12-16T12:41:28Z",
           "action": "queued",
           "detail": "Eligible for testing; 3 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
+        },
+        {
+          "time": "2026-12-16T12:51:20Z",
+          "action": "base-selected",
+          "detail": "main at e486af71825aa7ca0ff2da13a3b99098f714dde1: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49798703345/attempts/1"
         }
       ]
