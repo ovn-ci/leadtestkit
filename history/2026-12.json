@@ -31458,8 +31458,7 @@
           "status": "done",
           "sha": "0d697bd600567e60d4c6892a7f92516aa0b14c8d",
           "pushed": "2026-12-16T00:36:32Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-16T19:21:55Z",
+          "comments_seen": 3810235,
           "runs": [
             {
               "kind": "apply",
