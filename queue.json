@@ -3876,12 +3876,16 @@
               "kind": "push",
               "workflow": "ovn-kubernetes",
               "id": 49722701590,
-              "attempt": 1,
+              "attempt": 2,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/49722701590",
-              "status": "requested",
-              "updated": "2026-12-16T11:37:10Z",
+              "status": "queued",
+              "updated": "2026-12-16T11:40:44Z",
               "min_attempt": 1,
-              "pending": {},
+              "pending": {
+                "check": "posted",
+                "email": "sent",
+                "message_id": "<leadtest.540568.2365865.github-robot-ovn-kubernetes.pending.1797381352.2@ovn.org>"
+              },
               "final": {},
               "reply": {}
             }
@@ -4089,6 +4093,26 @@
               "action": "recheck-started",
               "detail": "1 reruns accepted; 0 workflows queued for dispatch.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49785356204/attempts/1"
+            },
+            {
+              "time": "2026-12-16T11:40:44Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 49722701590, attempt 2: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49785356204/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49722701590/attempts/2"
+            },
+            {
+              "time": "2026-12-16T11:40:55Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/49722701590.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49785356204/attempts/1"
+            },
+            {
+              "time": "2026-12-16T11:40:56Z",
+              "action": "report-sent",
+              "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.540568.2365865.github-robot-ovn-kubernetes.pending.1797381352.2@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49785356204/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49722701590/attempts/2"
             }
           ]
         },
