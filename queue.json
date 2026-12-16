@@ -1697,6 +1697,12 @@
               "detail": "Build and Test run 49730370064, attempt 2: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49752978138/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49730370064/attempts/2"
+            },
+            {
+              "time": "2026-12-16T08:58:59Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062555.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49755517966/attempts/1"
             }
           ]
         },
