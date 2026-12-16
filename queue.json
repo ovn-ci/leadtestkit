@@ -432,8 +432,8 @@
               "id": 49673224823,
               "attempt": 2,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/49673224823",
-              "status": "queued",
-              "updated": "2026-12-16T08:46:04Z",
+              "status": "in_progress",
+              "updated": "2026-12-16T08:50:01Z",
               "min_attempt": 1,
               "pending": {
                 "check": "posted",
@@ -716,6 +716,13 @@
               "time": "2026-12-16T08:46:45Z",
               "action": "report-sent",
               "detail": "Sent pending email for github-robot: Build and Test (pending). Message-ID: <leadtest.540559.2365818.github-robot-build-and-test.pending.1797375575.2@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49752978138/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49673224823/attempts/2"
+            },
+            {
+              "time": "2026-12-16T08:50:01Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49673224823, attempt 2: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49752978138/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49673224823/attempts/2"
             }
@@ -1077,8 +1084,8 @@
               "id": 49709103716,
               "attempt": 2,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/49709103716",
-              "status": "queued",
-              "updated": "2026-12-16T08:46:04Z",
+              "status": "in_progress",
+              "updated": "2026-12-16T08:50:02Z",
               "min_attempt": 1,
               "pending": {
                 "check": "posted",
@@ -1340,6 +1347,13 @@
               "time": "2026-12-16T08:46:51Z",
               "action": "report-sent",
               "detail": "Sent pending email for github-robot: Build and Test (pending). Message-ID: <leadtest.540559.2365820.github-robot-build-and-test.pending.1797375575.2@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49752978138/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49709103716/attempts/2"
+            },
+            {
+              "time": "2026-12-16T08:50:02Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 49709103716, attempt 2: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49752978138/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49709103716/attempts/2"
             }
