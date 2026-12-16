@@ -1488,6 +1488,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Dumitru Ceara\" <dceara@redhat.com>. Message-ID: <leadtest.540559.2365821.github-robot-build-and-test.reply.1797375575.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49743491315/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49730370064/attempts/1"
+            },
+            {
+              "time": "2026-12-16T08:05:25Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062550.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49748074410/attempts/1"
             }
           ]
         },
@@ -3253,6 +3259,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49743491315/attempts/1"
+            },
+            {
+              "time": "2026-12-16T08:04:57Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062549.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49748074410/attempts/1"
             }
           ]
         },
