@@ -2942,7 +2942,7 @@
             "name": "Lucas Vargas Dias",
             "email": "lucas.vdias@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "a894f19355d1a4ef5f3ce3e7cdb5f1990dd29431",
           "pushed": "2026-12-16T04:59:52Z",
           "runs": [
@@ -3209,6 +3209,12 @@
               "time": "2026-12-16T07:36:18Z",
               "action": "check-posted",
               "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062544.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49743491315/attempts/1"
+            },
+            {
+              "time": "2026-12-16T07:39:46Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/49743491315/attempts/1"
             }
           ]
