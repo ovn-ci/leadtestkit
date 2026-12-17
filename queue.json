@@ -1038,6 +1038,7 @@
           "status": "pushed",
           "sha": "33b22fb7f0a5e139cd77168a72922af8a0e58821",
           "pushed": "2026-12-17T12:17:40Z",
+          "comments_seen": 3810822,
           "runs": [
             {
               "kind": "apply",
@@ -1087,8 +1088,8 @@
               "id": 50050954992,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50050954992",
-              "status": "in_progress",
-              "updated": "2026-12-17T12:20:56Z",
+              "status": "queued",
+              "updated": "2026-12-17T12:30:02Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1198,6 +1199,13 @@
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.540969.2367309.github-robot-ovn-kubernetes.pending.1797509857.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50049487150/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50050954984/attempts/1"
+            },
+            {
+              "time": "2026-12-17T12:30:02Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 50050954992, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50050954992/attempts/1"
             }
           ]
         }
@@ -1265,6 +1273,51 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50049487150/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 540973,
+      "name": "[ovs-dev] controller: Allow container ports as virtual parents.",
+      "version": 1,
+      "date": "2026-12-17T12:29:14+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540973",
+      "submitter": {
+        "name": "Tiago Pires",
+        "email": "tiago.pires@magalu.cloud"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-17T12:29:37Z",
+      "patches": [
+        {
+          "id": 2367328,
+          "number": 1,
+          "name": "[ovs-dev] controller: Allow container ports as virtual parents.",
+          "msgid": "<20261217122914.1907297-1-tiago.pires@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-17T12:29:49Z",
+              "action": "discovered",
+              "detail": "Found in series 540973.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-17T12:29:37Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+        },
+        {
+          "time": "2026-12-17T12:29:49Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
         }
       ]
     }
