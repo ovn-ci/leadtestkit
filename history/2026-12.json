@@ -36082,7 +36082,7 @@
           "status": "done",
           "sha": "81d75a941cbc9b9ed2f600f71cb06b5a4edb56b0",
           "pushed": "2026-12-16T04:11:57Z",
-          "comments_seen": 3810274,
+          "comments_seen": 3810777,
           "runs": [
             {
               "kind": "apply",
@@ -37012,6 +37012,8 @@
           "status": "done",
           "sha": "f900e8366fb708ed4666e6e9ed6879c8645ed8c7",
           "pushed": "2026-12-16T09:17:22Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-17T11:25:13Z",
           "runs": [
             {
               "kind": "apply",
