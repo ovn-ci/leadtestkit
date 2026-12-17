@@ -1361,6 +1361,127 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
         }
       ]
+    },
+    {
+      "id": 540976,
+      "name": "northd: Extend incremental processing to LS datapaths and more port types.",
+      "version": 12,
+      "date": "2026-12-17T12:32:47+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=540976",
+      "submitter": {
+        "name": "Lucas Vargas Dias",
+        "email": "lucas.vdias@magalu.cloud"
+      },
+      "total": 6,
+      "cover_id": 2367331,
+      "status": "queued",
+      "discovered": "2026-12-17T12:37:00Z",
+      "patches": [
+        {
+          "id": 2367332,
+          "number": 1,
+          "name": "[ovs-dev,v12,1/6] northd: Enable incremental processing for localport ports.",
+          "msgid": "<20261217123253.1744862-2-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-17T12:37:06Z",
+              "action": "discovered",
+              "detail": "Found in series 540976.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2367333,
+          "number": 2,
+          "name": "[ovs-dev,v12,2/6] northd: Incrementally process virtual ports.",
+          "msgid": "<20261217123253.1744862-3-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-17T12:37:06Z",
+              "action": "discovered",
+              "detail": "Found in series 540976.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2367335,
+          "number": 3,
+          "name": "[ovs-dev,v12,3/6] northd: Incrementally process logical switch ports of type \"router\".",
+          "msgid": "<20261217123253.1744862-4-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-17T12:37:06Z",
+              "action": "discovered",
+              "detail": "Found in series 540976.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2367337,
+          "number": 4,
+          "name": "[ovs-dev,v12,4/6] northd: Incrementally process logical router ports.",
+          "msgid": "<20261217123253.1744862-5-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-17T12:37:06Z",
+              "action": "discovered",
+              "detail": "Found in series 540976.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2367334,
+          "number": 5,
+          "name": "[ovs-dev,v12,5/6] northd: Handle dp-group bitmap length change in lflow ref nodes.",
+          "msgid": "<20261217123253.1744862-6-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-17T12:37:06Z",
+              "action": "discovered",
+              "detail": "Found in series 540976.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2367336,
+          "number": 6,
+          "name": "[ovs-dev,v12,6/6] northd: Incrementally process logical switch datapaths.",
+          "msgid": "<20261217123253.1744862-7-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-17T12:37:06Z",
+              "action": "discovered",
+              "detail": "Found in series 540976.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-17T12:37:00Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+        },
+        {
+          "time": "2026-12-17T12:37:06Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 6 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50052217686/attempts/1"
+        }
+      ]
     }
   ]
 }
