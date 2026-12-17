@@ -6157,8 +6157,8 @@
     },
     {
       "hour": "2026-12-17T09:00:00Z",
-      "tries": 38,
-      "failed": 20
+      "tries": 43,
+      "failed": 25
     }
   ],
   "patchwork_daily_tries": [
