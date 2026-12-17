@@ -1339,15 +1339,23 @@
               "id": 50055863654,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055863654",
-              "status": "queued",
-              "updated": "2026-12-17T12:48:13Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-17T12:55:02Z",
+              "completed": "2026-12-17T12:55:02Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.540970.2367310.github-robot-checkpatch.pending.1797511486.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540970.2367310.github-robot-checkpatch.final.1797511486.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -1355,8 +1363,8 @@
               "id": 50055865498,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055865498",
-              "status": "queued",
-              "updated": "2026-12-17T12:48:13Z",
+              "status": "in_progress",
+              "updated": "2026-12-17T12:55:02Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1479,6 +1487,27 @@
               "detail": "ovn-kubernetes run 50055865443, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50054933847/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055865443/attempts/1"
+            },
+            {
+              "time": "2026-12-17T12:55:02Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 50055865498, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50054933847/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055865498/attempts/1"
+            },
+            {
+              "time": "2026-12-17T12:55:02Z",
+              "action": "workflow-updated",
+              "detail": "Checkpatch run 50055863654, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50054933847/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055863654/attempts/1"
+            },
+            {
+              "time": "2026-12-17T12:55:04Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Checkpatch (success). Message-ID: <leadtest.540970.2367310.github-robot-checkpatch.final.1797511486.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50054933847/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055863654/attempts/1"
             }
           ]
         }
