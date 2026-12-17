@@ -951,14 +951,13 @@
                 "email": "sent",
                 "message_id": "<leadtest.540976.2367337.github-robot-ovn-kubernetes.pending.1797519651.1@ovn.org>"
               },
-              "final": {},
-              "reply": {},
-              "failure": {
-                "op": "logs",
-                "attempts": 2,
-                "last_error": "HTTP 404 from https://api.github.com/repos/ovn-ci/ovn-test/actions/jobs/154648522366/logs with response \"\\ufeff<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\\nRequestId:5c595ece-e01e-00af-7b7b-8e3a70000000\\nTime:2026-12-17T23:09:58.5701334Z</Message></Error>\"",
-                "first": "2026-12-17T23:01:54Z",
-                "next": "2026-12-17T23:19:58Z"
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.540976.2367337.github-robot-ovn-kubernetes.final.1797519651.1@ovn.org>"
+              },
+              "reply": {
+                "email": "sent",
+                "message_id": "<leadtest.540976.2367337.github-robot-ovn-kubernetes.reply.1797519651.1@ovn.org>"
               }
             }
           ],
@@ -1132,6 +1131,26 @@
               "action": "report-delayed",
               "detail": "github-robot: ovn-kubernetes: cannot fetch logs; retry at 2026-12-17T23:19:58Z: HTTP 404 from https://api.github.com/repos/ovn-ci/ovn-test/actions/jobs/154648522366/logs with response \"\\ufeff<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\\nRequestId:5c595ece-e01e-00af-7b7b-8e3a70000000\\nTime:2026-12-17T23:09:58.5701334Z</Message></Error>\"",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50177720352/attempts/1"
+            },
+            {
+              "time": "2026-12-17T23:20:47Z",
+              "action": "report-without-logs",
+              "detail": "github-robot: ovn-kubernetes: no logs after 3 attempts: HTTP 404 from https://api.github.com/repos/ovn-ci/ovn-test/actions/jobs/154648522366/logs with response \"\\ufeff<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\\nRequestId:6661ae97-f01e-0069-3b7d-8ed1d8000000\\nTime:2026-12-17T23:20:47.8284639Z</Message></Error>\"",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50180263659/attempts/1"
+            },
+            {
+              "time": "2026-12-17T23:20:48Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: ovn-kubernetes (fail). Message-ID: <leadtest.540976.2367337.github-robot-ovn-kubernetes.final.1797519651.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50180263659/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50148170184/attempts/1"
+            },
+            {
+              "time": "2026-12-17T23:20:50Z",
+              "action": "reply-sent",
+              "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Lucas Vargas Dias\" <lucas.vdias@magalu.cloud>. Message-ID: <leadtest.540976.2367337.github-robot-ovn-kubernetes.reply.1797519651.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50180263659/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50148170184/attempts/1"
             }
           ]
         },
