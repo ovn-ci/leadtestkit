@@ -955,10 +955,10 @@
               "reply": {},
               "failure": {
                 "op": "logs",
-                "attempts": 1,
-                "last_error": "HTTP 404 from https://api.github.com/repos/ovn-ci/ovn-test/actions/jobs/154648522366/logs with response \"\\ufeff<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\\nRequestId:d34916f8-401e-0016-267a-8e69fc000000\\nTime:2026-12-17T23:01:54.4001384Z</Message></Error>\"",
+                "attempts": 2,
+                "last_error": "HTTP 404 from https://api.github.com/repos/ovn-ci/ovn-test/actions/jobs/154648522366/logs with response \"\\ufeff<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\\nRequestId:5c595ece-e01e-00af-7b7b-8e3a70000000\\nTime:2026-12-17T23:09:58.5701334Z</Message></Error>\"",
                 "first": "2026-12-17T23:01:54Z",
-                "next": "2026-12-17T23:06:54Z"
+                "next": "2026-12-17T23:19:58Z"
               }
             }
           ],
@@ -1126,6 +1126,12 @@
               "action": "report-delayed",
               "detail": "github-robot: ovn-kubernetes: cannot fetch logs; retry at 2026-12-17T23:06:54Z: HTTP 404 from https://api.github.com/repos/ovn-ci/ovn-test/actions/jobs/154648522366/logs with response \"\\ufeff<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\\nRequestId:d34916f8-401e-0016-267a-8e69fc000000\\nTime:2026-12-17T23:01:54.4001384Z</Message></Error>\"",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50175108958/attempts/1"
+            },
+            {
+              "time": "2026-12-17T23:09:58Z",
+              "action": "report-delayed",
+              "detail": "github-robot: ovn-kubernetes: cannot fetch logs; retry at 2026-12-17T23:19:58Z: HTTP 404 from https://api.github.com/repos/ovn-ci/ovn-test/actions/jobs/154648522366/logs with response \"\\ufeff<?xml version=\\\"1.0\\\" encoding=\\\"utf-8\\\"?><Error><Code>BlobNotFound</Code><Message>The specified blob does not exist.\\nRequestId:5c595ece-e01e-00af-7b7b-8e3a70000000\\nTime:2026-12-17T23:09:58.5701334Z</Message></Error>\"",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50177720352/attempts/1"
             }
           ]
         },
