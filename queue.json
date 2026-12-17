@@ -3341,7 +3341,7 @@
             "name": "Dumitru Ceara",
             "email": "dceara@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "f385d8e34c9b1a682def1a998041734e49561d07",
           "pushed": "2026-12-17T08:04:14Z",
           "comments_seen": 3810545,
@@ -3697,6 +3697,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.540559.2365828.github-robot-build-and-test.final.1797375575.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50009775725/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/49846656679/attempts/2"
+            },
+            {
+              "time": "2026-12-17T08:32:12Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50009775725/attempts/1"
             }
           ]
         },
