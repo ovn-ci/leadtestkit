@@ -1044,6 +1044,8 @@
           },
           "status": "applied",
           "sha": "e89223e084fb6ce696bda210f8b0996dc1435200",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-17T18:26:02Z",
           "runs": [
             {
               "kind": "apply",
