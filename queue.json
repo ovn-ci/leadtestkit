@@ -1363,8 +1363,8 @@
               "id": 50055865498,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055865498",
-              "status": "in_progress",
-              "updated": "2026-12-17T12:55:02Z",
+              "status": "queued",
+              "updated": "2026-12-17T13:03:30Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1379,8 +1379,8 @@
               "id": 50055865443,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055865443",
-              "status": "in_progress",
-              "updated": "2026-12-17T12:51:43Z",
+              "status": "queued",
+              "updated": "2026-12-17T13:03:30Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1508,6 +1508,20 @@
               "detail": "Sent final email for github-robot: Checkpatch (success). Message-ID: <leadtest.540970.2367310.github-robot-checkpatch.final.1797511486.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50054933847/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055863654/attempts/1"
+            },
+            {
+              "time": "2026-12-17T13:03:30Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 50055865498, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50057651141/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055865498/attempts/1"
+            },
+            {
+              "time": "2026-12-17T13:03:30Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 50055865443, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50057651141/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50055865443/attempts/1"
             }
           ]
         }
