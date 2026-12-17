@@ -563,6 +563,7 @@
               "status": "queued",
               "updated": "2026-12-17T18:35:48Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.540976.2367335.github-robot-build-and-test.pending.1797519651.1@ovn.org>"
               },
@@ -578,6 +579,7 @@
               "status": "in_progress",
               "updated": "2026-12-17T18:43:26Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.540976.2367335.github-robot-ovn-kubernetes.pending.1797519651.1@ovn.org>"
               },
@@ -670,6 +672,18 @@
               "detail": "ovn-kubernetes run 50126910191, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50125655652/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50126910191/attempts/1"
+            },
+            {
+              "time": "2026-12-17T18:53:57Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/ovn-ci/ovn-test/actions/runs/50126910027.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50125655652/attempts/1"
+            },
+            {
+              "time": "2026-12-17T18:55:33Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/50126910191.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50125655652/attempts/1"
             }
           ]
         },
@@ -1196,8 +1210,7 @@
           },
           "status": "applied",
           "sha": "e89223e084fb6ce696bda210f8b0996dc1435200",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-17T18:26:02Z",
+          "comments_seen": 3811089,
           "runs": [
             {
               "kind": "apply",
