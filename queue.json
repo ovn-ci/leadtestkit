@@ -1131,21 +1131,90 @@
         "email": "tiago.pires@magalu.cloud"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "93d9f3fdf502b9f2d4dae10672c2bc5b9932901b",
+        "why": "default"
+      },
+      "branch": "series_541432",
       "discovered": "2026-12-18T21:24:35Z",
+      "started": "2026-12-18T21:33:12Z",
       "patches": [
         {
           "id": 2368849,
           "number": 1,
           "name": "[ovs-dev] northd: Clear stale LSP tag when a child port is detached.",
           "msgid": "<20261218212138.2361002-1-tiago.pires@magalu.cloud>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn] northd: Clear stale LSP tag when a child port is detached.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "c2d2835e1b5ab508837a480f8aa56140a4dc1721",
+          "pushed": "2026-12-18T21:33:16Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (93d9f3fdf502).",
+              "updated": "2026-12-18T21:33:16Z",
+              "completed": "2026-12-18T21:33:16Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541432.2368849.apply-robot.final.1797629592.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541432-2368849-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-18T21:33:20Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-18T21:24:46Z",
               "action": "discovered",
               "detail": "Found in series 541432.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:33:16Z",
+              "action": "applied",
+              "detail": "Commit c2d2835e1b5ab508837a480f8aa56140a4dc1721 on base main (93d9f3fdf502b9f2d4dae10672c2bc5b9932901b).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50391494111/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:33:18Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541432 to c2d2835e1b5ab508837a480f8aa56140a4dc1721.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50391494111/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:33:20Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit c2d2835e1b5ab508837a480f8aa56140a4dc1721 (request 541432-2368849-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50391494111/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:33:21Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541432.2368849.apply-robot.final.1797629592.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50391494111/attempts/1"
             }
           ]
         }
@@ -1162,6 +1231,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+        },
+        {
+          "time": "2026-12-18T21:33:13Z",
+          "action": "base-selected",
+          "detail": "main at 93d9f3fdf502b9f2d4dae10672c2bc5b9932901b: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50391494111/attempts/1"
         }
       ]
     }
