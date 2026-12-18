@@ -1721,21 +1721,90 @@
         "email": "lucas.vdias@magalu.cloud"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "93d9f3fdf502b9f2d4dae10672c2bc5b9932901b",
+        "why": "default"
+      },
+      "branch": "series_541040",
       "discovered": "2026-12-17T16:51:09Z",
+      "started": "2026-12-18T00:03:38Z",
       "patches": [
         {
           "id": 2367556,
           "number": 1,
           "name": "[ovs-dev,v2] ic: Add option to advertise specific CIDRs of connected networks.",
           "msgid": "<20261217163814.2876486-1-lucas.vdias@magalu.cloud>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn v2] ic: Add option to advertise specific CIDRs of connected networks.",
+          "sender": {
+            "name": "Lucas Vargas Dias",
+            "email": "lucas.vdias@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "f2287ead4a913da3d2ccb039c7fbd5ae4fad1a8d",
+          "pushed": "2026-12-18T00:03:42Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (93d9f3fdf502).",
+              "updated": "2026-12-18T00:03:42Z",
+              "completed": "2026-12-18T00:03:42Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541040.2367556.apply-robot.final.1797552218.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541040-2367556-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-18T00:03:47Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-17T16:51:21Z",
               "action": "discovered",
               "detail": "Found in series 541040.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50103749811/attempts/1"
+            },
+            {
+              "time": "2026-12-18T00:03:42Z",
+              "action": "applied",
+              "detail": "Commit f2287ead4a913da3d2ccb039c7fbd5ae4fad1a8d on base main (93d9f3fdf502b9f2d4dae10672c2bc5b9932901b).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50187469660/attempts/1"
+            },
+            {
+              "time": "2026-12-18T00:03:44Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541040 to f2287ead4a913da3d2ccb039c7fbd5ae4fad1a8d.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50187469660/attempts/1"
+            },
+            {
+              "time": "2026-12-18T00:03:47Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit f2287ead4a913da3d2ccb039c7fbd5ae4fad1a8d (request 541040-2367556-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50187469660/attempts/1"
+            },
+            {
+              "time": "2026-12-18T00:03:49Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541040.2367556.apply-robot.final.1797552218.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50187469660/attempts/1"
             }
           ]
         }
@@ -1752,6 +1821,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50103749811/attempts/1"
+        },
+        {
+          "time": "2026-12-18T00:03:40Z",
+          "action": "base-selected",
+          "detail": "main at 93d9f3fdf502b9f2d4dae10672c2bc5b9932901b: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50187469660/attempts/1"
         }
       ]
     }
