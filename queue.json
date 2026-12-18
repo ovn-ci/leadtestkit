@@ -878,6 +878,171 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50371018574/attempts/1"
         }
       ]
+    },
+    {
+      "id": 541431,
+      "name": "[ovs-dev] controller: Support transit spine ports claimed away from the VIFs.",
+      "version": 1,
+      "date": "2026-12-18T21:21:23+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=541431",
+      "submitter": {
+        "name": "Tiago Pires",
+        "email": "tiago.pires@magalu.cloud"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "93d9f3fdf502b9f2d4dae10672c2bc5b9932901b",
+        "why": "default"
+      },
+      "branch": "series_541431",
+      "discovered": "2026-12-18T21:24:35Z",
+      "started": "2026-12-18T21:24:52Z",
+      "patches": [
+        {
+          "id": 2368848,
+          "number": 1,
+          "name": "[ovs-dev] controller: Support transit spine ports claimed away from the VIFs.",
+          "msgid": "<20261218212123.2360938-1-tiago.pires@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn] controller: Support transit spine ports claimed away from the VIFs.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "7401702f958785831205abc8706e74275b103187",
+          "pushed": "2026-12-18T21:24:54Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (93d9f3fdf502).",
+              "updated": "2026-12-18T21:24:54Z",
+              "completed": "2026-12-18T21:24:54Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541431.2368848.apply-robot.final.1797629092.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541431-2368848-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-18T21:24:57Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-18T21:24:40Z",
+              "action": "discovered",
+              "detail": "Found in series 541431.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:24:54Z",
+              "action": "applied",
+              "detail": "Commit 7401702f958785831205abc8706e74275b103187 on base main (93d9f3fdf502b9f2d4dae10672c2bc5b9932901b).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:24:56Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541431 to 7401702f958785831205abc8706e74275b103187.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:24:57Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 7401702f958785831205abc8706e74275b103187 (request 541431-2368848-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:24:58Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541431.2368848.apply-robot.final.1797629092.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-18T21:24:35Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+        },
+        {
+          "time": "2026-12-18T21:24:40Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+        },
+        {
+          "time": "2026-12-18T21:24:53Z",
+          "action": "base-selected",
+          "detail": "main at 93d9f3fdf502b9f2d4dae10672c2bc5b9932901b: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 541432,
+      "name": "[ovs-dev] northd: Clear stale LSP tag when a child port is detached.",
+      "version": 1,
+      "date": "2026-12-18T21:21:38+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=541432",
+      "submitter": {
+        "name": "Tiago Pires",
+        "email": "tiago.pires@magalu.cloud"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-18T21:24:35Z",
+      "patches": [
+        {
+          "id": 2368849,
+          "number": 1,
+          "name": "[ovs-dev] northd: Clear stale LSP tag when a child port is detached.",
+          "msgid": "<20261218212138.2361002-1-tiago.pires@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-18T21:24:46Z",
+              "action": "discovered",
+              "detail": "Found in series 541432.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-18T21:24:35Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+        },
+        {
+          "time": "2026-12-18T21:24:46Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50388962617/attempts/1"
+        }
+      ]
     }
   ]
 }
