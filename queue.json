@@ -1,4 +1,125 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 541407,
+      "name": "Avoid recomputes on patch port changes.",
+      "version": 1,
+      "date": "2026-12-18T19:25:30+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=541407",
+      "submitter": {
+        "name": "Paulo Guilherme Silva",
+        "email": "guilherme.paulo@magalu.cloud"
+      },
+      "total": 4,
+      "cover_id": 2368788,
+      "status": "queued",
+      "discovered": "2026-12-18T19:30:53Z",
+      "failure": {
+        "op": "fetch patch",
+        "attempts": 1,
+        "last_error": "HTTP 502 from https://patchwork.ozlabs.org/api/1.2/patches/2368792/ with response \"(html page)\"",
+        "first": "2026-12-18T19:32:59Z",
+        "next": "2026-12-18T19:37:59Z",
+        "cause": "patchwork"
+      },
+      "patches": [
+        {
+          "id": 2368789,
+          "number": 1,
+          "name": "[ovs-dev,1/4] controller: Don't mark non_vif_data updated when nothing changed.",
+          "msgid": "<20261218192534.31932-2-guilherme.paulo@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn 1/4] controller: Don't mark non_vif_data updated when nothing changed.",
+          "sender": {
+            "name": "Paulo Guilherme Silva",
+            "email": "guilherme.paulo@magalu.cloud"
+          },
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-18T19:31:05Z",
+              "action": "discovered",
+              "detail": "Found in series 541407.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50371018574/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2368790,
+          "number": 2,
+          "name": "[ovs-dev,2/4] binding: Handle new local datapaths from OVS interface changes.",
+          "msgid": "<20261218192534.31932-3-guilherme.paulo@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn 2/4] binding: Handle new local datapaths from OVS interface changes.",
+          "sender": {
+            "name": "Paulo Guilherme Silva",
+            "email": "guilherme.paulo@magalu.cloud"
+          },
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-18T19:31:05Z",
+              "action": "discovered",
+              "detail": "Found in series 541407.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50371018574/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2368791,
+          "number": 3,
+          "name": "[ovs-dev,3/4] binding: Don't recompute runtime data for patch interface changes.",
+          "msgid": "<20261218192534.31932-4-guilherme.paulo@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn 3/4] binding: Don't recompute runtime data for patch interface changes.",
+          "sender": {
+            "name": "Paulo Guilherme Silva",
+            "email": "guilherme.paulo@magalu.cloud"
+          },
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-18T19:31:05Z",
+              "action": "discovered",
+              "detail": "Found in series 541407.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50371018574/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2368792,
+          "number": 4,
+          "name": "[ovs-dev,4/4] controller: Add non_vif_data handler to lflow_output.",
+          "msgid": "<20261218192534.31932-5-guilherme.paulo@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-18T19:31:05Z",
+              "action": "discovered",
+              "detail": "Found in series 541407.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50371018574/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-18T19:30:53Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50371018574/attempts/1"
+        },
+        {
+          "time": "2026-12-18T19:31:05Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 4 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50371018574/attempts/1"
+        },
+        {
+          "time": "2026-12-18T19:32:59Z",
+          "action": "prepare-failed",
+          "detail": "fetch patch, attempt 1: HTTP 502 from https://patchwork.ozlabs.org/api/1.2/patches/2368792/ with response \"(html page)\". Next retry: 2026-12-18T19:37:59Z.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50371018574/attempts/1"
+        }
+      ]
+    }
+  ]
 }
