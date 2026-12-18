@@ -1083,6 +1083,18 @@
               "detail": "Build and Test run 50391533170, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50391494111/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50391533170/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:29:43Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062769.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50391494111/attempts/1"
+            },
+            {
+              "time": "2026-12-18T21:29:54Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062770.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50391494111/attempts/1"
             }
           ]
         }
