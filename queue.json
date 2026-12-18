@@ -860,6 +860,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50403475613/attempts/1"
+            },
+            {
+              "time": "2026-12-18T23:29:34Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062783.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50407885978/attempts/1"
             }
           ]
         },
@@ -1077,6 +1083,12 @@
               "detail": "Sent final email for github-robot: Checkpatch (success). Message-ID: <leadtest.541407.2368792.github-robot-checkpatch.final.1797622755.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50403475613/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50402007813/attempts/1"
+            },
+            {
+              "time": "2026-12-18T23:29:46Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062784.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50407885978/attempts/1"
             }
           ]
         }
