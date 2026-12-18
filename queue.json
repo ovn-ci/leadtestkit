@@ -839,8 +839,9 @@
             "name": "Paulo Guilherme Silva",
             "email": "guilherme.paulo@magalu.cloud"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "803050558b5df0d77502818e855f4274855583b6",
+          "pushed": "2026-12-18T22:30:03Z",
           "runs": [
             {
               "kind": "apply",
@@ -858,6 +859,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541407-2368792-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-18T22:30:06Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -884,6 +896,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062754.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50373692332/attempts/1"
+            },
+            {
+              "time": "2026-12-18T22:30:04Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541407 to 803050558b5df0d77502818e855f4274855583b6.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50398832151/attempts/1"
+            },
+            {
+              "time": "2026-12-18T22:30:06Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 803050558b5df0d77502818e855f4274855583b6 (request 541407-2368792-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50398832151/attempts/1"
             }
           ]
         }
