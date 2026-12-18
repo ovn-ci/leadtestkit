@@ -39652,6 +39652,8 @@
           "sha": "33b22fb7f0a5e139cd77168a72922af8a0e58821",
           "pushed": "2026-12-17T12:17:40Z",
           "comments_seen": 3810822,
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-18T02:25:22Z",
           "runs": [
             {
               "kind": "apply",
@@ -39989,6 +39991,7 @@
           "status": "done",
           "sha": "273290c16eac49b6d3c8c37898ea8bf90ed3a07b",
           "pushed": "2026-12-17T12:44:50Z",
+          "comments_seen": 3811302,
           "runs": [
             {
               "kind": "apply",
