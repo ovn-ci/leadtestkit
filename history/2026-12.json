@@ -44647,8 +44647,6 @@
           "status": "done",
           "sha": "7401702f958785831205abc8706e74275b103187",
           "pushed": "2026-12-18T21:24:54Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-18T21:29:18Z",
           "runs": [
             {
               "kind": "apply",
@@ -44919,6 +44917,12 @@
               "action": "done",
               "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50413993806/attempts/1"
+            },
+            {
+              "time": "2026-12-19T04:25:20Z",
+              "action": "comments-skipped",
+              "detail": "Gave up waiting for comments: none in 6h0m0s of Patchwork being available since the activity was detected at 2026-12-18T21:29:18Z.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50443101233/attempts/1"
             }
           ]
         }
