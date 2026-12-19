@@ -879,7 +879,7 @@
             "name": "Paulo Guilherme Silva",
             "email": "guilherme.paulo@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "803050558b5df0d77502818e855f4274855583b6",
           "pushed": "2026-12-18T22:30:03Z",
           "runs": [
@@ -1161,6 +1161,12 @@
               "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Paulo Guilherme Silva\" <guilherme.paulo@magalu.cloud>. Message-ID: <leadtest.541407.2368792.github-robot-ovn-kubernetes.reply.1797622755.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50423292248/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50402008969/attempts/1"
+            },
+            {
+              "time": "2026-12-19T01:25:21Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50425022310/attempts/1"
             }
           ]
         }
