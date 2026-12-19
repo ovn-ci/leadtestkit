@@ -1166,7 +1166,7 @@
             "name": "Tiago Pires",
             "email": "tiago.pires@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "7401702f958785831205abc8706e74275b103187",
           "pushed": "2026-12-18T21:24:54Z",
           "comments_pending": true,
@@ -1434,6 +1434,12 @@
               "time": "2026-12-18T23:59:47Z",
               "action": "check-posted",
               "detail": "success check github-robot-_ovn-kubernetes from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062785.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50413993806/attempts/1"
+            },
+            {
+              "time": "2026-12-19T00:02:56Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50413993806/attempts/1"
             }
           ]
