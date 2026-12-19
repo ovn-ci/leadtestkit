@@ -1125,6 +1125,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.541407.2368792.github-robot-build-and-test.final.1797622755.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50415909868/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50402008967/attempts/1"
+            },
+            {
+              "time": "2026-12-19T00:25:55Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062787.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50415909868/attempts/1"
             }
           ]
         }
@@ -1442,6 +1448,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Tiago Pires\" <tiago.pires@magalu.cloud>. Message-ID: <leadtest.541432.2368849.github-robot-build-and-test.reply.1797629592.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50413993806/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50392892435/attempts/1"
+            },
+            {
+              "time": "2026-12-19T00:25:39Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062786.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50415909868/attempts/1"
             }
           ]
         }
