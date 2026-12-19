@@ -1,4 +1,36 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 541573,
+      "name": "Replicated gateways: Support rolling upgrades and skip BFD.",
+      "version": 1,
+      "date": "2026-12-19T23:01:16+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=541573",
+      "submitter": {
+        "name": "Alexandra Rukomoinikova",
+        "email": "ARukomoinikova@k2.cloud"
+      },
+      "total": 3,
+      "cover_id": 2369319,
+      "status": "new",
+      "discovered": "2026-12-19T23:16:12Z",
+      "checked": "2026-12-19T23:16:12Z",
+      "patches": [],
+      "decisions": [
+        {
+          "time": "2026-12-19T23:16:12Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50552008632/attempts/1"
+        },
+        {
+          "time": "2026-12-19T23:16:19Z",
+          "action": "incomplete",
+          "detail": "Waiting for all 3 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50552008632/attempts/1"
+        }
+      ]
+    }
+  ]
 }
