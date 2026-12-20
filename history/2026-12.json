@@ -41253,9 +41253,7 @@
           "status": "done",
           "sha": "26b4db584d8dd91c9de2b3eb987ecd54ae4dbc34",
           "pushed": "2026-12-17T18:30:49Z",
-          "comments_seen": 3811153,
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-20T17:35:11Z",
+          "comments_seen": 3812480,
           "runs": [
             {
               "kind": "apply",
@@ -41542,9 +41540,7 @@
           "status": "done",
           "sha": "4dabd81be49e262b988e23fe5c3fc7c8e35f5e93",
           "pushed": "2026-12-17T20:17:17Z",
-          "comments_seen": 3811154,
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-20T17:35:11Z",
+          "comments_seen": 3812481,
           "runs": [
             {
               "kind": "apply",
