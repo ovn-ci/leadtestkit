@@ -841,6 +841,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Lucas Vargas Dias\" <lucas.vdias@magalu.cloud>. Message-ID: <leadtest.541824.2370010.github-robot-build-and-test.reply.1797864907.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50868796057/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50856825118/attempts/1"
+            },
+            {
+              "time": "2026-12-21T18:48:54Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062864.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50871629608/attempts/1"
             }
           ]
         },
