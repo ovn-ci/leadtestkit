@@ -68,6 +68,7 @@
           "status": "pushed",
           "sha": "caa3cbb926bb39aff088cdb27d1da5197fae9a5f",
           "pushed": "2026-12-21T02:32:09Z",
+          "comments_seen": 3812548,
           "runs": [
             {
               "kind": "apply",
@@ -118,8 +119,8 @@
               "id": 50714942171,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50714942171",
-              "status": "in_progress",
-              "updated": "2026-12-21T02:35:18Z",
+              "status": "queued",
+              "updated": "2026-12-21T02:36:45Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -236,6 +237,13 @@
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.541713.2369727.github-robot-ovn-kubernetes.pending.1797820311.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50714942020/attempts/1"
+            },
+            {
+              "time": "2026-12-21T02:36:45Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 50714942171, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50708940828/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50714942171/attempts/1"
             }
           ]
         },
@@ -251,6 +259,8 @@
           },
           "status": "applied",
           "sha": "8181447df0ae0630e4d56f89fb33426256c147a7",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-21T02:36:29Z",
           "runs": [
             {
               "kind": "apply",
