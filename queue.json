@@ -269,8 +269,9 @@
             "name": "Aeliton G. Silva",
             "email": "aeliton.silva@magalu.cloud"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "8181447df0ae0630e4d56f89fb33426256c147a7",
+          "pushed": "2026-12-21T02:41:52Z",
           "comments_pending": true,
           "comments_pending_since": "2026-12-21T02:36:29Z",
           "runs": [
@@ -290,6 +291,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541713-2369729-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-21T02:41:55Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -315,6 +327,18 @@
               "time": "2026-12-21T02:37:13Z",
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062804.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50708940828/attempts/1"
+            },
+            {
+              "time": "2026-12-21T02:41:53Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541713 to 8181447df0ae0630e4d56f89fb33426256c147a7.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50708940828/attempts/1"
+            },
+            {
+              "time": "2026-12-21T02:41:55Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 8181447df0ae0630e4d56f89fb33426256c147a7 (request 541713-2369729-leadtest-checkpatch-1).",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50708940828/attempts/1"
             }
           ]
