@@ -6951,8 +6951,8 @@
     },
     {
       "hour": "2026-12-21T09:00:00Z",
-      "tries": 23,
-      "failed": 14
+      "tries": 28,
+      "failed": 19
     }
   ],
   "patchwork_daily_tries": [
