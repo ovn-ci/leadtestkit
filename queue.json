@@ -1035,7 +1035,7 @@
             "name": "Alexey Antoshevskiy",
             "email": "antoshevskiy@gmail.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "87ea69fe88dc2f201c4262175015caab1fe1313b",
           "pushed": "2026-12-21T15:09:41Z",
           "runs": [
@@ -1288,6 +1288,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.541826.2370029.github-robot-ovn-kubernetes.final.1797865778.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50863105167/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50830457385/attempts/1"
+            },
+            {
+              "time": "2026-12-21T18:10:01Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50863105167/attempts/1"
             }
           ]
         }
