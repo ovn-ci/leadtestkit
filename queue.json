@@ -567,6 +567,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Aeliton G. Silva\" <aeliton.silva@magalu.cloud>. Message-ID: <leadtest.541713.2369729.github-robot-build-and-test.reply.1797820311.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50726054315/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50716053151/attempts/1"
+            },
+            {
+              "time": "2026-12-21T04:35:29Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062812.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50727873696/attempts/1"
             }
           ]
         }
