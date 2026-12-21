@@ -15,7 +15,7 @@
       "cover_id": 2369319,
       "status": "new",
       "discovered": "2026-12-19T23:16:12Z",
-      "checked": "2026-12-21T15:39:25Z",
+      "checked": "2026-12-21T16:31:38Z",
       "patches": [],
       "decisions": [
         {
@@ -378,8 +378,8 @@
               "id": 50837236882,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50837236882",
-              "status": "in_progress",
-              "updated": "2026-12-21T15:59:30Z",
+              "status": "queued",
+              "updated": "2026-12-21T16:31:53Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -505,6 +505,13 @@
               "action": "workflow-updated",
               "detail": "ovn-kubernetes run 50837236882, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50836493376/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50837236882/attempts/1"
+            },
+            {
+              "time": "2026-12-21T16:31:53Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 50837236882, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50842505861/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50837236882/attempts/1"
             }
           ]
@@ -863,8 +870,8 @@
               "id": 50830457385,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50830457385",
-              "status": "queued",
-              "updated": "2026-12-21T15:39:34Z",
+              "status": "in_progress",
+              "updated": "2026-12-21T16:31:53Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -984,6 +991,13 @@
               "action": "check-posted",
               "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062836.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50833505829/attempts/1"
+            },
+            {
+              "time": "2026-12-21T16:31:53Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 50830457385, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50842505861/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50830457385/attempts/1"
             }
           ]
         }
@@ -1006,6 +1020,51 @@
           "action": "base-selected",
           "detail": "main at 93d9f3fdf502b9f2d4dae10672c2bc5b9932901b: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50827461633/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 541857,
+      "name": "[ovs-dev,v2] northd: Add option to drop packets to unknown neighbors.",
+      "version": 2,
+      "date": "2026-12-21T16:19:39+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=541857",
+      "submitter": {
+        "name": "Lucas Vargas Dias",
+        "email": "lucas.vdias@magalu.cloud"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-21T16:31:32Z",
+      "patches": [
+        {
+          "id": 2370164,
+          "number": 1,
+          "name": "[ovs-dev,v2] northd: Add option to drop packets to unknown neighbors.",
+          "msgid": "<20261221161939.3502665-1-lucas.vdias@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-21T16:31:49Z",
+              "action": "discovered",
+              "detail": "Found in series 541857.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50842505861/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-21T16:31:32Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50842505861/attempts/1"
+        },
+        {
+          "time": "2026-12-21T16:31:49Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50842505861/attempts/1"
         }
       ]
     }
