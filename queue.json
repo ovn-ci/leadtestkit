@@ -31,6 +31,179 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50552008632/attempts/1"
         }
       ]
+    },
+    {
+      "id": 541713,
+      "name": "northd: Handle origin=connected static routes incrementally.",
+      "version": 3,
+      "date": "2026-12-21T02:29:58+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=541713",
+      "submitter": {
+        "name": "Aeliton G. Silva",
+        "email": "aeliton.silva@magalu.cloud"
+      },
+      "total": 2,
+      "cover_id": 2369726,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "93d9f3fdf502b9f2d4dae10672c2bc5b9932901b",
+        "why": "default"
+      },
+      "branch": "series_541713",
+      "discovered": "2026-12-21T02:31:44Z",
+      "started": "2026-12-21T02:31:51Z",
+      "patches": [
+        {
+          "id": 2369727,
+          "number": 1,
+          "name": "[ovs-dev,v3,1/2] northd: Remove a deleted route from its route group by pointer.",
+          "msgid": "<20261221023000.654820-2-aeliton.silva@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v3 1/2] northd: Remove a deleted route from its route group by pointer.",
+          "sender": {
+            "name": "Aeliton G. Silva",
+            "email": "aeliton.silva@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "caa3cbb926bb39aff088cdb27d1da5197fae9a5f",
+          "pushed": "2026-12-21T02:32:09Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (93d9f3fdf502).",
+              "updated": "2026-12-21T02:32:09Z",
+              "completed": "2026-12-21T02:32:09Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541713.2369727.apply-robot.final.1797820311.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541713-2369727-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-21T02:32:12Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-21T02:31:50Z",
+              "action": "discovered",
+              "detail": "Found in series 541713.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+            },
+            {
+              "time": "2026-12-21T02:32:09Z",
+              "action": "applied",
+              "detail": "Commit caa3cbb926bb39aff088cdb27d1da5197fae9a5f on base main (93d9f3fdf502b9f2d4dae10672c2bc5b9932901b).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+            },
+            {
+              "time": "2026-12-21T02:32:10Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541713 to caa3cbb926bb39aff088cdb27d1da5197fae9a5f.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+            },
+            {
+              "time": "2026-12-21T02:32:12Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit caa3cbb926bb39aff088cdb27d1da5197fae9a5f (request 541713-2369727-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+            },
+            {
+              "time": "2026-12-21T02:32:13Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541713.2369727.apply-robot.final.1797820311.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2369729,
+          "number": 2,
+          "name": "[ovs-dev,v3,2/2] northd: Handle origin=connected static route changes incrementally.",
+          "msgid": "<20261221023000.654820-3-aeliton.silva@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v3 2/2] northd: Handle origin=connected static route changes incrementally.",
+          "sender": {
+            "name": "Aeliton G. Silva",
+            "email": "aeliton.silva@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "8181447df0ae0630e4d56f89fb33426256c147a7",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (93d9f3fdf502).",
+              "updated": "2026-12-21T02:32:09Z",
+              "completed": "2026-12-21T02:32:09Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541713.2369729.apply-robot.final.1797820311.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-21T02:31:50Z",
+              "action": "discovered",
+              "detail": "Found in series 541713.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+            },
+            {
+              "time": "2026-12-21T02:32:09Z",
+              "action": "applied",
+              "detail": "Commit 8181447df0ae0630e4d56f89fb33426256c147a7 on base main (93d9f3fdf502b9f2d4dae10672c2bc5b9932901b).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+            },
+            {
+              "time": "2026-12-21T02:32:14Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541713.2369729.apply-robot.final.1797820311.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-21T02:31:44Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+        },
+        {
+          "time": "2026-12-21T02:31:50Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+        },
+        {
+          "time": "2026-12-21T02:32:07Z",
+          "action": "base-selected",
+          "detail": "main at 93d9f3fdf502b9f2d4dae10672c2bc5b9932901b: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50712296205/attempts/1"
+        }
+      ]
     }
   ]
 }
