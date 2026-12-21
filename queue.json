@@ -1518,8 +1518,8 @@
               "id": 50911355680,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50911355680",
-              "status": "queued",
-              "updated": "2026-12-21T22:25:06Z",
+              "status": "in_progress",
+              "updated": "2026-12-21T22:39:17Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1646,6 +1646,13 @@
               "detail": "Build and Test run 50911355557, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50913935665/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50911355557/attempts/1"
+            },
+            {
+              "time": "2026-12-21T22:39:17Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 50911355680, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50913935665/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50911355680/attempts/1"
             }
           ]
         }
