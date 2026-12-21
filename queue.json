@@ -1709,6 +1709,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.541824.2370013.github-robot-build-and-test.final.1797864907.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50916681403/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50911355557/attempts/1"
+            },
+            {
+              "time": "2026-12-21T23:02:44Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062902.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50919360805/attempts/1"
             }
           ]
         }
@@ -1928,6 +1934,18 @@
               "time": "2026-12-21T23:02:10Z",
               "action": "check-posted",
               "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/50919037143.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50919360805/attempts/1"
+            },
+            {
+              "time": "2026-12-21T23:02:22Z",
+              "action": "check-posted",
+              "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062898.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50919360805/attempts/1"
+            },
+            {
+              "time": "2026-12-21T23:02:33Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062900.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50919360805/attempts/1"
             }
           ]
