@@ -15,7 +15,7 @@
       "cover_id": 2369319,
       "status": "new",
       "discovered": "2026-12-19T23:16:12Z",
-      "checked": "2026-12-21T22:25:00Z",
+      "checked": "2026-12-21T23:01:51Z",
       "patches": [],
       "decisions": [
         {
@@ -1821,6 +1821,7 @@
               "status": "queued",
               "updated": "2026-12-21T22:57:41Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.541857.2370164.github-robot-build-and-test.pending.1797893565.1@ovn.org>"
               },
@@ -1836,6 +1837,7 @@
               "status": "in_progress",
               "updated": "2026-12-21T22:57:41Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.541857.2370164.github-robot-ovn-kubernetes.pending.1797893565.1@ovn.org>"
               },
@@ -1915,6 +1917,18 @@
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.541857.2370164.github-robot-ovn-kubernetes.pending.1797893565.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50916681403/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50919037143/attempts/1"
+            },
+            {
+              "time": "2026-12-21T23:02:05Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/ovn-ci/ovn-test/actions/runs/50919037289.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50919360805/attempts/1"
+            },
+            {
+              "time": "2026-12-21T23:02:10Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/50919037143.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50919360805/attempts/1"
             }
           ]
         }
