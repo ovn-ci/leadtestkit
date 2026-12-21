@@ -15,7 +15,7 @@
       "cover_id": 2369319,
       "status": "new",
       "discovered": "2026-12-19T23:16:12Z",
-      "checked": "2026-12-21T21:53:42Z",
+      "checked": "2026-12-21T22:25:00Z",
       "patches": [],
       "decisions": [
         {
@@ -1518,8 +1518,8 @@
               "id": 50911355680,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50911355680",
-              "status": "in_progress",
-              "updated": "2026-12-21T22:14:01Z",
+              "status": "queued",
+              "updated": "2026-12-21T22:25:06Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -1632,6 +1632,13 @@
               "action": "check-posted",
               "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062894.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50911122541/attempts/1"
+            },
+            {
+              "time": "2026-12-21T22:25:06Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 50911355680, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50911122541/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50911355680/attempts/1"
             }
           ]
         }
