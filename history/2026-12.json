@@ -44653,6 +44653,8 @@
           "status": "done",
           "sha": "7401702f958785831205abc8706e74275b103187",
           "pushed": "2026-12-18T21:24:54Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-21T12:11:29Z",
           "runs": [
             {
               "kind": "apply",
@@ -44996,6 +44998,8 @@
           "status": "done",
           "sha": "c2d2835e1b5ab508837a480f8aa56140a4dc1721",
           "pushed": "2026-12-18T21:33:16Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-21T12:11:29Z",
           "runs": [
             {
               "kind": "apply",
