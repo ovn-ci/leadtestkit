@@ -7093,6 +7093,10 @@
     {
       "hour": "2026-12-21T17:00:00Z",
       "tries": 29
+    },
+    {
+      "hour": "2026-12-21T18:00:00Z",
+      "tries": 2
     }
   ],
   "patchwork_daily_tries": [
