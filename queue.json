@@ -13,9 +13,11 @@
       },
       "total": 3,
       "cover_id": 2369319,
-      "status": "new",
+      "status": "skipped",
+      "reason": "series never completed",
       "discovered": "2026-12-19T23:16:12Z",
       "checked": "2026-12-22T22:53:49Z",
+      "finished": "2026-12-22T23:25:25Z",
       "patches": [],
       "decisions": [
         {
@@ -29,6 +31,12 @@
           "action": "incomplete",
           "detail": "Waiting for all 3 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50552008632/attempts/1"
+        },
+        {
+          "time": "2026-12-22T23:25:30Z",
+          "action": "skipped",
+          "detail": "series never completed",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51194363157/attempts/1"
         }
       ]
     }
