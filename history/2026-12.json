@@ -49702,6 +49702,60 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51050914002/attempts/1"
         }
       ]
+    },
+    {
+      "id": 542109,
+      "name": "controller: Track learned routes per replicated gateway node.",
+      "version": 1,
+      "date": "2026-12-22T18:27:59+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=542109",
+      "submitter": {
+        "name": "Tiago Pires",
+        "email": "tiago.pires@magalu.cloud"
+      },
+      "total": 1,
+      "cover_id": 2371026,
+      "status": "skipped",
+      "reason": "RFC",
+      "discovered": "2026-12-22T18:29:28Z",
+      "finished": "2026-12-22T18:29:28Z",
+      "patches": [
+        {
+          "id": 2371027,
+          "number": 1,
+          "name": "[ovs-dev,RFC,1/1] controller: Track learned routes per replicated gateway node.",
+          "msgid": "<20261222182800.3023530-2-tiago.pires@magalu.cloud>",
+          "status": "skipped",
+          "decisions": [
+            {
+              "time": "2026-12-22T18:29:33Z",
+              "action": "discovered",
+              "detail": "Found in series 542109.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51135493364/attempts/1"
+            },
+            {
+              "time": "2026-12-22T18:29:33Z",
+              "action": "skipped",
+              "detail": "Series skipped: RFC",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51135493364/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-22T18:29:28Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51135493364/attempts/1"
+        },
+        {
+          "time": "2026-12-22T18:29:33Z",
+          "action": "skipped",
+          "detail": "RFC",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51135493364/attempts/1"
+        }
+      ]
     }
   ]
 }
