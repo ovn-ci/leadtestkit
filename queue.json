@@ -64,7 +64,7 @@
             "name": "Aditya Mehakare",
             "email": "aditya.mehakare@nutanix.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "c07bec37dc26f28f41e64cd52e72de167628607f",
           "pushed": "2026-12-22T09:18:18Z",
           "comments_pending": true,
@@ -319,6 +319,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.541994.2370656.github-robot-ovn-kubernetes.final.1797931093.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51050914002/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51020378893/attempts/1"
+            },
+            {
+              "time": "2026-12-22T12:07:34Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51050914002/attempts/1"
             }
           ]
         }
