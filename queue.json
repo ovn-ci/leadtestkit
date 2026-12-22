@@ -15,7 +15,7 @@
       "cover_id": 2369319,
       "status": "new",
       "discovered": "2026-12-19T23:16:12Z",
-      "checked": "2026-12-22T02:19:35Z",
+      "checked": "2026-12-22T02:49:52Z",
       "patches": [],
       "decisions": [
         {
@@ -29,6 +29,126 @@
           "action": "incomplete",
           "detail": "Waiting for all 3 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50552008632/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 541950,
+      "name": "[ovs-dev,v1] controller: Fix route exchange sync on late peer port claim.",
+      "version": 1,
+      "date": "2026-12-22T02:47:30+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=541950",
+      "submitter": {
+        "name": "Jacob Tanenbaum",
+        "email": "jtanenba@redhat.com"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "93d9f3fdf502b9f2d4dae10672c2bc5b9932901b",
+        "why": "default"
+      },
+      "branch": "series_541950",
+      "discovered": "2026-12-22T02:49:52Z",
+      "started": "2026-12-22T02:50:04Z",
+      "patches": [
+        {
+          "id": 2370497,
+          "number": 1,
+          "name": "[ovs-dev,v1] controller: Fix route exchange sync on late peer port claim.",
+          "msgid": "<20261222024730.1599968-1-jtanenba@redhat.com>",
+          "subject": "[ovs-dev] [Patch ovn v1] controller: Fix route exchange sync on late peer port claim.",
+          "sender": {
+            "name": "Jacob Tanenbaum",
+            "email": "jtanenba@redhat.com"
+          },
+          "status": "pushed",
+          "sha": "0cc56782a5903fecf585ef5182ae31a7d3166a64",
+          "pushed": "2026-12-22T02:50:12Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (93d9f3fdf502).",
+              "updated": "2026-12-22T02:50:12Z",
+              "completed": "2026-12-22T02:50:12Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541950.2370497.apply-robot.final.1797907804.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541950-2370497-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-22T02:50:15Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-22T02:50:03Z",
+              "action": "discovered",
+              "detail": "Found in series 541950.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50955999827/attempts/1"
+            },
+            {
+              "time": "2026-12-22T02:50:12Z",
+              "action": "applied",
+              "detail": "Commit 0cc56782a5903fecf585ef5182ae31a7d3166a64 on base main (93d9f3fdf502b9f2d4dae10672c2bc5b9932901b).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50955999827/attempts/1"
+            },
+            {
+              "time": "2026-12-22T02:50:14Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541950 to 0cc56782a5903fecf585ef5182ae31a7d3166a64.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50955999827/attempts/1"
+            },
+            {
+              "time": "2026-12-22T02:50:15Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 0cc56782a5903fecf585ef5182ae31a7d3166a64 (request 541950-2370497-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50955999827/attempts/1"
+            },
+            {
+              "time": "2026-12-22T02:50:18Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541950.2370497.apply-robot.final.1797907804.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50955999827/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-22T02:49:52Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50955999827/attempts/1"
+        },
+        {
+          "time": "2026-12-22T02:50:03Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50955999827/attempts/1"
+        },
+        {
+          "time": "2026-12-22T02:50:10Z",
+          "action": "base-selected",
+          "detail": "main at 93d9f3fdf502b9f2d4dae10672c2bc5b9932901b: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50955999827/attempts/1"
         }
       ]
     }
