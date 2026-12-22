@@ -31,6 +31,51 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50552008632/attempts/1"
         }
       ]
+    },
+    {
+      "id": 541979,
+      "name": "[ovs-dev] northd: Do not use the stored ECMP nexthop for a TCP SYN.",
+      "version": 1,
+      "date": "2026-12-22T07:21:16+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=541979",
+      "submitter": {
+        "name": "Bekei Park",
+        "email": "forq999@iteasy.co.kr"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2026-12-22T07:22:30Z",
+      "patches": [
+        {
+          "id": 2370610,
+          "number": 1,
+          "name": "[ovs-dev] northd: Do not use the stored ECMP nexthop for a TCP SYN.",
+          "msgid": "<e2182fa006bbc58a276e1e78624e773cfa976a04.1797924076.git.forq999@iteasy.co.kr>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-22T07:22:41Z",
+              "action": "discovered",
+              "detail": "Found in series 541979.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50996522093/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-22T07:22:30Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50996522093/attempts/1"
+        },
+        {
+          "time": "2026-12-22T07:22:41Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50996522093/attempts/1"
+        }
+      ]
     }
   ]
 }
