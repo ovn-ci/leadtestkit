@@ -141,11 +141,10 @@
               "kind": "push",
               "workflow": "ovn-kubernetes",
               "id": 50957598826,
-              "attempt": 1,
+              "attempt": 2,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598826",
-              "status": "requested",
-              "conclusion": "cancelled",
-              "updated": "2026-12-22T06:49:24Z",
+              "status": "in_progress",
+              "updated": "2026-12-22T06:52:50Z",
               "min_attempt": 1,
               "auto_reruns": 1,
               "pending": {
@@ -329,6 +328,13 @@
               "detail": "Restarted cancelled ovn-kubernetes run 50957598826, attempt 1.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50992381641/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598826/attempts/1"
+            },
+            {
+              "time": "2026-12-22T06:52:50Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 50957598826, attempt 2: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50992381641/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598826/attempts/2"
             }
           ]
         }
