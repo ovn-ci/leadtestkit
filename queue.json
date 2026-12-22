@@ -119,8 +119,8 @@
               "id": 50957598829,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598829",
-              "status": "queued",
-              "updated": "2026-12-22T02:58:05Z",
+              "status": "in_progress",
+              "updated": "2026-12-22T03:13:44Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -135,8 +135,8 @@
               "id": 50957598826,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598826",
-              "status": "queued",
-              "updated": "2026-12-22T03:04:58Z",
+              "status": "in_progress",
+              "updated": "2026-12-22T03:13:44Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -269,6 +269,20 @@
               "action": "workflow-updated",
               "detail": "ovn-kubernetes run 50957598826, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50958268201/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598826/attempts/1"
+            },
+            {
+              "time": "2026-12-22T03:13:44Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 50957598829, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50960529578/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598829/attempts/1"
+            },
+            {
+              "time": "2026-12-22T03:13:44Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 50957598826, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50960529578/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598826/attempts/1"
             }
           ]
