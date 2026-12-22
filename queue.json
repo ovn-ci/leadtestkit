@@ -290,6 +290,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Bekei Park\" <forq999@iteasy.co.kr>. Message-ID: <leadtest.541979.2370610.github-robot-build-and-test.reply.1797924234.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51004883027/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50999731820/attempts/1"
+            },
+            {
+              "time": "2026-12-22T08:15:29Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062928.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51007482003/attempts/1"
             }
           ]
         }
