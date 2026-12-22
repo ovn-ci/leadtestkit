@@ -64,7 +64,7 @@
             "name": "Jacob Tanenbaum",
             "email": "jtanenba@redhat.com"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "0cc56782a5903fecf585ef5182ae31a7d3166a64",
           "pushed": "2026-12-22T02:50:12Z",
           "comments_seen": 3813151,
@@ -357,6 +357,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.541950.2370497.github-robot-ovn-kubernetes.final.1797907804.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50996522093/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598826/attempts/2"
+            },
+            {
+              "time": "2026-12-22T07:14:12Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50996522093/attempts/1"
             }
           ]
         }
