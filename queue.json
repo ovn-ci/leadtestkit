@@ -119,15 +119,23 @@
               "id": 50957598829,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598829",
-              "status": "in_progress",
-              "updated": "2026-12-22T03:13:44Z",
+              "status": "completed",
+              "conclusion": "success",
+              "result": "success",
+              "updated": "2026-12-22T03:35:11Z",
+              "completed": "2026-12-22T03:35:11Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.541950.2370497.github-robot-build-and-test.pending.1797907804.1@ovn.org>"
               },
-              "final": {},
-              "reply": {}
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541950.2370497.github-robot-build-and-test.final.1797907804.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
             },
             {
               "kind": "push",
@@ -284,6 +292,20 @@
               "detail": "ovn-kubernetes run 50957598826, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50960529578/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598826/attempts/1"
+            },
+            {
+              "time": "2026-12-22T03:35:11Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 50957598829, attempt 1: completed: success.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50962828510/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598829/attempts/1"
+            },
+            {
+              "time": "2026-12-22T03:35:14Z",
+              "action": "report-sent",
+              "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.541950.2370497.github-robot-build-and-test.final.1797907804.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50962828510/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50957598829/attempts/1"
             }
           ]
         }
