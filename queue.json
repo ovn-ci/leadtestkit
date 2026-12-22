@@ -320,6 +320,126 @@
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50997299201/attempts/1"
         }
       ]
+    },
+    {
+      "id": 541994,
+      "name": "[ovs-dev] controller: Release local binding of deleted OVS interface.",
+      "version": 1,
+      "date": "2026-12-22T09:15:49+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=541994",
+      "submitter": {
+        "name": "Aditya Mehakare",
+        "email": "aditya.mehakare@nutanix.com"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "93d9f3fdf502b9f2d4dae10672c2bc5b9932901b",
+        "why": "default"
+      },
+      "branch": "series_541994",
+      "discovered": "2026-12-22T09:18:03Z",
+      "started": "2026-12-22T09:18:13Z",
+      "patches": [
+        {
+          "id": 2370656,
+          "number": 1,
+          "name": "[ovs-dev] controller: Release local binding of deleted OVS interface.",
+          "msgid": "<20261222091549.1088597-1-aditya.mehakare@nutanix.com>",
+          "subject": "[ovs-dev] [PATCH ovn] controller: Release local binding of deleted OVS interface.",
+          "sender": {
+            "name": "Aditya Mehakare",
+            "email": "aditya.mehakare@nutanix.com"
+          },
+          "status": "pushed",
+          "sha": "c07bec37dc26f28f41e64cd52e72de167628607f",
+          "pushed": "2026-12-22T09:18:18Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (93d9f3fdf502).",
+              "updated": "2026-12-22T09:18:18Z",
+              "completed": "2026-12-22T09:18:18Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541994.2370656.apply-robot.final.1797931093.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541994-2370656-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-22T09:18:22Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-22T09:18:09Z",
+              "action": "discovered",
+              "detail": "Found in series 541994.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51018680598/attempts/1"
+            },
+            {
+              "time": "2026-12-22T09:18:18Z",
+              "action": "applied",
+              "detail": "Commit c07bec37dc26f28f41e64cd52e72de167628607f on base main (93d9f3fdf502b9f2d4dae10672c2bc5b9932901b).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51018680598/attempts/1"
+            },
+            {
+              "time": "2026-12-22T09:18:20Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541994 to c07bec37dc26f28f41e64cd52e72de167628607f.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51018680598/attempts/1"
+            },
+            {
+              "time": "2026-12-22T09:18:22Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit c07bec37dc26f28f41e64cd52e72de167628607f (request 541994-2370656-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51018680598/attempts/1"
+            },
+            {
+              "time": "2026-12-22T09:18:23Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541994.2370656.apply-robot.final.1797931093.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51018680598/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-22T09:18:03Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51018680598/attempts/1"
+        },
+        {
+          "time": "2026-12-22T09:18:09Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51018680598/attempts/1"
+        },
+        {
+          "time": "2026-12-22T09:18:15Z",
+          "action": "base-selected",
+          "detail": "main at 93d9f3fdf502b9f2d4dae10672c2bc5b9932901b: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51018680598/attempts/1"
+        }
+      ]
     }
   ]
 }
