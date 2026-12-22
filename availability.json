@@ -7527,6 +7527,11 @@
       "hour": "2026-12-22T21:00:00Z",
       "tries": 71,
       "failed": 65
+    },
+    {
+      "hour": "2026-12-22T22:00:00Z",
+      "tries": 5,
+      "failed": 5
     }
   ],
   "patchwork_daily_tries": [
