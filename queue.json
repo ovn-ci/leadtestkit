@@ -43,21 +43,90 @@
         "email": "forq999@iteasy.co.kr"
       },
       "total": 1,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "93d9f3fdf502b9f2d4dae10672c2bc5b9932901b",
+        "why": "default"
+      },
+      "branch": "series_541979",
       "discovered": "2026-12-22T07:22:30Z",
+      "started": "2026-12-22T07:23:54Z",
       "patches": [
         {
           "id": 2370610,
           "number": 1,
           "name": "[ovs-dev] northd: Do not use the stored ECMP nexthop for a TCP SYN.",
           "msgid": "<e2182fa006bbc58a276e1e78624e773cfa976a04.1797924076.git.forq999@iteasy.co.kr>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn] northd: Do not use the stored ECMP nexthop for a TCP SYN.",
+          "sender": {
+            "name": "Bekei Park",
+            "email": "forq999@iteasy.co.kr"
+          },
+          "status": "pushed",
+          "sha": "fb7e21878c7a1a0f0f310a80b2b6c204731ffa04",
+          "pushed": "2026-12-22T07:23:58Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (93d9f3fdf502).",
+              "updated": "2026-12-22T07:23:58Z",
+              "completed": "2026-12-22T07:23:58Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.541979.2370610.apply-robot.final.1797924234.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "541979-2370610-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-22T07:24:01Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-22T07:22:41Z",
               "action": "discovered",
               "detail": "Found in series 541979.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50996522093/attempts/1"
+            },
+            {
+              "time": "2026-12-22T07:23:58Z",
+              "action": "applied",
+              "detail": "Commit fb7e21878c7a1a0f0f310a80b2b6c204731ffa04 on base main (93d9f3fdf502b9f2d4dae10672c2bc5b9932901b).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50997299201/attempts/1"
+            },
+            {
+              "time": "2026-12-22T07:23:59Z",
+              "action": "pushed",
+              "detail": "Updated branch series_541979 to fb7e21878c7a1a0f0f310a80b2b6c204731ffa04.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50997299201/attempts/1"
+            },
+            {
+              "time": "2026-12-22T07:24:01Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit fb7e21878c7a1a0f0f310a80b2b6c204731ffa04 (request 541979-2370610-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50997299201/attempts/1"
+            },
+            {
+              "time": "2026-12-22T07:24:02Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.541979.2370610.apply-robot.final.1797924234.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50997299201/attempts/1"
             }
           ]
         }
@@ -74,6 +143,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 1 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50996522093/attempts/1"
+        },
+        {
+          "time": "2026-12-22T07:23:56Z",
+          "action": "base-selected",
+          "detail": "main at 93d9f3fdf502b9f2d4dae10672c2bc5b9932901b: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/50997299201/attempts/1"
         }
       ]
     }
