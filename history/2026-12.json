@@ -49077,6 +49077,8 @@
           "status": "done",
           "sha": "fb7e21878c7a1a0f0f310a80b2b6c204731ffa04",
           "pushed": "2026-12-22T07:23:58Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-22T09:57:15Z",
           "runs": [
             {
               "kind": "apply",
