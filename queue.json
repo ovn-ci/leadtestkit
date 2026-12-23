@@ -1405,6 +1405,7 @@
               "status": "queued",
               "updated": "2026-12-23T21:24:06Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.542270.2371473.github-robot-build-and-test.pending.1798037187.1@ovn.org>"
               },
@@ -1420,6 +1421,7 @@
               "status": "in_progress",
               "updated": "2026-12-23T21:24:06Z",
               "pending": {
+                "check": "posted",
                 "email": "sent",
                 "message_id": "<leadtest.542270.2371473.github-robot-ovn-kubernetes.pending.1798037187.1@ovn.org>"
               },
@@ -1505,6 +1507,18 @@
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.542270.2371473.github-robot-ovn-kubernetes.pending.1798037187.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51435914212/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51440631839/attempts/1"
+            },
+            {
+              "time": "2026-12-23T21:28:14Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/ovn-ci/ovn-test/actions/runs/51440631845.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51435914212/attempts/1"
+            },
+            {
+              "time": "2026-12-23T21:28:25Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_ovn-kubernetes linking to https://github.com/ovn-ci/ovn-test/actions/runs/51440631839.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51435914212/attempts/1"
             }
           ]
         }
