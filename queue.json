@@ -813,6 +813,8 @@
           "status": "pushed",
           "sha": "6372e6d58457a78c078bb8ee73ba31641e5991d6",
           "pushed": "2026-12-23T17:57:39Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-23T19:01:28Z",
           "runs": [
             {
               "kind": "apply",
