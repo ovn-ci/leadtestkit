@@ -1210,21 +1210,90 @@
       },
       "total": 2,
       "cover_id": 2371594,
-      "status": "queued",
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "a88571ffad25cccce2f56fe3fd9a49a194e581b7",
+        "why": "default"
+      },
+      "branch": "series_542330",
       "discovered": "2026-12-23T19:04:40Z",
+      "started": "2026-12-23T19:47:41Z",
       "patches": [
         {
           "id": 2371595,
           "number": 1,
           "name": "[ovs-dev,1/2] controller: Set ovn-startup-ts before the Southbound connection.",
           "msgid": "<20261223184616.3281519-2-tiago.pires@magalu.cloud>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn 1/2] controller: Set ovn-startup-ts before the Southbound connection.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "a1e23decd29880141572af69e2f796c9348e750d",
+          "pushed": "2026-12-23T19:49:02Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (a88571ffad25).",
+              "updated": "2026-12-23T19:49:02Z",
+              "completed": "2026-12-23T19:49:02Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.542330.2371595.apply-robot.final.1798055261.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "542330-2371595-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-23T19:49:05Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-23T19:04:53Z",
               "action": "discovered",
               "detail": "Found in series 542330.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51412236661/attempts/1"
+            },
+            {
+              "time": "2026-12-23T19:49:02Z",
+              "action": "applied",
+              "detail": "Commit a1e23decd29880141572af69e2f796c9348e750d on base main (a88571ffad25cccce2f56fe3fd9a49a194e581b7).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51421301644/attempts/1"
+            },
+            {
+              "time": "2026-12-23T19:49:03Z",
+              "action": "pushed",
+              "detail": "Updated branch series_542330 to a1e23decd29880141572af69e2f796c9348e750d.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51421301644/attempts/1"
+            },
+            {
+              "time": "2026-12-23T19:49:05Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit a1e23decd29880141572af69e2f796c9348e750d (request 542330-2371595-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51421301644/attempts/1"
+            },
+            {
+              "time": "2026-12-23T19:49:06Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.542330.2371595.apply-robot.final.1798055261.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51421301644/attempts/1"
             }
           ]
         },
@@ -1233,13 +1302,50 @@
           "number": 2,
           "name": "[ovs-dev,2/2] controller: Stamp the first flow sync after startup.",
           "msgid": "<20261223184616.3281519-3-tiago.pires@magalu.cloud>",
-          "status": "pending",
+          "subject": "[ovs-dev] [PATCH ovn 2/2] controller: Stamp the first flow sync after startup.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "applied",
+          "sha": "3ef6403f456e10d71533f9ed5b9e2c6a42c599e5",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (a88571ffad25).",
+              "updated": "2026-12-23T19:49:02Z",
+              "completed": "2026-12-23T19:49:02Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.542330.2371596.apply-robot.final.1798055261.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            }
+          ],
           "decisions": [
             {
               "time": "2026-12-23T19:04:53Z",
               "action": "discovered",
               "detail": "Found in series 542330.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51412236661/attempts/1"
+            },
+            {
+              "time": "2026-12-23T19:49:02Z",
+              "action": "applied",
+              "detail": "Commit 3ef6403f456e10d71533f9ed5b9e2c6a42c599e5 on base main (a88571ffad25cccce2f56fe3fd9a49a194e581b7).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51421301644/attempts/1"
+            },
+            {
+              "time": "2026-12-23T19:49:06Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.542330.2371596.apply-robot.final.1798055261.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51421301644/attempts/1"
             }
           ]
         }
@@ -1256,6 +1362,12 @@
           "action": "queued",
           "detail": "Eligible for testing; 2 patches.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51412236661/attempts/1"
+        },
+        {
+          "time": "2026-12-23T19:49:00Z",
+          "action": "base-selected",
+          "detail": "main at a88571ffad25cccce2f56fe3fd9a49a194e581b7: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51421301644/attempts/1"
         }
       ]
     }
