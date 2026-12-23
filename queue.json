@@ -1290,6 +1290,12 @@
               "detail": "Replied about github-robot: ovn-kubernetes (fail) to \"Lucas Vargas Dias\" <lucas.vdias@magalu.cloud>. Message-ID: <leadtest.542270.2371472.github-robot-ovn-kubernetes.reply.1798037187.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51427237171/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51427543588/attempts/1"
+            },
+            {
+              "time": "2026-12-23T20:32:35Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/062989.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51427237171/attempts/1"
             }
           ]
         },
