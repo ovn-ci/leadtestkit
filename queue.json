@@ -813,8 +813,7 @@
           "status": "pushed",
           "sha": "6372e6d58457a78c078bb8ee73ba31641e5991d6",
           "pushed": "2026-12-23T17:57:39Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-23T19:01:28Z",
+          "comments_seen": 3814180,
           "runs": [
             {
               "kind": "apply",
@@ -1146,6 +1145,67 @@
           "action": "base-selected",
           "detail": "main at a88571ffad25cccce2f56fe3fd9a49a194e581b7: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51355403892/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 542330,
+      "name": "controller: Signal when the flows are current after a restart.",
+      "version": 1,
+      "date": "2026-12-23T18:46:13+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=542330",
+      "submitter": {
+        "name": "Tiago Pires",
+        "email": "tiago.pires@magalu.cloud"
+      },
+      "total": 2,
+      "cover_id": 2371594,
+      "status": "queued",
+      "discovered": "2026-12-23T19:04:40Z",
+      "patches": [
+        {
+          "id": 2371595,
+          "number": 1,
+          "name": "[ovs-dev,1/2] controller: Set ovn-startup-ts before the Southbound connection.",
+          "msgid": "<20261223184616.3281519-2-tiago.pires@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-23T19:04:53Z",
+              "action": "discovered",
+              "detail": "Found in series 542330.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51412236661/attempts/1"
+            }
+          ]
+        },
+        {
+          "id": 2371596,
+          "number": 2,
+          "name": "[ovs-dev,2/2] controller: Stamp the first flow sync after startup.",
+          "msgid": "<20261223184616.3281519-3-tiago.pires@magalu.cloud>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2026-12-23T19:04:53Z",
+              "action": "discovered",
+              "detail": "Found in series 542330.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51412236661/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-23T19:04:40Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51412236661/attempts/1"
+        },
+        {
+          "time": "2026-12-23T19:04:53Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 2 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51412236661/attempts/1"
         }
       ]
     }
