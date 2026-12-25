@@ -454,6 +454,12 @@
               "detail": "ovn-kubernetes run 51772379645, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51774213914/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51772379645/attempts/1"
+            },
+            {
+              "time": "2026-12-25T11:05:10Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Checkpatch from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/063041.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51774213914/attempts/1"
             }
           ]
         },
@@ -976,6 +982,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Bekei Park\" <forq999@iteasy.co.kr>. Message-ID: <leadtest.542569.2372159.github-robot-build-and-test.reply.1798191111.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51768197225/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51763508481/attempts/1"
+            },
+            {
+              "time": "2026-12-25T11:05:26Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/063043.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51774213914/attempts/1"
             }
           ]
         }
