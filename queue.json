@@ -791,7 +791,7 @@
             "name": "Bekei Park",
             "email": "forq999@iteasy.co.kr"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "b38e9a5a32cc4a35434ce9afbaac8177c9efb0d5",
           "pushed": "2026-12-25T09:31:56Z",
           "runs": [
@@ -1052,6 +1052,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.542569.2372159.github-robot-ovn-kubernetes.final.1798191111.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51782802459/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51763508503/attempts/1"
+            },
+            {
+              "time": "2026-12-25T12:29:25Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51782802459/attempts/1"
             }
           ]
         }
