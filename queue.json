@@ -617,8 +617,8 @@
               "id": 51786950143,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/51786950143",
-              "status": "queued",
-              "updated": "2026-12-25T12:57:02Z",
+              "status": "in_progress",
+              "updated": "2026-12-25T13:10:48Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -745,6 +745,13 @@
               "detail": "Build and Test run 51786950079, attempt 1: in_progress.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51788278676/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51786950079/attempts/1"
+            },
+            {
+              "time": "2026-12-25T13:10:48Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 51786950143, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51788278676/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51786950143/attempts/1"
             }
           ]
         },
@@ -976,7 +983,7 @@
             "name": "Bekei Park",
             "email": "forq999@iteasy.co.kr"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "b38e9a5a32cc4a35434ce9afbaac8177c9efb0d5",
           "pushed": "2026-12-25T12:50:07Z",
           "comments_seen": 3814706,
@@ -1310,6 +1317,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.542569.2372159.github-robot-build-and-test.final.1798191111.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51788278676/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51763508481/attempts/2"
+            },
+            {
+              "time": "2026-12-25T13:10:48Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51788278676/attempts/1"
             }
           ]
         }
