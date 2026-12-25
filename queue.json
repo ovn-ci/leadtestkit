@@ -1013,12 +1013,16 @@
               "kind": "push",
               "workflow": "Build and Test",
               "id": 51763508481,
-              "attempt": 1,
+              "attempt": 2,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/51763508481",
-              "status": "requested",
-              "updated": "2026-12-25T12:50:07Z",
+              "status": "queued",
+              "updated": "2026-12-25T12:53:48Z",
               "min_attempt": 1,
-              "pending": {},
+              "pending": {
+                "check": "posted",
+                "email": "sent",
+                "message_id": "<leadtest.542569.2372159.github-robot-build-and-test.pending.1798191111.2@ovn.org>"
+              },
               "final": {},
               "reply": {}
             },
@@ -1243,6 +1247,26 @@
               "action": "recheck-started",
               "detail": "1 reruns accepted; 0 workflows queued for dispatch.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51786486775/attempts/1"
+            },
+            {
+              "time": "2026-12-25T12:53:48Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 51763508481, attempt 2: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51786486775/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51763508481/attempts/2"
+            },
+            {
+              "time": "2026-12-25T12:53:57Z",
+              "action": "check-posted",
+              "detail": "Pending check github-robot-_Build_and_Test linking to https://github.com/ovn-ci/ovn-test/actions/runs/51763508481.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51786486775/attempts/1"
+            },
+            {
+              "time": "2026-12-25T12:53:58Z",
+              "action": "report-sent",
+              "detail": "Sent pending email for github-robot: Build and Test (pending). Message-ID: <leadtest.542569.2372159.github-robot-build-and-test.pending.1798191111.2@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51786486775/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51763508481/attempts/2"
             }
           ]
         }
