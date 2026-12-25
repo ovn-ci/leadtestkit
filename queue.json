@@ -34,7 +34,7 @@
             "name": "Lucas Vargas Dias",
             "email": "lucas.vdias@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "b062d97470f816eb0f6773c609a1279c86bc236b",
           "pushed": "2026-12-25T09:26:27Z",
           "runs": [
@@ -280,6 +280,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.542479.2371919.github-robot-ovn-kubernetes.final.1798190745.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51784642871/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51762805788/attempts/1"
+            },
+            {
+              "time": "2026-12-25T12:43:24Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51784642871/attempts/1"
             }
           ]
         },
@@ -537,8 +543,9 @@
             "name": "Lucas Vargas Dias",
             "email": "lucas.vdias@magalu.cloud"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "67c9ac5f2846ba502902fe56648f3783db5c778f",
+          "pushed": "2026-12-25T12:43:30Z",
           "runs": [
             {
               "kind": "apply",
@@ -556,6 +563,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "542479-2371921-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-25T12:43:32Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -582,6 +600,18 @@
               "action": "check-posted",
               "detail": "success check apply-robot from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/063028.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51762574857/attempts/1"
+            },
+            {
+              "time": "2026-12-25T12:43:31Z",
+              "action": "pushed",
+              "detail": "Updated branch series_542479 to 67c9ac5f2846ba502902fe56648f3783db5c778f.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51784642871/attempts/1"
+            },
+            {
+              "time": "2026-12-25T12:43:32Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 67c9ac5f2846ba502902fe56648f3783db5c778f (request 542479-2371921-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/51784642871/attempts/1"
             }
           ]
         },
