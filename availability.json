@@ -7928,8 +7928,8 @@
     },
     {
       "hour": "2026-12-27T22:00:00Z",
-      "tries": 19,
-      "failed": 5
+      "tries": 25,
+      "failed": 9
     }
   ],
   "patchwork_daily_tries": [
