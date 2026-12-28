@@ -1059,7 +1059,7 @@
             "name": "Paulo Guilherme Silva",
             "email": "guilherme.paulo@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "803050558b5df0d77502818e855f4274855583b6",
           "pushed": "2026-12-28T17:52:04Z",
           "comments_seen": 3815423,
@@ -1414,6 +1414,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.541407.2368792.github-robot-ovn-kubernetes.final.1797622755.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52370717988/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50402008969/attempts/2"
+            },
+            {
+              "time": "2026-12-28T19:56:22Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52370717988/attempts/1"
             }
           ]
         }
