@@ -2382,6 +2382,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Tiago Pires\" <tiago.pires@magalu.cloud>. Message-ID: <leadtest.542976.2373389.github-robot-build-and-test.reply.1798476922.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52378549176/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52370245638/attempts/1"
+            },
+            {
+              "time": "2026-12-28T20:43:31Z",
+              "action": "check-posted",
+              "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/063111.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52381097548/attempts/1"
             }
           ]
         }
