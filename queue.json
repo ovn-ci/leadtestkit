@@ -289,8 +289,8 @@
               "id": 52343075372,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/52343075372",
-              "status": "in_progress",
-              "updated": "2026-12-28T17:17:05Z",
+              "status": "queued",
+              "updated": "2026-12-28T17:20:24Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -305,8 +305,8 @@
               "id": 52343075361,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/52343075361",
-              "status": "in_progress",
-              "updated": "2026-12-28T17:17:05Z",
+              "status": "queued",
+              "updated": "2026-12-28T17:20:24Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -412,6 +412,20 @@
               "time": "2026-12-28T17:17:05Z",
               "action": "workflow-updated",
               "detail": "ovn-kubernetes run 52343075361, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52344347061/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52343075361/attempts/1"
+            },
+            {
+              "time": "2026-12-28T17:20:24Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 52343075372, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52344347061/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52343075372/attempts/1"
+            },
+            {
+              "time": "2026-12-28T17:20:24Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 52343075361, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52344347061/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52343075361/attempts/1"
             }
