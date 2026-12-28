@@ -1,4 +1,125 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 542932,
+      "name": "[ovs-dev] controller: Preserve upper 16 bits of DNAT and SNAT zone registers.",
+      "version": 1,
+      "date": "2026-12-28T11:46:38+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=542932",
+      "submitter": {
+        "name": "Alexandra Rukomoinikova",
+        "email": "ARukomoinikova@k2.cloud"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "a88571ffad25cccce2f56fe3fd9a49a194e581b7",
+        "why": "default"
+      },
+      "branch": "series_542932",
+      "discovered": "2026-12-28T11:49:31Z",
+      "started": "2026-12-28T11:49:38Z",
+      "patches": [
+        {
+          "id": 2373283,
+          "number": 1,
+          "name": "[ovs-dev] controller: Preserve upper 16 bits of DNAT and SNAT zone registers.",
+          "msgid": "<20261228114640.41735-1-ARukomoinikova@k2.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn] controller: Preserve upper 16 bits of DNAT and SNAT zone registers.",
+          "sender": {
+            "name": "Alexandra Rukomoinikova",
+            "email": "ARukomoinikova@k2.cloud"
+          },
+          "status": "pushed",
+          "sha": "e709899a6154eea5197b691441a5b143841fb947",
+          "pushed": "2026-12-28T11:49:45Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (a88571ffad25).",
+              "updated": "2026-12-28T11:49:45Z",
+              "completed": "2026-12-28T11:49:45Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.542932.2373283.apply-robot.final.1798458578.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "542932-2373283-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-28T11:49:48Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-28T11:49:37Z",
+              "action": "discovered",
+              "detail": "Found in series 542932.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52287264346/attempts/1"
+            },
+            {
+              "time": "2026-12-28T11:49:45Z",
+              "action": "applied",
+              "detail": "Commit e709899a6154eea5197b691441a5b143841fb947 on base main (a88571ffad25cccce2f56fe3fd9a49a194e581b7).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52287264346/attempts/1"
+            },
+            {
+              "time": "2026-12-28T11:49:46Z",
+              "action": "pushed",
+              "detail": "Updated branch series_542932 to e709899a6154eea5197b691441a5b143841fb947.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52287264346/attempts/1"
+            },
+            {
+              "time": "2026-12-28T11:49:48Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit e709899a6154eea5197b691441a5b143841fb947 (request 542932-2373283-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52287264346/attempts/1"
+            },
+            {
+              "time": "2026-12-28T11:49:49Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.542932.2373283.apply-robot.final.1798458578.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52287264346/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-28T11:49:31Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52287264346/attempts/1"
+        },
+        {
+          "time": "2026-12-28T11:49:37Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52287264346/attempts/1"
+        },
+        {
+          "time": "2026-12-28T11:49:43Z",
+          "action": "base-selected",
+          "detail": "main at a88571ffad25cccce2f56fe3fd9a49a194e581b7: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52287264346/attempts/1"
+        }
+      ]
+    }
+  ]
 }
