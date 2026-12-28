@@ -1790,7 +1790,7 @@
             "name": "Tiago Pires",
             "email": "tiago.pires@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "21df11a267638116efb1d5e8e9e6629b940fb902",
           "pushed": "2026-12-28T17:02:39Z",
           "runs": [
@@ -2057,6 +2057,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.542976.2373388.github-robot-ovn-kubernetes.final.1798476922.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52370717988/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52343075361/attempts/1"
+            },
+            {
+              "time": "2026-12-28T20:13:26Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52373301987/attempts/1"
             }
           ]
         },
