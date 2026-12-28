@@ -8061,6 +8061,10 @@
       "hour": "2026-12-28T16:00:00Z",
       "tries": 60,
       "failed": 13
+    },
+    {
+      "hour": "2026-12-28T17:00:00Z",
+      "tries": 2
     }
   ],
   "patchwork_daily_tries": [

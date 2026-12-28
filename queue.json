@@ -86,8 +86,8 @@
               "id": 52341857039,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/52341857039",
-              "status": "in_progress",
-              "updated": "2026-12-28T16:59:15Z",
+              "status": "queued",
+              "updated": "2026-12-28T17:02:37Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -203,6 +203,13 @@
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.542976.2373386.github-robot-ovn-kubernetes.pending.1798476922.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52341657460/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52341857035/attempts/1"
+            },
+            {
+              "time": "2026-12-28T17:02:37Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 52341857039, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52341657460/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52341857039/attempts/1"
             }
           ]
         },
@@ -216,8 +223,9 @@
             "name": "Tiago Pires",
             "email": "tiago.pires@magalu.cloud"
           },
-          "status": "applied",
+          "status": "pushed",
           "sha": "21df11a267638116efb1d5e8e9e6629b940fb902",
+          "pushed": "2026-12-28T17:02:39Z",
           "runs": [
             {
               "kind": "apply",
@@ -235,6 +243,17 @@
               "reply": {
                 "email": "skipped"
               }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "542976-2373388-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-28T17:02:42Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
             }
           ],
           "decisions": [
@@ -254,6 +273,18 @@
               "time": "2026-12-28T16:55:52Z",
               "action": "report-sent",
               "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.542976.2373388.apply-robot.final.1798476922.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52341657460/attempts/1"
+            },
+            {
+              "time": "2026-12-28T17:02:40Z",
+              "action": "pushed",
+              "detail": "Updated branch series_542976 to 21df11a267638116efb1d5e8e9e6629b940fb902.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52341657460/attempts/1"
+            },
+            {
+              "time": "2026-12-28T17:02:42Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 21df11a267638116efb1d5e8e9e6629b940fb902 (request 542976-2373388-leadtest-checkpatch-1).",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52341657460/attempts/1"
             }
           ]
