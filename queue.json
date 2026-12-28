@@ -312,7 +312,7 @@
             "name": "Tiago Pires",
             "email": "tiago.pires@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "3ef6403f456e10d71533f9ed5b9e2c6a42c599e5",
           "pushed": "2026-12-28T12:23:56Z",
           "comments_seen": 3815335,
@@ -661,6 +661,12 @@
               "detail": "Replied about github-robot: Build and Test (fail) to \"Tiago Pires\" <tiago.pires@magalu.cloud>. Message-ID: <leadtest.542330.2371596.github-robot-build-and-test.reply.1798055261.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52294401919/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/51444691845/attempts/2"
+            },
+            {
+              "time": "2026-12-28T12:42:33Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52294401919/attempts/1"
             }
           ]
         }
