@@ -8003,8 +8003,8 @@
     },
     {
       "hour": "2026-12-28T12:00:00Z",
-      "tries": 34,
-      "failed": 19
+      "tries": 40,
+      "failed": 22
     }
   ],
   "patchwork_daily_tries": [
