@@ -113,8 +113,8 @@
               "id": 50373709855,
               "attempt": 2,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50373709855",
-              "status": "queued",
-              "updated": "2026-12-28T17:55:38Z",
+              "status": "in_progress",
+              "updated": "2026-12-28T18:43:17Z",
               "min_attempt": 1,
               "pending": {
                 "check": "posted",
@@ -402,6 +402,13 @@
               "action": "check-posted",
               "detail": "fail check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2026-December/063100.html",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52352296033/attempts/1"
+            },
+            {
+              "time": "2026-12-28T18:43:17Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 50373709855, attempt 2: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52357588725/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50373709855/attempts/2"
             }
           ]
         },
@@ -1116,8 +1123,8 @@
               "id": 50402008969,
               "attempt": 2,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/50402008969",
-              "status": "queued",
-              "updated": "2026-12-28T17:55:38Z",
+              "status": "in_progress",
+              "updated": "2026-12-28T18:43:17Z",
               "min_attempt": 1,
               "pending": {
                 "check": "posted",
@@ -1363,6 +1370,13 @@
               "action": "report-sent",
               "detail": "Sent pending email for github-robot: ovn-kubernetes (pending). Message-ID: <leadtest.541407.2368792.github-robot-ovn-kubernetes.pending.1797622755.2@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52349684646/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50402008969/attempts/2"
+            },
+            {
+              "time": "2026-12-28T18:43:17Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 50402008969, attempt 2: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52357588725/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/50402008969/attempts/2"
             }
           ]
