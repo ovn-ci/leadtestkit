@@ -36,6 +36,7 @@
           "status": "pushed",
           "sha": "4f77bd1f1274f563ccd644e5e34cd2096cdda129",
           "pushed": "2026-12-29T09:19:21Z",
+          "comments_seen": 3815654,
           "runs": [
             {
               "kind": "apply",
@@ -86,8 +87,8 @@
               "id": 52489815957,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/52489815957",
-              "status": "queued",
-              "updated": "2026-12-29T09:28:54Z",
+              "status": "in_progress",
+              "updated": "2026-12-29T09:41:34Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -102,8 +103,8 @@
               "id": 52489815874,
               "attempt": 1,
               "url": "https://github.com/ovn-ci/ovn-test/actions/runs/52489815874",
-              "status": "in_progress",
-              "updated": "2026-12-29T09:22:31Z",
+              "status": "queued",
+              "updated": "2026-12-29T09:41:34Z",
               "pending": {
                 "check": "posted",
                 "email": "sent",
@@ -211,6 +212,20 @@
               "detail": "Build and Test run 52489815957, attempt 1: queued.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52488237742/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52489815957/attempts/1"
+            },
+            {
+              "time": "2026-12-29T09:41:34Z",
+              "action": "workflow-updated",
+              "detail": "Build and Test run 52489815957, attempt 1: in_progress.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52490682024/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52489815957/attempts/1"
+            },
+            {
+              "time": "2026-12-29T09:41:34Z",
+              "action": "workflow-updated",
+              "detail": "ovn-kubernetes run 52489815874, attempt 1: queued.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52490682024/attempts/1",
+              "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52489815874/attempts/1"
             }
           ]
         }
