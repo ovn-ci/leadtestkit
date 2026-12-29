@@ -33,7 +33,7 @@
             "name": "Tiago Pires",
             "email": "tiago.pires@magalu.cloud"
           },
-          "status": "pushed",
+          "status": "done",
           "sha": "5781303655b3f786319fb488da4f250916fc49a2",
           "pushed": "2026-12-29T16:49:48Z",
           "comments_pending": true,
@@ -281,6 +281,12 @@
               "detail": "Sent final email for github-robot: ovn-kubernetes (success). Message-ID: <leadtest.543134.2373971.github-robot-ovn-kubernetes.final.1798562981.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52590629553/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/52567871663/attempts/1"
+            },
+            {
+              "time": "2026-12-29T19:10:29Z",
+              "action": "done",
+              "detail": "Testing and reporting are complete.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52593296102/attempts/1"
             }
           ]
         }
@@ -303,6 +309,126 @@
           "action": "base-selected",
           "detail": "main at 8bc245870f2b20feed4b2fcad5ea10bca4133a73: default.",
           "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52566004240/attempts/1"
+        }
+      ]
+    },
+    {
+      "id": 543148,
+      "name": "[ovs-dev,v2] tests: Ignore MAC_Binding transaction errors in BGP learned routes.",
+      "version": 2,
+      "date": "2026-12-29T19:03:07+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=543148",
+      "submitter": {
+        "name": "Tiago Pires",
+        "email": "tiago.pires@magalu.cloud"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "8bc245870f2b20feed4b2fcad5ea10bca4133a73",
+        "why": "default"
+      },
+      "branch": "series_543148",
+      "discovered": "2026-12-29T19:10:10Z",
+      "started": "2026-12-29T19:10:34Z",
+      "patches": [
+        {
+          "id": 2374073,
+          "number": 1,
+          "name": "[ovs-dev,v2] tests: Ignore MAC_Binding transaction errors in BGP learned routes.",
+          "msgid": "<20261229190307.4111146-1-tiago.pires@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn v2] tests: Ignore MAC_Binding transaction errors in BGP learned routes.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "7bec9f6a386bb77355cd88ab4d57108e399e3187",
+          "pushed": "2026-12-29T19:10:38Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (8bc245870f2b).",
+              "updated": "2026-12-29T19:10:38Z",
+              "completed": "2026-12-29T19:10:38Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.543148.2374073.apply-robot.final.1798571434.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "543148-2374073-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-29T19:10:41Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-29T19:10:23Z",
+              "action": "discovered",
+              "detail": "Found in series 543148.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52593296102/attempts/1"
+            },
+            {
+              "time": "2026-12-29T19:10:38Z",
+              "action": "applied",
+              "detail": "Commit 7bec9f6a386bb77355cd88ab4d57108e399e3187 on base main (8bc245870f2b20feed4b2fcad5ea10bca4133a73).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52593296102/attempts/1"
+            },
+            {
+              "time": "2026-12-29T19:10:39Z",
+              "action": "pushed",
+              "detail": "Updated branch series_543148 to 7bec9f6a386bb77355cd88ab4d57108e399e3187.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52593296102/attempts/1"
+            },
+            {
+              "time": "2026-12-29T19:10:41Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 7bec9f6a386bb77355cd88ab4d57108e399e3187 (request 543148-2374073-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52593296102/attempts/1"
+            },
+            {
+              "time": "2026-12-29T19:10:42Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.543148.2374073.apply-robot.final.1798571434.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52593296102/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-29T19:10:10Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52593296102/attempts/1"
+        },
+        {
+          "time": "2026-12-29T19:10:23Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52593296102/attempts/1"
+        },
+        {
+          "time": "2026-12-29T19:10:35Z",
+          "action": "base-selected",
+          "detail": "main at 8bc245870f2b20feed4b2fcad5ea10bca4133a73: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52593296102/attempts/1"
         }
       ]
     }
