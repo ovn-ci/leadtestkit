@@ -8098,8 +8098,8 @@
     },
     {
       "hour": "2026-12-29T10:00:00Z",
-      "tries": 10,
-      "failed": 2
+      "tries": 13,
+      "failed": 4
     }
   ],
   "patchwork_daily_tries": [
