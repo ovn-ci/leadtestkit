@@ -8273,6 +8273,10 @@
       "hour": "2026-12-30T15:00:00Z",
       "tries": 45,
       "failed": 5
+    },
+    {
+      "hour": "2026-12-30T16:00:00Z",
+      "tries": 2
     }
   ],
   "patchwork_daily_tries": [
