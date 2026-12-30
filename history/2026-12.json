@@ -56804,8 +56804,7 @@
           "status": "done",
           "sha": "7bec9f6a386bb77355cd88ab4d57108e399e3187",
           "pushed": "2026-12-29T19:10:38Z",
-          "comments_pending": true,
-          "comments_pending_since": "2026-12-30T13:11:35Z",
+          "comments_seen": 3816055,
           "runs": [
             {
               "kind": "apply",
