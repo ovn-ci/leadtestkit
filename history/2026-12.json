@@ -48784,6 +48784,8 @@
           "status": "done",
           "sha": "13ede56933880030c080fbf21ab10f2349dd34c8",
           "pushed": "2026-12-21T22:52:51Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-30T17:27:52Z",
           "runs": [
             {
               "kind": "apply",
