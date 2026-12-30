@@ -1,4 +1,125 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 543292,
+      "name": "[ovs-dev] AUTHORS: Update email for Tiago Pires.",
+      "version": 1,
+      "date": "2026-12-30T13:45:34+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=543292",
+      "submitter": {
+        "name": "Tiago Pires",
+        "email": "tiago.pires@magalu.cloud"
+      },
+      "total": 1,
+      "status": "testing",
+      "base": {
+        "git_url": "https://github.com/ovn-org/ovn.git",
+        "branch": "main",
+        "sha": "8b3bd01cf805dadfe8d343abc9eb6614d8dd0bf8",
+        "why": "default"
+      },
+      "branch": "series_543292",
+      "discovered": "2026-12-30T13:46:30Z",
+      "started": "2026-12-30T13:46:36Z",
+      "patches": [
+        {
+          "id": 2374595,
+          "number": 1,
+          "name": "[ovs-dev] AUTHORS: Update email for Tiago Pires.",
+          "msgid": "<20261230134534.100208-1-tiago.pires@magalu.cloud>",
+          "subject": "[ovs-dev] [PATCH ovn] AUTHORS: Update email for Tiago Pires.",
+          "sender": {
+            "name": "Tiago Pires",
+            "email": "tiago.pires@magalu.cloud"
+          },
+          "status": "pushed",
+          "sha": "4f4f85c58cb95e1a031b9c7ec82894a2a42c56ad",
+          "pushed": "2026-12-30T13:46:43Z",
+          "runs": [
+            {
+              "kind": "apply",
+              "workflow": "apply-robot",
+              "status": "completed",
+              "result": "success",
+              "details": "Applied on top of main (8b3bd01cf805).",
+              "updated": "2026-12-30T13:46:43Z",
+              "completed": "2026-12-30T13:46:43Z",
+              "pending": {},
+              "final": {
+                "email": "sent",
+                "message_id": "<leadtest.543292.2374595.apply-robot.final.1798638396.1@ovn.org>"
+              },
+              "reply": {
+                "email": "skipped"
+              }
+            },
+            {
+              "kind": "dispatch",
+              "workflow": "leadtest-checkpatch.yml",
+              "file": "leadtest-checkpatch.yml",
+              "correlation_id": "543292-2374595-leadtest-checkpatch-1",
+              "status": "requested",
+              "updated": "2026-12-30T13:46:47Z",
+              "pending": {},
+              "final": {},
+              "reply": {}
+            }
+          ],
+          "decisions": [
+            {
+              "time": "2026-12-30T13:46:35Z",
+              "action": "discovered",
+              "detail": "Found in series 543292.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52761753638/attempts/1"
+            },
+            {
+              "time": "2026-12-30T13:46:43Z",
+              "action": "applied",
+              "detail": "Commit 4f4f85c58cb95e1a031b9c7ec82894a2a42c56ad on base main (8b3bd01cf805dadfe8d343abc9eb6614d8dd0bf8).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52761753638/attempts/1"
+            },
+            {
+              "time": "2026-12-30T13:46:45Z",
+              "action": "pushed",
+              "detail": "Updated branch series_543292 to 4f4f85c58cb95e1a031b9c7ec82894a2a42c56ad.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52761753638/attempts/1"
+            },
+            {
+              "time": "2026-12-30T13:46:47Z",
+              "action": "dispatched",
+              "detail": "leadtest-checkpatch.yml from main for commit 4f4f85c58cb95e1a031b9c7ec82894a2a42c56ad (request 543292-2374595-leadtest-checkpatch-1).",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52761753638/attempts/1"
+            },
+            {
+              "time": "2026-12-30T13:46:47Z",
+              "action": "report-sent",
+              "detail": "Sent final email for apply-robot (success). Message-ID: <leadtest.543292.2374595.apply-robot.final.1798638396.1@ovn.org>.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52761753638/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2026-12-30T13:46:30Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52761753638/attempts/1"
+        },
+        {
+          "time": "2026-12-30T13:46:35Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52761753638/attempts/1"
+        },
+        {
+          "time": "2026-12-30T13:46:41Z",
+          "action": "base-selected",
+          "detail": "main at 8b3bd01cf805dadfe8d343abc9eb6614d8dd0bf8: default.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/52761753638/attempts/1"
+        }
+      ]
+    }
+  ]
 }
