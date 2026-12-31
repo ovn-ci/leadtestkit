@@ -8480,8 +8480,13 @@
     },
     {
       "hour": "2026-12-31T16:00:00Z",
-      "tries": 73,
-      "failed": 69
+      "tries": 77,
+      "failed": 73
+    },
+    {
+      "hour": "2026-12-31T17:00:00Z",
+      "tries": 1,
+      "failed": 1
     }
   ],
   "patchwork_daily_tries": [
