@@ -36,6 +36,8 @@
           "status": "pushed",
           "sha": "0bec2972796b67ca0c3e409323d4e2f31cc526cc",
           "pushed": "2026-12-31T10:29:12Z",
+          "comments_pending": true,
+          "comments_pending_since": "2026-12-31T10:41:21Z",
           "runs": [
             {
               "kind": "apply",
