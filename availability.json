@@ -8747,8 +8747,8 @@
     },
     {
       "hour": "2027-01-01T23:00:00Z",
-      "tries": 16,
-      "failed": 12
+      "tries": 21,
+      "failed": 17
     }
   ],
   "patchwork_daily_tries": [
