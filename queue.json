@@ -1,4 +1,50 @@
 {
   "schema": 16,
-  "series": []
+  "series": [
+    {
+      "id": 543547,
+      "name": "[ovs-dev] ovn-controller: Monitor mirror ports for local interfaces.",
+      "version": 1,
+      "date": "2027-01-01T05:50:07+11:00",
+      "web_url": "http://patchwork.ozlabs.org/project/ovn/list/?series=543547",
+      "submitter": {
+        "name": "Marc Ammann",
+        "email": "marc@easy.day"
+      },
+      "total": 1,
+      "status": "queued",
+      "discovered": "2027-01-01T18:56:26Z",
+      "patches": [
+        {
+          "id": 2375202,
+          "number": 1,
+          "name": "[ovs-dev] ovn-controller: Monitor mirror ports for local interfaces.",
+          "msgid": "<20270101055007.33788-1-marc@easy.day>",
+          "status": "pending",
+          "decisions": [
+            {
+              "time": "2027-01-01T18:56:37Z",
+              "action": "discovered",
+              "detail": "Found in series 543547.",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/53182038694/attempts/1"
+            }
+          ]
+        }
+      ],
+      "decisions": [
+        {
+          "time": "2027-01-01T18:56:26Z",
+          "action": "discovered",
+          "detail": "Found in Patchwork.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/53182038694/attempts/1"
+        },
+        {
+          "time": "2027-01-01T18:56:37Z",
+          "action": "queued",
+          "detail": "Eligible for testing; 1 patches.",
+          "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/53182038694/attempts/1"
+        }
+      ]
+    }
+  ]
 }
