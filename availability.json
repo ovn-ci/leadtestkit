@@ -8505,6 +8505,10 @@
     {
       "hour": "2027-01-01T00:00:00Z",
       "tries": 26
+    },
+    {
+      "hour": "2027-01-01T01:00:00Z",
+      "tries": 1
     }
   ],
   "patchwork_daily_tries": [
