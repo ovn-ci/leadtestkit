@@ -8638,6 +8638,10 @@
       "hour": "2027-01-01T10:00:00Z",
       "tries": 26,
       "failed": 2
+    },
+    {
+      "hour": "2027-01-01T11:00:00Z",
+      "tries": 1
     }
   ],
   "patchwork_daily_tries": [
