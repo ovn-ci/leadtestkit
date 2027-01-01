@@ -8563,8 +8563,8 @@
     },
     {
       "hour": "2027-01-01T05:00:00Z",
-      "tries": 19,
-      "failed": 3
+      "tries": 21,
+      "failed": 4
     }
   ],
   "patchwork_daily_tries": [
