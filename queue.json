@@ -258,6 +258,12 @@
               "detail": "Sent final email for github-robot: Build and Test (success). Message-ID: <leadtest.543547.2375202.github-robot-build-and-test.final.1798829864.1@ovn.org>.",
               "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/53187496171/attempts/1",
               "workflow_url": "https://github.com/ovn-ci/ovn-test/actions/runs/53184210509/attempts/1"
+            },
+            {
+              "time": "2027-01-01T19:41:47Z",
+              "action": "check-posted",
+              "detail": "success check github-robot-_Build_and_Test from https://mail.openvswitch.org/pipermail/ovs-build/2027-January/063158.html",
+              "run_url": "https://github.com/ovn-ci/leadtestkit/actions/runs/53189289984/attempts/1"
             }
           ]
         }
