@@ -8633,6 +8633,10 @@
       "hour": "2027-01-01T09:00:00Z",
       "tries": 33,
       "failed": 10
+    },
+    {
+      "hour": "2027-01-01T10:00:00Z",
+      "tries": 1
     }
   ],
   "patchwork_daily_tries": [
