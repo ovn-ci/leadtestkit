@@ -8733,6 +8733,10 @@
     {
       "hour": "2027-01-01T21:00:00Z",
       "tries": 27
+    },
+    {
+      "hour": "2027-01-01T22:00:00Z",
+      "tries": 1
     }
   ],
   "patchwork_daily_tries": [
