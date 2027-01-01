@@ -8690,7 +8690,8 @@
     },
     {
       "hour": "2027-01-01T15:00:00Z",
-      "tries": 15
+      "tries": 20,
+      "failed": 3
     }
   ],
   "patchwork_daily_tries": [
